@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 6 小时） · 2026-12-15 23:42
+# 捡漏雷达（最近 6 小时） · 2026-12-15 23:53
 
-扫描 10/10 个来源，301 条 → 新的值得看 21 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
+扫描 10/10 个来源，301 条 → 新的值得看 22 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
 
 ## 🐞 Bug价 / 价格错误
 1. **(Preisfehler?) Philips 50PQS9081/12 QLED-Fernseher, 50 Zoll**  
@@ -72,6 +72,9 @@
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
+1. **Sid Meier's Civilization VII - Playstation 5 für 12,85€ (Amazon Prime, Joybuy Pllus)**  
+   价格：€12.85（≈¥92），别家最低 €18.99，便宜 32% · 商家：Amazon · 热度：554° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350
 1. **Interspar Onlineshop: gratis Lieferung bei Mindestbestellwert von 50 € (Ausgenommen Speditionsartikel)**  
    价格：€50（≈¥359） · 商家：INTERSPAR · 热度：637° · AT · Preisjäger 热门 · 10 小时前   
    https://www.preisjaeger.at/deals/interspar-onlineshop-gratis-lieferung-bei-mindestbestellwert-von-50-eur-ausgenommen-speditionsartikel-372052
