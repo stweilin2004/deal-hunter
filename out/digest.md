@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-16 11:56
+# 捡漏雷达 · 2026-12-16 14:07
 
-扫描 10/10 个来源，301 条 → 新的值得看 7 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
+扫描 10/10 个来源，301 条 → 新的值得看 8 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,31 +9,34 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Casque audio sans fil Sony WH-1000XM4C – Réduction de bruit active, Bluetooth 6.0 multipoint, Hi-Res Audio, LDAC, autonomie 34 h – Noir**  
-   价格：€159.99（≈¥1,150），别家最低 €235，便宜 32% · 商家：Fnac · 热度：207° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/casque-audio-sans-fil-sony-wh-1000xm4c-reduction-de-bruit-active-bluetooth-60-multipoint-hi-res-audio-ldac-autonomie-34-h-noir-3487123
-1. **Prime Members: Nintendo Switch 2 Console w/ Nintendo Switch Sports Resort Bundle $479 + Free S&H**  
-   价格：$479（≈¥3,209） · 商家：- · 热度：444° · US · Slickdeals 首页 · 2 小时前   
-   https://slickdeals.net/f/20539632-prime-members-nintendo-switch-2-console-w-nintendo-switch-sports-resort-bundle-479-free-s-h
-1. **Carte Graphique Soyo Geforce RTX 3070 8Go**  
-   价格：€281.01（≈¥2,020） · 商家：AliExpress · 热度：287° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/carte-graphique-soyo-geforce-rtx-3070-8go-3487157
+1. **[Précommande] Console Nintendo Switch 2 The Duskbloods Édition Limitée**  
+   价格：€489.99（≈¥3,523） · 商家：Cultura · 热度：343° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/precommande-console-nintendo-switch-2-edition-limitee-the-duskbloods-cadeau-fidelite-3487176
+1. **Flipper Zero – Tragbares Multi-Tool – Vollständig Open-Source – RFID-&NFC-Reader, Infrarot-Fernbedienung und Wireless-Signal-Explorer**  
+   价格：€155.83（≈¥1,120），别家最低 €182.90，便宜 15% · 商家：Amazon · 热度：208° · AT · Preisjäger 热门 · 1 小时前   
+   https://www.preisjaeger.at/deals/flipper-zero-tragbares-multi-tool-vollstandig-open-source-rfid-nfc-reader-infrarot-fernbedienung-und-wireless-signal-explorer-374542
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **🏛️ Boutique Edinburgh stay with Victorian character and stylish interiors for €66/double**  
-   价格：€66（≈¥475） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/
-1. **Fare cut 💥 Cheap full-service direct flights from London to Chongqing, China for £417**  
-   价格：€417（≈¥2,998） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/
-1. **Holiday in Fuerteventura for €365 p.p. 🌵 🌊 Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
-   价格：€365（≈¥2,624） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
+1. **Wizz Air launches two new routes to one of Europe’s most picturesque lakes – Ohrid**  
+   价格：? · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/wizz-air-launches-two-new-routes-to-one-of-europes-most-picturesque-lakes-ohrid/
+1. **Business class deal! 🥂 Non-stop flights from Dusseldorf to Curaçao🦩 for €1582**  
+   价格：€1,582（≈¥11,374） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-1. **The Last Ninja Collection + Bonus Games (7 Spiele) | Modul ►23,54€ | Nintendo Switch | Hommage an goldene Zeiten | USK | Amazon Prime**  
-   价格：€23.54（≈¥169），别家最低 €31.90，便宜 26% · 商家：Amazon · 热度：745° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398
+1. **[Privatleasing und Gewerbeleasing]Skoda Octavia RS+ 500€ Tankgutschein+ ink.Wartung|24M|10.000km/J.|Loy. Gew. 154€/Loy Priv. 199€/Priv. 248€**  
+   价格：€4,864（≈¥34,970） · 商家：Mister-Leasing · 热度：1797° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/privatleasing-und-gewerbeleasingskoda-octavia-rs-500eur-tankgutschein-inkwartung24m10000kmjloy-gew-154eurloy-priv-199eurpriv-259eur-2870056
+1. **Fischer Fahrradhelm Urban Plus Boston | 2 Farben, mit LED-Rücklicht, 3 Leuchtfunktionen, Größe S/M & L/XL, 19 Lufteinlässe & Insektengitter**  
+   价格：€14.49（≈¥104），别家最低 €24.95，便宜 42% · 商家：eBay · 热度：507° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/fischer-fahrradhelm-urban-plus-boston-mit-led-rucklicht-3-leuchtfunktionen-grosse-sm-52-59cm-19-lufteinlasse-inkl-insektengitter-2865295
+1. **Coca Cola Weihnachtstruck Tour 2026**  
+   价格：? · 商家：Coca Cola · 热度：789° · AT · Preisjäger 热门 · 1 小时前   
+   https://www.preisjaeger.at/deals/coca-cola-weihnachtstruck-372145
+1. **Grand Theft Auto V (PS5) $10 + Free S&H**  
+   价格：$10（≈¥67） · 商家：- · 热度：498° · US · Slickdeals 首页 · 5 小时前   
+   https://slickdeals.net/f/20540655-grand-theft-auto-v-playstation-5-9-99-best-buy
