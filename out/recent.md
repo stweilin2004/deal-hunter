@@ -1,22 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-16 21:52
+# 捡漏雷达（最近 12 小时） · 2026-12-16 23:44
 
-扫描 10/10 个来源，301 条 → 新的值得看 64 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
+扫描 10/10 个来源，301 条 → 新的值得看 53 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **The North Face Signal Jacket (S, M, L) Neukunden -10 Euro**  
-   价格：€116.78（≈¥840），别家最低 €156.98，便宜 26% · 商家：Veepee · 热度：119° · DE · Mydealz 热门 · 1 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/the-north-face-signal-jacket-s-m-l-neukunden-10-euro-2896332
+今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **[Amazon, MediaMarkt, Saturn] Apple AirPods 5 - Kabellose In Ear Kopfhörer - ANC - USB C**  
-   价格：€129.99（≈¥935），别家最低 €149，便宜 13% · 商家：Amazon · 热度：2575° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/apple-airpods-5-2858126
-1. **Dell Latitude 7490, 14 Zoll Laptop mit Windows 11 ab 129€ - Intel i5 8350, 16GB RAM, 256GB SSD, 1x USB-C, LAN - refurbished Notebook**  
-   价格：€159（≈¥1,143） · 商家：Interzero · 热度：1589° · DE · Mydealz 热门 · 2 小时前   
-   https://www.mydealz.de/deals/dell-latitude-7490-14-zoll-laptop-mit-windows-11-ab-129eur-intel-i5-8350-16gb-ram-256gb-ssd-1x-usb-c-lan-refurbished-notebook-2878437
 1. **Casque audio sans fil Sony WH-1000XM4C - Réduction de bruit active, Bluetooth 6.0 multipoint, Hi-Res Audio, LDAC (135,99€ via Unidays)**  
    价格：€144（≈¥1,035），别家最低 €235，便宜 39% · 商家：Sony · 热度：280° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/endenred-unidays-casque-audio-sans-fil-sony-wh-1000xm4c-reduction-de-bruit-active-bluetooth-60-multipoint-hi-res-audio-ldac-noir-3487568
@@ -88,9 +80,6 @@
 1. **🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights**  
    价格：€452（≈¥3,247） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/
-1. **Holiday in Fuerteventura for €362 p.p. 🏖️ Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
-   价格：€362（≈¥2,603） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
 1. **✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double**  
    价格：€87（≈¥625） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/
@@ -121,9 +110,6 @@
 1. **American: Seattle – Charleston, South Carolina (and vice versa). $196 (Basic Economy) / $326 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$196（≈¥1,316） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/16/american-seattle-charleston-south-carolina-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/
-1. **Cheap flights from many European cities to New York 🗽 from €363**  
-   价格：€363（≈¥2,610） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/
 1. **Fare cut 💥 Cheap full-service direct flights from London to Chongqing, China for £417**  
    价格：€417（≈¥2,998） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/
@@ -139,12 +125,6 @@
 1. **Holiday in Fuerteventura for €365 p.p. 🌵 🌊 Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
    价格：€365（≈¥2,624） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
-1. **Good deal 😉  Full-service flights from Berlin to Bangkok, Thailand for €537**  
-   价格：€537（≈¥3,861） · 商家：- · 热度：- · EU · Fly4free · 69 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-bangkok-e537/
-1. **Well-rated 4* hotel & spa in Florence, Tuscany 💕🍷 for €68/double**  
-   价格：€68（≈¥489） · 商家：- · 热度：- · EU · Fly4free · 70 小时前   
-   https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/
 
 ## 🍔 餐饮离谱低价
 1. **Ab 17.12.: Gratis Socken in der McDonald’s App**  
@@ -173,9 +153,6 @@
 1. **12-Pk 4oz Lenny & Larry's The Complete Cookie (Various Flavors) $11.45 w/ S&S**  
    价格：$11.45（≈¥77） · 商家：Amazon [amazon.com] · 热度：1500° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20503413-12-pack-4oz-lenny-larry-s-the-complete-cookie-various-flavors-11-45-w-s-s
-1. **Logitech Slim Solar+ Business Tastatur, QWERTZ-Layout, Graphit**  
-   价格：€44.51（≈¥320），别家最低 €85.47，便宜 48% · 商家：Amazon · 热度：966° · AT · Preisjäger 热门 · 0 小时前   
-   https://www.preisjaeger.at/deals/logitech-slim-solar-business-tastatur-qwertz-layout-graphit-373689
 1. **Meta Adventurer Smart AI Glasses (Tortoise Frame) + $50 Amazon eGift Card Reward $194 + Free S&H**  
    价格：$50（≈¥336） · 商家：- · 热度：1158° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20522133-meta-adventurer-smart-ai-glasses-tortoise-frame-50-amazon-egift-card-reward-194-free-s-h
@@ -188,9 +165,6 @@
 1. **99' Govee RGBWIC 300 LEDs Christmas String Lights 2 (Green or Clear) $85 + Free S&H**  
    价格：$85（≈¥571） · 商家：Govee US via Amazon [amazon.com] · 热度：864° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20470524-99-govee-rgbwic-300-leds-christmas-string-lights-2-green-or-clear-85-free-s-h
-1. **Switchmas 2026: Bis zu 12 kostenlose Spiele für Nintendo Switch 1|2 | Tag 10: Good Night, Knight + Death's Hangover**  
-   价格：? · 商家：Nintendo · 热度：855° · AT · Preisjäger 热门 · 0 小时前   
-   https://www.preisjaeger.at/deals/switchmas-2026-bis-zu-11-kostenlose-spiele-fur-nintendo-switch-12-vom-7-bis-17-dezember-373128
 1. **Coca Cola Weihnachtstruck Tour 2026**  
    价格：? · 商家：Coca Cola · 热度：789° · AT · Preisjäger 热门 · 1 小时前   
    https://www.preisjaeger.at/deals/coca-cola-weihnachtstruck-372145
@@ -200,9 +174,3 @@
 1. **Grand Theft Auto V (PS5) $10 + Free S&H**  
    价格：$10（≈¥67） · 商家：- · 热度：498° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20540655-grand-theft-auto-v-playstation-5-9-99-best-buy
-1. **Chaussures Hoka Clifton 11 - Blanc, Tailles du 40 2/3 au 48**  
-   价格：€72.90（≈¥524） · 商家：Privé by Zalando · 热度：478° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/hoka-clifton-11-plusieurs-tailles-et-coloris-3486985
-1. **Astro Bot PS5 gratis mit PS Plus Extra oder Premium**  
-   价格：? · 商家：PlayStation Store · 热度：455° · AT · Preisjäger 热门 · 14 小时前   
-   https://www.preisjaeger.at/deals/astro-bot-ps5-gratis-mit-ps-plus-extra-oder-premium-374506
