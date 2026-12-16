@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 6 小时） · 2026-12-15 23:53
+# 捡漏雷达（最近 6 小时） · 2026-12-16 02:07
 
-扫描 10/10 个来源，301 条 → 新的值得看 22 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
+扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
 
 ## 🐞 Bug价 / 价格错误
 1. **(Preisfehler?) Philips 50PQS9081/12 QLED-Fernseher, 50 Zoll**  
@@ -14,9 +14,15 @@
 1. **Lunettes Connectées IA Ray-ban Meta Gen 2 Headliner - Caméra 12 MP, Vidéo 3K Ultra HD, Commande Vocale, Batterie 8H**  
    价格：€220.33（≈¥1,584），别家最低 €399.14，便宜 45% · 商家：Amazon.it · 热度：258° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-headliner-lunettes-connectees-ia-camera-12-mp-video-3k-ultra-hd-commande-vocale-batterie-8h-3486692
+1. **77" LG B6E Series 120Hz OLED AI 4K Smart webOS TV (2026) $1500 + Free S&H**  
+   价格：$1,500（≈¥10,048） · 商家：- · 热度：462° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20514048-lg-77-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026-1499-99
 1. **Google Pixel 11 Pro XL 256GB | Amazon.es mit Amazon Student**  
    价格：€793.31（≈¥5,704），别家最低 €999，便宜 21% · 商家：Amazon ES · 热度：242° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/google-pixel-11-pro-xl-256gb-oliva-amazones-mit-amazon-student-374498
+1. **TV 65" LG OLED65B6E - OLED, 164cm, 2026**  
+   价格：€1,199（≈¥8,620），别家最低 €1,546.52，便宜 22% · 商家：Amazon · 热度：213° · FR · Dealabs 热门 · 5 小时前   
+   https://www.dealabs.com/bons-plans/lg-tv-oled-oled65b6e-65-164-cm-modele-2026-3486558
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **🌊 4-star Malta stay with infinity pool, spa & panoramic Mellieħa views for €36/double**  
@@ -78,6 +84,9 @@
 1. **Interspar Onlineshop: gratis Lieferung bei Mindestbestellwert von 50 € (Ausgenommen Speditionsartikel)**  
    价格：€50（≈¥359） · 商家：INTERSPAR · 热度：637° · AT · Preisjäger 热门 · 10 小时前   
    https://www.preisjaeger.at/deals/interspar-onlineshop-gratis-lieferung-bei-mindestbestellwert-von-50-eur-ausgenommen-speditionsartikel-372052
+1. **Guinness Draught Irish Stout 18 X 440ml Clubcard Price**  
+   价格：£15（≈¥129） · 商家：Tesco · 热度：504° · UK · HotUKDeals 热门 · 2 小时前   
+   https://www.hotukdeals.com/deals/guinness-draught-18-x-440ml-5065241
 1. **Smyth Toys: 20% auf alle Gesellschaftsspiele ab 20€ + gratis Versand**  
    价格：€20（≈¥144） · 商家：Smyths Toys · 热度：530° · AT · Preisjäger 热门 · 9 小时前   
    https://www.preisjaeger.at/deals/smyth-toys-20-auf-alle-gesellschaftsspiele-ab-20eur-374100
