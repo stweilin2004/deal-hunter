@@ -191,7 +191,7 @@
     "electronics_min_price_eur": 80,
     "general_min_heat": 500,
     "discount_bonus_from_pct": 40,
-    "per_section_limit": 8,
+    "per_section_limit": 15,
     "general_min_price_eur": 50,
     "general_min_discount_pct": 40,
     "general_heat_without_discount": 2000,

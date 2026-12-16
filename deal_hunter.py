@@ -398,7 +398,7 @@ def main() -> int:
     ap.add_argument("--out", default=HERE / "out", type=Path)
     ap.add_argument("--all", action="store_true", help="忽略去重，显示所有符合条件的")
     ap.add_argument("--no-enrich", action="store_true", help="不打开帖子页复核（更快）")
-    ap.add_argument("--window-hours", type=int, default=6, help="recent.* 汇总最近多少小时的条目")
+    ap.add_argument("--window-hours", type=int, default=6, help="recent.* 汇总最近多少小时的条目（Actions 用 12）")
     args = ap.parse_args()
 
     cfg = json.loads(args.config.read_text(encoding="utf-8"))

@@ -8,7 +8,7 @@ python3 deal_hunter.py --all        # 调试：忽略去重
 python3 deal_hunter.py --no-enrich  # 不打开帖子页复核，更快
 ```
 
-输出：`out/digest.*`（本次新出现的）、`out/recent.*`（最近 6 小时累积，定时任务读这个）、`out/shortlist.json`。
+输出：`out/digest.*`（本次新出现的）、`out/recent.*`（最近 12 小时累积，定时任务读这个）、`out/shortlist.json`。
 
 GitHub Actions（`.github/workflows/scrape.yml`）每 2 小时自动运行，把结果和去重状态提交回仓库；也可以在 Actions 页面手动点 Run workflow。
 

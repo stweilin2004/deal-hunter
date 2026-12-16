@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run scraper
-        run: python3 deal_hunter.py --state state/seen.db --out out > /dev/null
+        run: python3 deal_hunter.py --state state/seen.db --out out --window-hours 12 > /dev/null
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
