@@ -2,47 +2,227 @@
   "max_age_hours": 72,
   "user_agent": "deal-digest/1.0 (personal RSS reader)",
   "timeout_seconds": 20,
-
   "sources": [
-    {"name": "Mydealz 热门",      "url": "https://www.mydealz.de/rss/trending",      "kind": "pepper", "region": "DE", "currency": "EUR"},
-    {"name": "Mydealz 最新",      "url": "https://www.mydealz.de/rss/alles",         "kind": "pepper", "region": "DE", "currency": "EUR"},
-    {"name": "Preisjäger 热门",   "url": "https://www.preisjaeger.at/rss/trends",    "kind": "pepper", "region": "AT", "currency": "EUR"},
-    {"name": "Dealabs 热门",      "url": "https://www.dealabs.com/rss/tendance",     "kind": "pepper", "region": "FR", "currency": "EUR"},
-    {"name": "Dealabs 最新",      "url": "https://www.dealabs.com/rss/tous",         "kind": "pepper", "region": "FR", "currency": "EUR"},
-    {"name": "HotUKDeals 热门",   "url": "https://www.hotukdeals.com/rss/trending",  "kind": "pepper", "region": "UK", "currency": "GBP"},
-    {"name": "HotUKDeals 最新",   "url": "https://www.hotukdeals.com/rss/new",       "kind": "pepper", "region": "UK", "currency": "GBP"},
-    {"name": "Slickdeals 首页",   "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1", "kind": "slickdeals", "region": "US", "currency": "USD"},
-    {"name": "Fly4free",          "url": "https://www.fly4free.com/feed/",           "kind": "travel", "region": "EU", "currency": "EUR"},
-    {"name": "The Flight Deal",   "url": "https://www.theflightdeal.com/feed/",      "kind": "travel", "region": "US", "currency": "USD"}
+    {
+      "name": "Mydealz 热门",
+      "url": "https://www.mydealz.de/rss/trending",
+      "kind": "pepper",
+      "region": "DE",
+      "currency": "EUR"
+    },
+    {
+      "name": "Mydealz 最新",
+      "url": "https://www.mydealz.de/rss/alles",
+      "kind": "pepper",
+      "region": "DE",
+      "currency": "EUR"
+    },
+    {
+      "name": "Preisjäger 热门",
+      "url": "https://www.preisjaeger.at/rss/trends",
+      "kind": "pepper",
+      "region": "AT",
+      "currency": "EUR"
+    },
+    {
+      "name": "Dealabs 热门",
+      "url": "https://www.dealabs.com/rss/tendance",
+      "kind": "pepper",
+      "region": "FR",
+      "currency": "EUR"
+    },
+    {
+      "name": "Dealabs 最新",
+      "url": "https://www.dealabs.com/rss/tous",
+      "kind": "pepper",
+      "region": "FR",
+      "currency": "EUR"
+    },
+    {
+      "name": "HotUKDeals 热门",
+      "url": "https://www.hotukdeals.com/rss/trending",
+      "kind": "pepper",
+      "region": "UK",
+      "currency": "GBP"
+    },
+    {
+      "name": "HotUKDeals 最新",
+      "url": "https://www.hotukdeals.com/rss/new",
+      "kind": "pepper",
+      "region": "UK",
+      "currency": "GBP"
+    },
+    {
+      "name": "Slickdeals 首页",
+      "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+      "kind": "slickdeals",
+      "region": "US",
+      "currency": "USD"
+    },
+    {
+      "name": "Fly4free",
+      "url": "https://www.fly4free.com/feed/",
+      "kind": "travel",
+      "region": "EU",
+      "currency": "EUR"
+    },
+    {
+      "name": "The Flight Deal",
+      "url": "https://www.theflightdeal.com/feed/",
+      "kind": "travel",
+      "region": "US",
+      "currency": "USD"
+    }
   ],
-
   "error_price_keywords": [
-    "preisfehler", "price error", "pricing error", "price mistake", "error fare", "mistake fare",
-    "erreur de prix", "bug de prix", "prix bug", "glitch", "bug price", "bugpreis", "fehlerpreis"
+    "preisfehler",
+    "price error",
+    "pricing error",
+    "price mistake",
+    "error fare",
+    "mistake fare",
+    "erreur de prix",
+    "bug de prix",
+    "prix bug",
+    "glitch",
+    "bug price",
+    "bugpreis",
+    "fehlerpreis"
   ],
-
   "watchlist": [
-    {"label": "始祖鸟 Arc'teryx", "keywords": ["arc'teryx", "arcteryx", "arc’teryx", "arc teryx"], "always_show": true},
-    {"label": "The North Face 羽绒", "keywords": ["north face", "tnf "], "must_also": ["daunen", "down", "parka", "doudoune", "nuptse", "himalayan", "mcmurdo", "jacke", "jacket"], "always_show": true}
+    {
+      "label": "始祖鸟 Arc'teryx",
+      "keywords": [
+        "arc'teryx",
+        "arcteryx",
+        "arc’teryx",
+        "arc teryx"
+      ],
+      "always_show": true
+    },
+    {
+      "label": "The North Face 羽绒",
+      "keywords": [
+        "north face",
+        "tnf "
+      ],
+      "must_also": [
+        "daunen",
+        "down",
+        "parka",
+        "doudoune",
+        "nuptse",
+        "himalayan",
+        "mcmurdo",
+        "jacke",
+        "jacket"
+      ],
+      "always_show": true
+    }
   ],
-
   "electronics_keywords": [
-    "rtx", "radeon", "grafikkarte", "graphics card", "carte graphique", "gpu",
-    "monitor", "écran", "oled", "qd-oled", "fernseher", " tv", "télévision",
-    "macbook", "laptop", "notebook", "gaming pc", "mini pc", "ryzen", "core i7", "core i9", "core ultra",
-    "kamera", "camera", "appareil photo", "sony a7", "alpha 7", "nikon z", "canon eos", "fujifilm", "objektiv", "lens",
-    "ipad", "iphone", "pixel", "galaxy s", "playstation", "ps5", "xbox", "switch 2", "steam deck", "ssd", "nas"
+    "rtx",
+    "radeon",
+    "grafikkarte",
+    "graphics card",
+    "carte graphique",
+    "gpu",
+    "monitor",
+    "écran",
+    "oled",
+    "qd-oled",
+    "fernseher",
+    " tv",
+    "télévision",
+    "macbook",
+    "laptop",
+    "notebook",
+    "gaming pc",
+    "mini pc",
+    "ryzen",
+    "core i7",
+    "core i9",
+    "core ultra",
+    "kamera",
+    "camera",
+    "appareil photo",
+    "sony a7",
+    "alpha 7",
+    "nikon z",
+    "canon eos",
+    "fujifilm",
+    "objektiv",
+    "lens",
+    "ipad",
+    "iphone",
+    "pixel",
+    "galaxy s",
+    "playstation",
+    "ps5",
+    "xbox",
+    "switch 2",
+    "steam deck",
+    "ssd",
+    "nas"
   ],
-  "electronics_categories": ["elektronik", "high-tech", "electronics", "gaming", "computer", "informatique", "tech"],
-
-  "food_keywords": ["big mac", "mcdonald", "burger king", "kfc", "pizza", "döner", "kebab", "gratis essen", "free food"],
-
+  "electronics_categories": [
+    "elektronik",
+    "high-tech",
+    "electronics",
+    "gaming",
+    "computer",
+    "informatique",
+    "tech"
+  ],
+  "food_keywords": [
+    "big mac",
+    "mcdonald",
+    "burger king",
+    "kfc",
+    "pizza",
+    "döner",
+    "kebab",
+    "gratis essen",
+    "free food"
+  ],
   "thresholds": {
     "error_price_min_heat": 0,
     "electronics_min_heat": 200,
     "electronics_min_price_eur": 80,
-    "general_min_heat": 450,
+    "general_min_heat": 500,
     "discount_bonus_from_pct": 40,
-    "per_section_limit": 8
-  }
+    "per_section_limit": 8,
+    "general_min_price_eur": 50,
+    "general_min_discount_pct": 40,
+    "general_heat_without_discount": 2000,
+    "min_discount_vs_next_best_pct": 15
+  },
+  "excluded_categories": [
+    "telefon",
+    "internet",
+    "verträge",
+    "vertrag",
+    "abonnements",
+    "forfaits",
+    "mobile phone contracts",
+    "lebensmittel",
+    "groceries",
+    "épicerie",
+    "drogerie",
+    "beauty",
+    "hygiène",
+    "kultur",
+    "culture",
+    "family & kids"
+  ],
+  "excluded_keywords": [
+    "sim only",
+    "sim-only",
+    "handyvertrag",
+    "tarif",
+    "forfait",
+    "gutschein für",
+    "gift card",
+    "geschenkkarte"
+  ]
 }

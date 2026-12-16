@@ -193,7 +193,7 @@ def parse_feed(raw: bytes, src: dict) -> list[Deal]:
         elif kind == "slickdeals":
             m = re.search(r"Thumb Score:\s*([+-]?\d+)", content)
             if m:
-                d.heat = int(m.group(1)) * 6        # 粗略对齐到 Pepper 温度量级
+                d.heat = int(m.group(1)) * 3        # 粗略对齐到 Pepper 温度量级
             m = re.search(r"^(.*?)\s+has\s", summary)
             if m and len(m.group(1)) < 40:
                 d.merchant = m.group(1)
@@ -221,6 +221,8 @@ def classify(d: Deal, cfg: dict, fx: dict) -> bool:
 
     if d.heat is not None and d.heat < 0:      # 社区判定为差评的直接丢
         return False
+    if any(c in cat for c in cfg.get("excluded_categories", [])) or has_any(text, cfg.get("excluded_keywords", [])):
+        return False
 
     err = has_any(text, cfg["error_price_keywords"])
     if err and heat >= th["error_price_min_heat"]:
@@ -237,7 +239,8 @@ def classify(d: Deal, cfg: dict, fx: dict) -> bool:
         elif (has_any(text, cfg["electronics_keywords"]) or any(c in cat for c in cfg["electronics_categories"])) \
                 and heat >= th["electronics_min_heat"] and price_eur >= th["electronics_min_price_eur"]:
             d.section = "electronics"
-        elif heat >= th["general_min_heat"]:
+        elif price_eur >= th["general_min_price_eur"] and heat >= th["general_min_heat"] and (
+                heat >= th["general_heat_without_discount"] or (d.discount or 0) >= th["general_min_discount_pct"]):
             d.section = "general"
         elif any(c in cat for c in ("reisen", "voyage", "travel")) and heat >= 300:
             d.section = "travel"
@@ -439,8 +442,16 @@ def main() -> int:
             cands.append(d)
     if not args.no_enrich:
         enrich_all(cands, ua, timeout)
-    expired = [d for d in cands if d.expired]
-    fresh = sorted([d for d in cands if not d.expired], key=lambda d: -d.score)
+    # 复核后和别家最低价比，降幅太小的（普通促销）也丢掉；bug 价和长期关注不受此限
+    min_disc = cfg["thresholds"]["min_discount_vs_next_best_pct"]
+    too_small = [d for d in cands if d.discount is not None and d.discount < min_disc
+                 and d.section not in ("error", "watch")]
+    too_small += [d for d in cands if d.section == "travel" and not d.price]   # 没有价格的新闻稿
+    for d in cands:
+        if d.next_best and d.price and d.next_best <= d.price and d.section not in ("error", "watch"):
+            too_small.append(d)                              # 别家更便宜或一样，不算优惠
+    expired = [d for d in cands if d.expired] + too_small
+    fresh = sorted([d for d in cands if d not in expired], key=lambda d: -d.score)
 
     sections: dict[str, list[Deal]] = {}
     for d in fresh:
