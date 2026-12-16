@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-16 17:47
+# 捡漏雷达（最近 12 小时） · 2026-12-16 19:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 69 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
+扫描 10/10 个来源，301 条 → 新的值得看 68 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -76,12 +76,24 @@
 1. **Holiday in exciting Qatar ☪️ 🌴 Flights from several European cities + 8-night stay at the luxurious 5* Dusit hotel from €440 p.p.**  
    价格：€440（≈¥3,161） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/
+1. **Delta: Los Angeles – Kauai, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$266（≈¥1,785） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/16/delta-los-angeles-kauai-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Miami – Seattle (and vice versa). $237 (Basic Economy) / $277 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$237（≈¥1,591） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/16/delta-miami-seattle-and-vice-versa-237-basic-economy-277-regular-economy-roundtrip-including-all-taxes/
 1. **American: Washington D.C. – Honolulu, Hawaii (and vice versa). $378 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$378（≈¥2,537） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/16/american-washington-d-c-honolulu-hawaii-and-vice-versa-378-basic-economy-548-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Portland – Newark (and vice versa). $224 (Basic Economy) / $315 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$224（≈¥1,503） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/16/alaska-air-portland-newark-and-vice-versa-224-basic-economy-315-regular-economy-roundtrip-including-all-taxes/
+1. **American: Phoenix – Honolulu, Hawaii (and vice versa). $344 (Basic Economy) / $596 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$344（≈¥2,309） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/16/american-phoenix-honolulu-hawaii-and-vice-versa-344-basic-economy-596-regular-economy-roundtrip-including-all-taxes/
+1. **🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights**  
+   价格：€452（≈¥3,247） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/
 1. **Holiday in Fuerteventura for €362 p.p. 🏖️ Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
    价格：€362（≈¥2,603） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
@@ -91,6 +103,9 @@
 1. **🏛️ Boutique Edinburgh stay with Victorian character and stylish interiors for €66/double**  
    价格：€66（≈¥475） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/
+1. **American: New York – San Francisco (and vice versa). $245 (Basic Economy) / $355 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$245（≈¥1,644） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/16/american-new-york-san-francisco-and-vice-versa-245-basic-economy-355-regular-economy-roundtrip-including-all-taxes/
 1. **Wizz Air launches two new routes to one of Europe’s most picturesque lakes – Ohrid**  
    价格：? · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/wizz-air-launches-two-new-routes-to-one-of-europes-most-picturesque-lakes-ohrid/
@@ -100,42 +115,30 @@
 1. **PEAK SUMMER 2027 🛳️ ✨ Elegant 8-day cruise through the Mediterranean aboard Cunard Queen Elizabeth from €950 p.p.**  
    价格：€950（≈¥6,825） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona/
+1. **United: San Francisco – Kauai, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$266（≈¥1,785） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/16/united-san-francisco-kauai-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
+1. **American: Philadelphia – Kona, Hawaii (and vice versa). $482 (Basic Economy) / $652 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$482（≈¥3,235） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/16/american-philadelphia-kona-hawaii-and-vice-versa-482-basic-economy-652-regular-economy-roundtrip-including-all-taxes/
 1. **Business class deal! 🥂 Non-stop flights from Dusseldorf to Curaçao🦩 for €1582**  
    价格：€1,582（≈¥11,374） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/
+1. **American: Seattle – Charleston, South Carolina (and vice versa). $196 (Basic Economy) / $326 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$196（≈¥1,316） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/16/american-seattle-charleston-south-carolina-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap flights from many European cities to New York 🗽 from €363**  
    价格：€363（≈¥2,610） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/
 1. **Fare cut 💥 Cheap full-service direct flights from London to Chongqing, China for £417**  
    价格：€417（≈¥2,998） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/
+1. **United: Los Angeles – Maui, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$266（≈¥1,785） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/16/united-los-angeles-maui-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
 1. **Holiday in Fuerteventura for €365 p.p. 🌵 🌊 Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
    价格：€365（≈¥2,624） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
-1. **Break in Austria 💕 🇦🇹  Modern 4* Veluna One Hotel Salzburg from €62/double**  
-   价格：€62（≈¥446） · 商家：- · 热度：- · EU · Fly4free · 42 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-salzburg-e62/
-1. **Collection of cheap full-service flights from many European cities to Taiwan 🍜 from €419**  
-   价格：€419（≈¥3,012） · 商家：- · 热度：- · EU · Fly4free · 43 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-taiwan-e419/
-1. **Excellent last-minute fares 💥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477**  
-   价格：€477（≈¥3,429） · 商家：- · 热度：- · EU · Fly4free · 44 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/
-1. **PEAK SEASON 🌴 🥥 2-in-1 flights from many European cities to Oman & Sri Lanka from €532**  
-   价格：€532（≈¥3,825） · 商家：- · 热度：- · EU · Fly4free · 45 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/
-1. **THAILAND’S PEAK SEASON 🌴 Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526**  
-   价格：€508（≈¥3,652） · 商家：- · 热度：- · EU · Fly4free · 46 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/
-1. **Full-service flights from many European cities to the Philippines 🏝️ from £417/€510**  
-   价格：€417（≈¥2,998） · 商家：- · 热度：- · EU · Fly4free · 47 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/
-1. **Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503**  
-   价格：€503（≈¥3,616） · 商家：- · 热度：- · EU · Fly4free · 57 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/
-1. **Cheap non-stop flights from Paris to New York for €423**  
-   价格：€423（≈¥3,041） · 商家：- · 热度：- · EU · Fly4free · 58 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/
 1. **Full-service flights from Manchester to Tokyo, Japan for £574**  
    价格：€574（≈¥4,127） · 商家：- · 热度：- · EU · Fly4free · 61 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-tokyo-p574/
@@ -148,14 +151,14 @@
 1. **Cheap full-service flights from Manchester to Singapore for £495**  
    价格：€495（≈¥3,559） · 商家：- · 热度：- · EU · Fly4free · 64 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-singapore-p495/
-1. **Highly rated and central 5🌟 Occidental Praha Wilson in Prague 🥰 for €69/double**  
-   价格：€69（≈¥496） · 商家：- · 热度：- · EU · Fly4free · 65 小时前   
-   https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-prague-e69/
 
 ## 🍔 餐饮离谱低价
 1. **Ab 17.12.: Gratis Socken in der McDonald’s App**  
    价格：? · 商家：McDonald's · 热度：330° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/ab-1712-gratis-socken-in-der-mcdonalds-app-374534
+1. **Amazon Prime Members w/ Uber Eats: Free 3-Piece KFC Tenders Combo w/ $15+ KFC Order + Service Fee (Valid thru 12/22)**  
+   价格：$15（≈¥101） · 商家：- · 热度：90° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20535378-amazon-prime-members-w-uber-eats-free-3-piece-kfc-tenders-combo-w-15-kfc-order-service-fee-valid-thru-12-22
 
 ## 🔥 其他全站爆款
 1. **Telekom, Sim Only: 2mal Unlimited 5G 300Mbit/s & 2mal Rufnummermitnahme Allnet/SMS Flat, Schweiz Roaming für eff. 15,79€/Monat pro Sim-Karte**  
@@ -203,9 +206,6 @@
 1. **The Last Ninja Collection + Bonus Games (7 Spiele) | Modul ►23,54€ | Nintendo Switch | Hommage an goldene Zeiten | USK | Amazon Prime**  
    价格：€23.54（≈¥169），别家最低 €31.90，便宜 26% · 商家：Amazon · 热度：745° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398
-1. **A&o Hostels & Hotels: 1ÜN ab 59€ | 69€ inkl Frühstück | 2 Erw + bis zu 2 Kinder | Twin- oder Familienzimmer | europaweit an 42 Standorten**  
-   价格：€59（≈¥424） · 商家：Groupon · 热度：611° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/ao-hostels-hotels-1un-ab-59eur-69eur-inkl-fruhstuck-2-erw-bis-zu-2-kinder-twin-oder-familienzimmer-europaweit-an-42-standorten-2846084
 1. **Grand Theft Auto V (PS5) $10 + Free S&H**  
    价格：$10（≈¥67） · 商家：- · 热度：498° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20540655-grand-theft-auto-v-playstation-5-9-99-best-buy
@@ -215,9 +215,6 @@
 1. **5-Pc 2.2-Oz Ferrero Rocher Premium Milk Chocolate Hazelnut Box $2.25 Free Pickup on $10+**  
    价格：$2.25（≈¥15） · 商家：Walgreens [walgreens.com] · 热度：462° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20502153-5-pieces-2-2-oz-ferrero-rocher-premium-milk-chocolate-hazelnut-individually-wrapped-2-49-free-store-pick-up-on-10
-1. **Walkers 20 pack crisps classic / meaty**  
-   价格：£2.99（≈¥26） · 商家：FarmFoods · 热度：461° · UK · HotUKDeals 热门 · 6 小时前   
-   https://www.hotukdeals.com/deals/walkers-20-pack-crisps-ps299-farmfoods-5-day-special-5065773
 1. **Astro Bot PS5 gratis mit PS Plus Extra oder Premium**  
    价格：? · 商家：PlayStation Store · 热度：455° · AT · Preisjäger 热门 · 14 小时前   
    https://www.preisjaeger.at/deals/astro-bot-ps5-gratis-mit-ps-plus-extra-oder-premium-374506
