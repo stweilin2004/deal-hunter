@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 6 小时） · 2026-12-16 02:07
+# 捡漏雷达（最近 6 小时） · 2026-12-16 03:54
 
-扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
+扫描 10/10 个来源，301 条 → 新的值得看 27 条（已剔除过期 0 条）（汇率：1€≈¥7.19，1$≈¥6.70，1£≈¥8.59）
 
 ## 🐞 Bug价 / 价格错误
 1. **(Preisfehler?) Philips 50PQS9081/12 QLED-Fernseher, 50 Zoll**  
@@ -17,6 +17,9 @@
 1. **77" LG B6E Series 120Hz OLED AI 4K Smart webOS TV (2026) $1500 + Free S&H**  
    价格：$1,500（≈¥10,048） · 商家：- · 热度：462° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20514048-lg-77-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026-1499-99
+1. **65" Hisense U8 Series ULED Mini-LED 4K UHD Smart Google TV $898 + Free S&H**  
+   价格：$898（≈¥6,015） · 商家：Amazon · 热度：402° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20510940-hisense-65-u8-series-uled-mini-led-4k-uhd-smart-google-tv-65u8qg-qled-native-165hz-vrr-288-up-to-ld5600-5000-nits-hdr10-atmos-imax-enhanced-4-1-2-ch-audio-897-99
 1. **Google Pixel 11 Pro XL 256GB | Amazon.es mit Amazon Student**  
    价格：€793.31（≈¥5,704），别家最低 €999，便宜 21% · 商家：Amazon ES · 热度：242° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/google-pixel-11-pro-xl-256gb-oliva-amazones-mit-amazon-student-374498
@@ -81,6 +84,9 @@
 1. **Sid Meier's Civilization VII - Playstation 5 für 12,85€ (Amazon Prime, Joybuy Pllus)**  
    价格：€12.85（≈¥92），别家最低 €18.99，便宜 32% · 商家：Amazon · 热度：554° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/sid-meiers-civilization-vii-playstation-5-fur-1582eur-amazon-prime-joybuy-pllus-2891350
+1. **adidas Hyperboost EPHR Shoes (Various Colors) $67 or less + Free S&H**  
+   价格：$67（≈¥449） · 商家：- · 热度：714° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20471352-adidas-men-s-hyperboost-ephr-shoes-various-65-free-shipping
 1. **Interspar Onlineshop: gratis Lieferung bei Mindestbestellwert von 50 € (Ausgenommen Speditionsartikel)**  
    价格：€50（≈¥359） · 商家：INTERSPAR · 热度：637° · AT · Preisjäger 热门 · 10 小时前   
    https://www.preisjaeger.at/deals/interspar-onlineshop-gratis-lieferung-bei-mindestbestellwert-von-50-eur-ausgenommen-speditionsartikel-372052
