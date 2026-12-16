@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-16 17:17
+# 捡漏雷达（最近 12 小时） · 2026-12-16 17:47
 
 扫描 10/10 个来源，301 条 → 新的值得看 69 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
 
@@ -61,12 +61,24 @@
    https://www.preisjaeger.at/deals/hisense-55a6s-2026-55-zoll-uhd-smart-tv-4k-60-hz-374520
 
 ## ✈️ 机票 / 酒店 / 出行
+1. **Alaska Air: Dallas – Maui, Hawaii (and vice versa). $323 (Basic Economy) / $414 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$323（≈¥2,168） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/16/alaska-air-dallas-maui-hawaii-and-vice-versa-323-basic-economy-414-regular-economy-roundtrip-including-all-taxes/
 1. **American: Newark – Honolulu, Hawaii (and vice versa). $368 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$368（≈¥2,470） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/16/american-newark-honolulu-hawaii-and-vice-versa-468-basic-economy-548-regular-economy-roundtrip-including-all-taxes/
+1. **American: Chicago – Kauai, Hawaii (and vice versa). $424 (Basic Economy) / $594 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$424（≈¥2,846） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/16/american-chicago-kauai-hawaii-and-vice-versa-424-basic-economy-594-regular-economy-roundtrip-including-all-taxes/
 1. **American: Boston – Kauai, Hawaii (and vice versa). $444 (Basic Economy) / $614 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$444（≈¥2,980） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/16/american-boston-kauai-hawaii-and-vice-versa-444-basic-economy-614-regular-economy-roundtrip-including-all-taxes/
+1. **Holiday in exciting Qatar ☪️ 🌴 Flights from several European cities + 8-night stay at the luxurious 5* Dusit hotel from €440 p.p.**  
+   价格：€440（≈¥3,161） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/
+1. **Delta: Miami – Seattle (and vice versa). $237 (Basic Economy) / $277 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$237（≈¥1,591） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/16/delta-miami-seattle-and-vice-versa-237-basic-economy-277-regular-economy-roundtrip-including-all-taxes/
 1. **American: Washington D.C. – Honolulu, Hawaii (and vice versa). $378 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$378（≈¥2,537） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/16/american-washington-d-c-honolulu-hawaii-and-vice-versa-378-basic-economy-548-regular-economy-roundtrip-including-all-taxes/
@@ -139,18 +151,6 @@
 1. **Highly rated and central 5🌟 Occidental Praha Wilson in Prague 🥰 for €69/double**  
    价格：€69（≈¥496） · 商家：- · 热度：- · EU · Fly4free · 65 小时前   
    https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-prague-e69/
-1. **London Gatwick gears up for major expansion: 100,000 extra flights a year and a fully operational second runway**  
-   价格：€7（≈¥50） · 商家：- · 热度：- · EU · Fly4free · 66 小时前   
-   https://www.fly4free.com/news/london-gatwick-gears-up-for-major-expansion-100000-extra-flights-a-year-and-a-fully-operational-second-runway/
-1. **Holiday in Zanzibar from €792 p.p. 😎 🏝️  Flights from several European cities + car hire + 9-night B&B stay at beachfront hotel**  
-   价格：€792（≈¥5,694） · 商家：- · 热度：- · EU · Fly4free · 66 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e792/
-1. **Good deal 😉  Full-service flights from Berlin to Bangkok, Thailand for €537**  
-   价格：€537（≈¥3,861） · 商家：- · 热度：- · EU · Fly4free · 69 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-bangkok-e537/
-1. **Well-rated 4* hotel & spa in Florence, Tuscany 💕🍷 for €68/double**  
-   价格：€68（≈¥489） · 商家：- · 热度：- · EU · Fly4free · 70 小时前   
-   https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/
 
 ## 🍔 餐饮离谱低价
 1. **Ab 17.12.: Gratis Socken in der McDonald’s App**  
