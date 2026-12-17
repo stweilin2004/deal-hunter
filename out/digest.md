@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-17 14:08
+# 捡漏雷达 · 2026-12-17 15:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
+扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 3 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,26 +9,26 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **ComfortXL MASSAGESESSEL bei XXXLutz Marketplace mit gratis Versand**  
-   价格：€312（≈¥2,242），别家最低 €535，便宜 42% · 商家：XXXLutz · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/comfortxl-massagesessel-bei-xxxlutz-marketplace-mit-gratis-versand-374565
-1. **Volant de course Logitech G G920 Driving Force - retour de force, pédales, rotation 900°, Xbox Series X|S, Xbox One, PC**  
-   价格：€135.99（≈¥977），别家最低 €195.60，便宜 30% · 商家：Amazon · 热度：251° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/volant-de-course-logitech-g-g920-driving-force-retour-de-force-pedales-rotation-900-xbox-series-xs-xbox-one-pc-3487948
+今天没有新的值得推的。
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281**  
-   价格：€281（≈¥2,019） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/
-1. **Thailand will charge tourists to enter. Here’s how much, and when**  
-   价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
-1. **Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double**  
-   价格：€63（≈¥453） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/
+1. **Kurzurlaub für ZWEI: 3 Nächte inkl. Frühstück für 179€ gesamt | über 80 Hotels zur Wahl in DE o. EU | 29,99€ p.P. /Nacht | auch 1 Nacht mögl**  
+   价格：€179（≈¥1,286） · 商家：Netto Reisen · 热度：1140° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271
+1. **PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113**  
+   价格：€113（≈¥812） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/
+1. **Fares down💥 Cheap flights from Prague to Phuket & Bangkok, Thailand 🌴 from €462**  
+   价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/
+1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €331**  
+   价格：€331（≈¥2,377） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-今天没有新的值得推的。
+1. **Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H**  
+   价格：$149（≈¥999） · 商家：- · 热度：2643° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20517429-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-amazon
