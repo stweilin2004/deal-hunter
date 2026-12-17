@@ -1,9 +1,11 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-17 21:49
+# 捡漏雷达（最近 12 小时） · 2026-12-17 23:42
 
-扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
-今天没有新的值得推的。
+1. **[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition**  
+   价格：£3.77（≈¥32） · 商家：Steam · 热度：129° · UK · HotUKDeals 热门 · 1 小时前 疑似价格错误  
+   https://www.hotukdeals.com/deals/steampc-banishers-ghosts-of-new-eden-complete-edition-5067969
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
@@ -21,12 +23,18 @@
 1. **Gaming-Stuhl NIBE schwarz Kunstleder/rot bei Jysk**  
    价格：€90（≈¥647），别家最低 €135，便宜 33% · 商家：JYSK · 热度：247° · AT · Preisjäger 热门 · 17 小时前   
    https://www.preisjaeger.at/deals/gaming-stuhl-nibe-schwarz-kunstlederrot-bei-jysk-374541
+1. **Grand Theft Auto VI (GTA 6) - PlayStation 5 (Code in der Box) + JBL Quantum 360P, Over-Ear Gaming Kopfhörer (PVG 60 €) bei Joybuy**  
+   价格：€104（≈¥747），别家最低 €131，便宜 21% · 商家：Joybuy · 热度：399° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-playstation-5-code-in-der-box-jbl-quantum-360p-over-ear-gaming-kopfhorer-pvg-60-eur-bei-joybuy-2894463
 1. **US Mobile New Lines: 256GB Locked Google Pixel 11 Pro w/ Purchase of Annual Plan $349 (Port-In Required) + $10 S/H**  
    价格：$349（≈¥2,340） · 商家：- · 热度：303° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20538213-google-pixel-11-pro-349-regular-price-1-099-at-us-mobile
 1. **Google Pixel 10a Farbe Obsidian mit 128 GB ohne SIMlock**  
    价格：€356.99（≈¥2,565），别家最低 €429，便宜 17% · 商家：yesss! · 热度：274° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/google-pixel-10a-obsidian-mit-128-gb-ohne-simlock-374568
+1. **Carte Graphique Gigabyte Radeon RX 9070 Gaming OC 16 Go**  
+   价格：€842.97（≈¥6,054） · 商家：Amazon · 热度：204° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-radeon-rx-9070-gaming-oc-16g-3488334
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Kurzurlaub für ZWEI: 3 Nächte inkl. Frühstück für 179€ gesamt | über 80 Hotels zur Wahl in DE o. EU | 29,99€ p.P. /Nacht | auch 1 Nacht mögl**  
@@ -74,9 +82,6 @@
 1. **Alaska Air: Newark – Seattle (and vice versa). $181 (Basic Economy) / $272 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$181（≈¥1,214） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-newark-seattle-and-vice-versa-181-basic-economy-272-regular-economy-roundtrip-including-all-taxes/
-1. **Turkish Airlines flights from many European cities to Bangkok, Thailand from €518**  
-   价格：€518（≈¥3,721） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/
 1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €379**  
    价格：€379（≈¥2,723） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
@@ -116,9 +121,12 @@
 1. **Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$284（≈¥1,904） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
-1. **Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel**  
-   价格：€693（≈¥4,979） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/
+1. **Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double**  
+   价格：€63（≈¥453） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/
+1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €331**  
+   价格：€331（≈¥2,377） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
