@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-17 19:49
+# 捡漏雷达（最近 12 小时） · 2026-12-17 21:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,18 +9,9 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **HP EliteBook 830 G7 13" Laptop - IR-Kamera, Fingerprint - Intel i5 10210u, 1x 16GB RAM aufrüstbar, 256GB SSD - Notebook refurbished**  
-   价格：€249（≈¥1,789） · 商家：Hardware Online Shop · 热度：829° · DE · Mydealz 热门 · 2 小时前   
-   https://www.mydealz.de/deals/hp-elitebook-840-g7-13-laptop-ir-kamera-fingerprint-intel-i5-10210u-1x-16gb-ram-aufrustbar-256gb-ssd-notebook-refurbished-2882163
-1. **Sony Alpha a7 III 24MP Mirrorless Camera + FE 28-70mm f/3.5-5.6 OSS II Lens $1600 + Free S&H**  
-   价格：$1,600（≈¥10,739） · 商家：- · 热度：717° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20374518-24-2mp-sony-alpha-a7-iii-full-frame-mirrorless-camera-w-28-70mm-lens-1599-99-free-shipping
 1. **ComfortXL MASSAGESESSEL bei XXXLutz Marketplace mit gratis Versand**  
    价格：€312（≈¥2,242），别家最低 €535，便宜 42% · 商家：XXXLutz · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/comfortxl-massagesessel-bei-xxxlutz-marketplace-mit-gratis-versand-374565
-1. **HP OmniBook 3 Laptop: 16" 2K Touch, Ultra 7 350, 16GB DDR5, 512GB SSD $700 + Free S&H**  
-   价格：$700（≈¥4,698） · 商家：- · 热度：630° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20466867-699-99-hp-omnibook-3-16-2k-touchscreen-laptop-intel-core-7-350-16gb-ram-512gb-ssd-mica-silver
 1. **Volant de course Logitech G G920 Driving Force - retour de force, pédales, rotation 900°, Xbox Series X|S, Xbox One, PC**  
    价格：€135.99（≈¥977），别家最低 €195.60，便宜 30% · 商家：Amazon · 热度：251° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/volant-de-course-logitech-g-g920-driving-force-retour-de-force-pedales-rotation-900-xbox-series-xs-xbox-one-pc-3487948
@@ -33,9 +24,6 @@
 1. **US Mobile New Lines: 256GB Locked Google Pixel 11 Pro w/ Purchase of Annual Plan $349 (Port-In Required) + $10 S/H**  
    价格：$349（≈¥2,340） · 商家：- · 热度：303° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20538213-google-pixel-11-pro-349-regular-price-1-099-at-us-mobile
-1. **Open Box: 55" Onn 4K 60Hz LCD Smart TV (55S4V1) $119.60 + Free S&H**  
-   价格：$119.60（≈¥803） · 商家：vipoutlet via eBay · 热度：279° · US · Slickdeals 首页 · 0 小时前   
-   https://slickdeals.net/f/20449074-open-box-55-onn-55s4v1-4k-uhd-vizio-smart-tv-119-60-free-s-h-ebay
 1. **Google Pixel 10a Farbe Obsidian mit 128 GB ohne SIMlock**  
    价格：€356.99（≈¥2,565），别家最低 €429，便宜 17% · 商家：yesss! · 热度：274° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/google-pixel-10a-obsidian-mit-128-gb-ohne-simlock-374568
@@ -74,6 +62,9 @@
 1. **Full-service fligths from London to Xi’an (Terracotta Army), China for £424**  
    价格：€424（≈¥3,045） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/
+1. **🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499**  
+   价格：€499（≈¥3,584） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/
 1. **PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113**  
    价格：€113（≈¥812） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/
@@ -92,9 +83,6 @@
 1. **Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281**  
    价格：€281（≈¥2,019） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/
-1. **HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Phuket, Thailand for €548**  
-   价格：€548（≈¥3,937） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/
 1. **Thailand will charge tourists to enter. Here’s how much, and when**  
    价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
@@ -110,6 +98,9 @@
 1. **B&B stay at well-rated 4* hotel Maldives on the island of Maafushi 🏝️ from €68/double**  
    价格：€68（≈¥488） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-maafushi-e68-3/
+1. **Full-service flights from Budapest to Seoul, South Korea for €523**  
+   价格：€523（≈¥3,756） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/
 1. **Bucharest Getaway 💕 Well-rated 4* hotel for €52/double**  
    价格：€52（≈¥373） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/
@@ -122,15 +113,12 @@
 1. **United: Los Angeles – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/17/united-los-angeles-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$284（≈¥1,904） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
 1. **Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel**  
    价格：€693（≈¥4,979） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/
-1. **Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double**  
-   价格：€63（≈¥453） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/
-1. **HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Bangkok & Phuket, Thailand from €548**  
-   价格：€548（≈¥3,937） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
