@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-17 11:51
+# 捡漏雷达 · 2026-12-17 14:08
 
-扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
+扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,23 +9,23 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **PC Portable 13" Apple MacBook Neo Apple A18 Pro - 8Go Apple GPU SSD 256Go**  
-   价格：€569（≈¥4,088），别家最低 €782.64，便宜 27% · 商家：PcComponentes · 热度：547° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/apple-macbook-neo-13-apple-a18-pro-8go-apple-gpu-ssd-256go-3487916
-1. **Gaming-Stuhl NIBE schwarz Kunstleder/rot bei Jysk**  
-   价格：€90（≈¥647），别家最低 €135，便宜 33% · 商家：JYSK · 热度：247° · AT · Preisjäger 热门 · 17 小时前   
-   https://www.preisjaeger.at/deals/gaming-stuhl-nibe-schwarz-kunstlederrot-bei-jysk-374541
-1. **Google Pixel 10a Farbe Obsidian mit 128 GB ohne SIMlock**  
-   价格：€356.99（≈¥2,565），别家最低 €429，便宜 17% · 商家：yesss! · 热度：274° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/google-pixel-10a-obsidian-mit-128-gb-ohne-simlock-374568
+1. **ComfortXL MASSAGESESSEL bei XXXLutz Marketplace mit gratis Versand**  
+   价格：€312（≈¥2,242），别家最低 €535，便宜 42% · 商家：XXXLutz · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
+   https://www.preisjaeger.at/deals/comfortxl-massagesessel-bei-xxxlutz-marketplace-mit-gratis-versand-374565
+1. **Volant de course Logitech G G920 Driving Force - retour de force, pédales, rotation 900°, Xbox Series X|S, Xbox One, PC**  
+   价格：€135.99（≈¥977），别家最低 €195.60，便宜 30% · 商家：Amazon · 热度：251° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/volant-de-course-logitech-g-g920-driving-force-retour-de-force-pedales-rotation-900-xbox-series-xs-xbox-one-pc-3487948
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €379**  
-   价格：€379（≈¥2,723） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
-1. **Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514**  
-   价格：€514（≈¥3,693） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/
+1. **Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281**  
+   价格：€281（≈¥2,019） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/
+1. **Thailand will charge tourists to enter. Here’s how much, and when**  
+   价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
+1. **Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double**  
+   价格：€63（≈¥453） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
