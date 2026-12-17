@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-17 17:47
+# 捡漏雷达（最近 12 小时） · 2026-12-17 19:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 34 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -50,9 +50,18 @@
 1. **Alaska Air: Chicago – San Diego (and vice versa). $175 (Basic Economy) / $252 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$175（≈¥1,173） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-chicago-san-diego-and-vice-versa-175-basic-economy-252-regular-economy-roundtrip-including-all-taxes/
+1. **American: Los Angeles – Boston  (and vice versa). $245 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$245（≈¥1,643） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/17/american-los-angeles-boston-and-vice-versa-245-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
 1. **Alaska Air: Fort Lauderdale – San Diego (and vice versa). $208 (Basic Economy) / $299 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$208（≈¥1,395） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-fort-lauderdale-san-diego-and-vice-versa-208-basic-economy-299-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Portland – Miami (and vice versa). $224 (Basic Economy) / $315 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$224（≈¥1,502） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-portland-miami-and-vice-versa-224-basic-economy-315-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Phoenix – Seattle (and vice versa). $119 (Basic Economy) / $197 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$119（≈¥798） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-phoenix-seattle-and-vice-versa-119-basic-economy-197-regular-economy-roundtrip-including-all-taxes/
 1. **Alaska Air: New York – Maui, Hawaii (and vice versa). $420 (Basic Economy) / $518 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$420（≈¥2,816） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-new-york-maui-hawaii-and-vice-versa-420-basic-economy-518-regular-economy-roundtrip-including-all-taxes/
@@ -62,12 +71,18 @@
 1. **Cheap Lufthansa & Austrian flights from Vienna to Toronto, Canada 🍁 for €476**  
    价格：€476（≈¥3,419） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e476/
+1. **Full-service fligths from London to Xi’an (Terracotta Army), China for £424**  
+   价格：€424（≈¥3,045） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/
 1. **PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113**  
    价格：€113（≈¥812） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/
 1. **American: Washington D.C. – Los Angeles (and vice versa). $265 (Basic Economy) / $395 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$265（≈¥1,777） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/american-washington-d-c-los-angeles-and-vice-versa-265-basic-economy-395-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Newark – Seattle (and vice versa). $181 (Basic Economy) / $272 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$181（≈¥1,214） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-newark-seattle-and-vice-versa-181-basic-economy-272-regular-economy-roundtrip-including-all-taxes/
 1. **Turkish Airlines flights from many European cities to Bangkok, Thailand from €518**  
    价格：€518（≈¥3,721） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/
@@ -83,15 +98,30 @@
 1. **Thailand will charge tourists to enter. Here’s how much, and when**  
    价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
+1. **United: San Francisco – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/united-san-francisco-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
+1. **American: Philadelphia – Kauai, Hawaii (and vice versa). $516 (Basic Economy) / $686 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$516（≈¥3,460） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/17/american-philadelphia-kauai-hawaii-and-vice-versa-516-basic-economy-686-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Seattle – San Diego (and vice versa). $119 (Basic Economy) / $196 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$119（≈¥798） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-seattle-san-diego-and-vice-versa-119-basic-economy-196-regular-economy-roundtrip-including-all-taxes/
 1. **B&B stay at well-rated 4* hotel Maldives on the island of Maafushi 🏝️ from €68/double**  
    价格：€68（≈¥488） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-maafushi-e68-3/
+1. **Bucharest Getaway 💕 Well-rated 4* hotel for €52/double**  
+   价格：€52（≈¥373） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/
 1. **Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514**  
    价格：€514（≈¥3,693） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/
 1. **Fares down💥 Cheap flights from Prague to Phuket & Bangkok, Thailand 🌴 from €462**  
    价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/
+1. **United: Los Angeles – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/17/united-los-angeles-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
 1. **Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel**  
    价格：€693（≈¥4,979） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/
@@ -101,12 +131,6 @@
 1. **HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Bangkok & Phuket, Thailand from €548**  
    价格：€548（≈¥3,937） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/
-1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €331**  
-   价格：€331（≈¥2,377） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
-1. **🌊🐠 Maldives from €513! Etihad flights from several European cities**  
-   价格：€513（≈¥3,686） · 商家：- · 热度：- · EU · Fly4free · 12 小时前   
-   https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
