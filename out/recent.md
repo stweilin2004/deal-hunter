@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-16 23:44
+# 捡漏雷达（最近 12 小时） · 2026-12-17 01:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 53 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
+扫描 10/10 个来源，301 条 → 新的值得看 46 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.56）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -18,18 +18,9 @@
 1. **49" Samsung Odyssey G91SD Dual QHD 5120x1440 144Hz Curved OLED Monitor $750 + Free S&H**  
    价格：$750（≈¥5,034），原价 $800，便宜 6% · 商家：- · 热度：540° · US · Slickdeals 首页 · 0 小时前   
    https://slickdeals.net/f/20480301-49-samsung-odyssey-g91sd-dual-qhd-5120x1440-144hz-curved-oled-monitor-750-free-s-h
-1. **Casque audio sans fil Sony WH-1000XM4C – Réduction de bruit active, Bluetooth 6.0 multipoint, Hi-Res Audio, LDAC, autonomie 34 h – Noir**  
-   价格：€159.99（≈¥1,150），别家最低 €235，便宜 32% · 商家：Fnac · 热度：207° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/casque-audio-sans-fil-sony-wh-1000xm4c-reduction-de-bruit-active-bluetooth-60-multipoint-hi-res-audio-ldac-autonomie-34-h-noir-3487123
-1. **Prime Members: Nintendo Switch 2 Console w/ Nintendo Switch Sports Resort Bundle $479 + Free S&H**  
-   价格：$479（≈¥3,209） · 商家：- · 热度：444° · US · Slickdeals 首页 · 2 小时前   
-   https://slickdeals.net/f/20539632-prime-members-nintendo-switch-2-console-w-nintendo-switch-sports-resort-bundle-479-free-s-h
 1. **[Précommande] Console Nintendo Switch 2 The Duskbloods Édition Limitée**  
    价格：€489.99（≈¥3,523） · 商家：Cultura · 热度：343° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/precommande-console-nintendo-switch-2-edition-limitee-the-duskbloods-cadeau-fidelite-3487176
-1. **Carte Graphique Soyo Geforce RTX 3070 8Go**  
-   价格：€281.01（≈¥2,020） · 商家：AliExpress · 热度：287° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/carte-graphique-soyo-geforce-rtx-3070-8go-3487157
 1. **[Saturn/MM] 2x Sonos Era 100 Schwarz für 279,72 € (139,86 €/Stück) mit 15 % App-Gutschein | Offline**  
    价格：€279.72（≈¥2,010），别家最低 €378，便宜 26% · 商家：Saturn · 热度：220° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/saturn-2x-sonos-era-100-schwarz-fur-27972-eur-13986-eurstuck-mit-15-app-gutschein-offline-2896617
@@ -83,9 +74,6 @@
 1. **✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double**  
    价格：€87（≈¥625） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/
-1. **🏛️ Boutique Edinburgh stay with Victorian character and stylish interiors for €66/double**  
-   价格：€66（≈¥475） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/
 1. **American: New York – San Francisco (and vice versa). $245 (Basic Economy) / $355 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$245（≈¥1,644） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/16/american-new-york-san-francisco-and-vice-versa-245-basic-economy-355-regular-economy-roundtrip-including-all-taxes/
@@ -110,9 +98,6 @@
 1. **American: Seattle – Charleston, South Carolina (and vice versa). $196 (Basic Economy) / $326 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$196（≈¥1,316） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/16/american-seattle-charleston-south-carolina-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/
-1. **Fare cut 💥 Cheap full-service direct flights from London to Chongqing, China for £417**  
-   价格：€417（≈¥2,998） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/
 1. **🌊🐠 Maldives from €513 return! Etihad flights from several European cities**  
    价格：€513（≈¥3,686） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/
@@ -122,9 +107,6 @@
 1. **United: San Francisco – Maui, Hawaii (and vice versa). $284 (Basic Economy) / $414 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$284（≈¥1,906） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/16/united-san-francisco-maui-hawaii-and-vice-versa-284-basic-economy-414-regular-economy-roundtrip-including-all-taxes/
-1. **Holiday in Fuerteventura for €365 p.p. 🌵 🌊 Direct flights from Warsaw + 7-night stay at well-rated aparthotel**  
-   价格：€365（≈¥2,624） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/
 
 ## 🍔 餐饮离谱低价
 1. **Ab 17.12.: Gratis Socken in der McDonald’s App**  
@@ -168,9 +150,6 @@
 1. **Coca Cola Weihnachtstruck Tour 2026**  
    价格：? · 商家：Coca Cola · 热度：789° · AT · Preisjäger 热门 · 1 小时前   
    https://www.preisjaeger.at/deals/coca-cola-weihnachtstruck-372145
-1. **The Last Ninja Collection + Bonus Games (7 Spiele) | Modul ►23,54€ | Nintendo Switch | Hommage an goldene Zeiten | USK | Amazon Prime**  
-   价格：€23.54（≈¥169），别家最低 €31.90，便宜 26% · 商家：Amazon · 热度：745° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/the-last-ninja-collection-bonus-games-7-spiele-modul-2620eur-nintendo-switch-hommage-an-goldene-zeiten-usk-amazon-prime-2845398
 1. **Grand Theft Auto V (PS5) $10 + Free S&H**  
    价格：$10（≈¥67） · 商家：- · 热度：498° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20540655-grand-theft-auto-v-playstation-5-9-99-best-buy
