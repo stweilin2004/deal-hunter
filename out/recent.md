@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-17 15:52
+# 捡漏雷达（最近 12 小时） · 2026-12-17 17:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 24 条（已剔除过期 3 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 34 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -30,6 +30,9 @@
 1. **Gaming-Stuhl NIBE schwarz Kunstleder/rot bei Jysk**  
    价格：€90（≈¥647），别家最低 €135，便宜 33% · 商家：JYSK · 热度：247° · AT · Preisjäger 热门 · 17 小时前   
    https://www.preisjaeger.at/deals/gaming-stuhl-nibe-schwarz-kunstlederrot-bei-jysk-374541
+1. **US Mobile New Lines: 256GB Locked Google Pixel 11 Pro w/ Purchase of Annual Plan $349 (Port-In Required) + $10 S/H**  
+   价格：$349（≈¥2,340） · 商家：- · 热度：303° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20538213-google-pixel-11-pro-349-regular-price-1-099-at-us-mobile
 1. **Open Box: 55" Onn 4K 60Hz LCD Smart TV (55S4V1) $119.60 + Free S&H**  
    价格：$119.60（≈¥803） · 商家：vipoutlet via eBay · 热度：279° · US · Slickdeals 首页 · 0 小时前   
    https://slickdeals.net/f/20449074-open-box-55-onn-55s4v1-4k-uhd-vizio-smart-tv-119-60-free-s-h-ebay
@@ -41,9 +44,30 @@
 1. **Kurzurlaub für ZWEI: 3 Nächte inkl. Frühstück für 179€ gesamt | über 80 Hotels zur Wahl in DE o. EU | 29,99€ p.P. /Nacht | auch 1 Nacht mögl**  
    价格：€179（≈¥1,286） · 商家：Netto Reisen · 热度：1140° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271
+1. **Alaska Air: Dallas – Seattle (and vice versa). $217 (Basic Economy) / $301 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$217（≈¥1,455） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-dallas-seattle-and-vice-versa-217-basic-economy-301-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Chicago – San Diego (and vice versa). $175 (Basic Economy) / $252 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$175（≈¥1,173） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-chicago-san-diego-and-vice-versa-175-basic-economy-252-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Fort Lauderdale – San Diego (and vice versa). $208 (Basic Economy) / $299 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$208（≈¥1,395） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-fort-lauderdale-san-diego-and-vice-versa-208-basic-economy-299-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: New York – Maui, Hawaii (and vice versa). $420 (Basic Economy) / $518 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$420（≈¥2,816） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/alaska-air-new-york-maui-hawaii-and-vice-versa-420-basic-economy-518-regular-economy-roundtrip-including-all-taxes/
+1. **American: Boston – Maui, Hawaii (and vice versa). $488 (Basic Economy) / $658 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$488（≈¥3,272） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/american-boston-maui-hawaii-and-vice-versa-488-basic-economy-658-regular-economy-roundtrip-including-all-taxes/
+1. **Cheap Lufthansa & Austrian flights from Vienna to Toronto, Canada 🍁 for €476**  
+   价格：€476（≈¥3,419） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e476/
 1. **PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113**  
    价格：€113（≈¥812） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/
+1. **American: Washington D.C. – Los Angeles (and vice versa). $265 (Basic Economy) / $395 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$265（≈¥1,777） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/17/american-washington-d-c-los-angeles-and-vice-versa-265-basic-economy-395-regular-economy-roundtrip-including-all-taxes/
 1. **Turkish Airlines flights from many European cities to Bangkok, Thailand from €518**  
    价格：€518（≈¥3,721） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/
@@ -59,6 +83,9 @@
 1. **Thailand will charge tourists to enter. Here’s how much, and when**  
    价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
+1. **B&B stay at well-rated 4* hotel Maldives on the island of Maafushi 🏝️ from €68/double**  
+   价格：€68（≈¥488） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-maafushi-e68-3/
 1. **Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514**  
    价格：€514（≈¥3,693） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/
@@ -88,3 +115,6 @@
 1. **Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H**  
    价格：$149（≈¥999） · 商家：- · 热度：2643° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20517429-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-amazon
+1. **Gartenbar mit Barluke und Pultdach**  
+   价格：€1,329.40（≈¥9,547），别家最低 €1,564，便宜 15% · 商家：OTTO · 热度：2513° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/gartenbar-mit-barluke-und-pultdach-2886378
