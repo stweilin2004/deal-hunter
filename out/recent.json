@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T14:01:49.661365+00:00",
+ "generated_at": "2026-12-18T15:48:48.992068+00:00",
  "window_hours": 12,
  "fx_to_cny": {
-  "EUR": 7.1818,
+  "EUR": 7.1757,
   "CNY": 1.0,
-  "USD": 6.705069554663431,
-  "GBP": 8.565260948382788
+  "USD": 6.703755605381166,
+  "GBP": 8.578447781178271
  },
  "errors": [],
  "deals": [
@@ -117,6 +117,41 @@
     "link": "https://www.mydealz.de/deals/tokio-japan-11-nachte-im-4-tokyo-city-view-hotel-tabata-station-inkl-flug-ab-frankfurt-2-koffer-1159eur-pp-jan-feb-2863675"
    },
    "first_seen": "2026-12-18T08:15:49.663299+00:00"
+  },
+  {
+   "source": "Mydealz 热门",
+   "region": "DE",
+   "title": "Skiurlaub: 3 Nächte in Tirol mit All Inclusive + SKIPASS | 578€ für 2 Personen | Kids bis 6J. übernachten kostenfrei",
+   "link": "https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882",
+   "guid": "https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882",
+   "published": "2026-12-18T15:37:59+01:00",
+   "currency": "EUR",
+   "price": 578.0,
+   "original": null,
+   "heat": 675,
+   "merchant": "Urlaubspiraten",
+   "category": "Urlaub & Reisen",
+   "summary": "578€ - Urlaubspiraten Wer diese Saison günstig in den Skiurlaub möchte, für den haben wir jetzt ein Angebot mit top Preis-Leistungs-Verhältnis, bestehend aus Unterkunft, V...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": 669.0986037347222,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Skiurlaub: 3 Nächte in Tirol mit All Inclusive + SKIPASS | 578€ für 2 Personen | Kids bis 6J. übernachten kostenfrei",
+    "price": "€578（≈¥4,148）",
+    "merchant": "Urlaubspiraten",
+    "heat": "675°",
+    "where": "DE · Mydealz 热门",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882"
+   },
+   "first_seen": "2026-12-18T15:48:48.992068+00:00"
   },
   {
    "source": "Mydealz 热门",
@@ -292,6 +327,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/"
    },
    "first_seen": "2026-12-18T14:01:49.661365+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/",
+   "guid": "https://www.fly4free.com/?p=786111",
+   "published": "2026-12-18T15:00:04+00:00",
+   "currency": "EUR",
+   "price": 1649.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "This is a very interesting Business Class fare to East Africa: Paris → Kigali → Zanzibar and back for €1649 return, with Business Class on every sector. The best part is the long-haul flight. The Paris–Kigali sector takes around 8.5 hours and is scheduled on an Airbus A330, while Kigali–Zanzibar takes around 2.5 hours on a Boeing 737-800.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.0611102472222225,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris",
+    "price": "€1,649（≈¥11,833）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/"
+   },
+   "first_seen": "2026-12-18T15:48:48.992068+00:00"
   },
   {
    "source": "Fly4free",
@@ -537,6 +607,41 @@
     "link": "https://www.mydealz.de/deals/sony-playstation-5-slim-fur-60699eur-cdiscount-2897748"
    },
    "first_seen": "2026-12-18T11:51:45.256406+00:00"
+  },
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Ecran PC 24,5\" AOC Agon Pro AG256FS - FHD, 390Hz",
+   "link": "https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138",
+   "guid": "https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138",
+   "published": "2026-12-18T14:21:29+01:00",
+   "currency": "EUR",
+   "price": 126.76,
+   "original": null,
+   "heat": 237,
+   "merchant": "JoyBuy",
+   "category": "High-Tech",
+   "summary": "126,76€ - JoyBuy Points forts du produit Dalle Fast IPS 24,5 pouces – résolution Full HD (1920×1080), taux de rafraîchissement 390 Hz (360 Hz n...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 224.7236089611111,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Ecran PC 24,5\" AOC Agon Pro AG256FS - FHD, 390Hz",
+    "price": "€126.76（≈¥910）",
+    "merchant": "JoyBuy",
+    "heat": "237°",
+    "where": "FR · Dealabs 热门",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138"
+   },
+   "first_seen": "2026-12-18T15:48:48.992068+00:00"
   },
   {
    "source": "Dealabs 热门",
