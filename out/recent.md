@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 21:46
+# 捡漏雷达（最近 12 小时） · 2026-12-18 23:42
 
-扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Steam Bug (Preisfehler) Gratis The Train Simulator Classic beim kostenlosen Kauf von The Holiday Express DLC**  
@@ -19,9 +19,6 @@
    https://slickdeals.net/f/20541201-the-north-face-men-s-tekware-jacket-bark-mist-48-72
 
 ## 💻 高价值电子产品（社区高热度）
-1. **KTC H27D9 - 27" Monitor | WQHD 2560×1440, 100Hz (OC 120Hz), IPS-Panel, HDR10, Adaptive Sync, 99% sRGB, 95% DCI-P3, 2x HDMI 2.0 & 1x DP 1.4**  
-   价格：€95.99（≈¥689），别家最低 €129.99，便宜 26% · 商家：Joybuy · 热度：692° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301
 1. **Appareil Photo Hybride Nikon Z5 + Objectif Nikkor Z 24-50 f 4-6,3, Garantie 5 ans - Noir**  
    价格：€599（≈¥4,298），别家最低 €799，便宜 25% · 商家：Nikon · 热度：301° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/appareil-photo-hybride-nikon-z5-objectif-nikkor-z-24-50-f-4-63-garantie-5-ans-noir-3488815
@@ -66,9 +63,6 @@
 1. **Singapore Air: Los Angeles – Kuala Lumpur, Malaysia. $628. Roundtrip, including all Taxes**  
    价格：$628（≈¥4,210） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/18/singapore-air-los-angeles-kuala-lumpur-malaysia-628-roundtrip-including-all-taxes/
-1. **Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista  for €283**  
-   价格：€283（≈¥2,032） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/
 1. **Air Canada: Portland – Hong Kong. $781. Roundtrip, including all Taxes**  
    价格：$781（≈¥5,236） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/air-canada-portland-hong-kong-781-roundtrip-including-all-taxes/
@@ -102,9 +96,6 @@
 1. **SPRING 2027 🚢✨ Egypt → spectacular Suez Canal → Greek islands! 7-night cruise for €699 p.p.**  
    价格：€699（≈¥5,016） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/
-1. **HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536**  
-   价格：€536（≈¥3,849） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/
 1. **Red Sea escape 🌊 🐠 Holiday in Hurghada, Egypt for €381 p.p: Flights from Prague + 7-night All Inclusive stay at well-rated 4* resort**  
    价格：€381（≈¥2,736） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/
