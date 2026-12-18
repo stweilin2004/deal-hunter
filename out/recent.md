@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 19:53
+# 捡漏雷达（最近 12 小时） · 2026-12-18 21:46
 
 扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
@@ -14,18 +14,14 @@
    https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-今天没有新的值得推的。
+1. **Select Locations: The North Face Men's Tekware Jacket (Bark Mist, size S, M) $36.55 + Store Pick Up**  
+   价格：$36.55（≈¥245） · 商家：- · 热度：63° · US · Slickdeals 首页 · 1 小时前 The North Face 羽绒  
+   https://slickdeals.net/f/20541201-the-north-face-men-s-tekware-jacket-bark-mist-48-72
 
 ## 💻 高价值电子产品（社区高热度）
 1. **KTC H27D9 - 27" Monitor | WQHD 2560×1440, 100Hz (OC 120Hz), IPS-Panel, HDR10, Adaptive Sync, 99% sRGB, 95% DCI-P3, 2x HDMI 2.0 & 1x DP 1.4**  
    价格：€95.99（≈¥689），别家最低 €129.99，便宜 26% · 商家：Joybuy · 热度：692° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301
-1. **Garmin fēnix 8 Smartwatch | 51 mm | MicroLED (ohne LTE/Satellit) um 699 Euro bei iBood**  
-   价格：€699（≈¥5,020），别家最低 €1,435.66，便宜 51% · 商家：iBOOD · 热度：200° · AT · Preisjäger 热门 · 18 小时前   
-   https://www.preisjaeger.at/deals/garmin-fenix-8-smartwatch-51-mm-microled-ohne-ltesatellit-um-699-euro-bei-ibood-374567
-1. **Infraworld Sauna Panorama Complete Multifunktionssauna (210 x 208 cm) inkl. Infrarotstrahler + Saunaset | 50mm - B-Ware**  
-   价格：€3,963.38（≈¥28,464） · 商家：Mein Saunashop · 热度：425° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326
 1. **Appareil Photo Hybride Nikon Z5 + Objectif Nikkor Z 24-50 f 4-6,3, Garantie 5 ans - Noir**  
    价格：€599（≈¥4,298），别家最低 €799，便宜 25% · 商家：Nikon · 热度：301° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/appareil-photo-hybride-nikon-z5-objectif-nikkor-z-24-50-f-4-63-garantie-5-ans-noir-3488815
@@ -49,15 +45,12 @@
    https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Tokio (Japan): 11 Nächte im 4*-Tokyo City View Hotel Tabata-Station | inkl. Flug ab Frankfurt & 2 Koffer | 1.139€ p.P. | Jan-Feb**  
-   价格：€2,278（≈¥16,360） · 商家：weloveholidays · 热度：1598° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/tokio-japan-11-nachte-im-4-tokyo-city-view-hotel-tabata-station-inkl-flug-ab-frankfurt-2-koffer-1159eur-pp-jan-feb-2863675
+1. **Funchal, Madeira (Portugal): 7 Nächte im 5*-The Editory Ocean Way | inkl. Direktflug & Frühstück | 589€ p.P. | Neueröffnung 2025 | Jan**  
+   价格：€1,178（≈¥8,453） · 商家：Urlaubspiraten · 热度：1770° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214
 1. **Skiurlaub: 3 Nächte in Tirol mit All Inclusive + SKIPASS | 578€ für 2 Personen | Kids bis 6J. übernachten kostenfrei**  
    价格：€578（≈¥4,148） · 商家：Urlaubspiraten · 热度：675° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882
-1. **Kolberg (Polen): 2 Nächte im 5*-Marine Hotel by Zdrojowa | inkl. Frühstück | direkt am Strand | Spa | 2 Personen für 194€ (97€ p.P.)**  
-   价格：€194（≈¥1,393），别家最低 €251，便宜 23% · 商家：Secret Escapes · 热度：354° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/kolberg-polen-2-nachte-im-5-marine-hotel-by-zdrojowa-inkl-fruhstuck-direkt-am-strand-spa-2-personen-fur-194eur-97eur-pp-2864330
 1. **Korean Air: Dallas – Bali, Indonesia. $944. Roundtrip, including all Taxes**  
    价格：$944（≈¥6,328） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/18/korean-air-dallas-bali-indonesia-944-roundtrip-including-all-taxes/
@@ -82,9 +75,6 @@
 1. **United: Newark – Seoul, South Korea. $743 (Basic Economy) / $1,023 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$743（≈¥4,981） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/united-newark-seoul-south-korea-743-basic-economy-1023-regular-economy-roundtrip-including-all-taxes/
-1. **Full-service flights from Paris to Bali, Indonesia 🌴 for €576**  
-   价格：€576（≈¥4,137） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/
 1. **American: Phoenix – Newark (and vice versa).  $257 (Basic Economy) / $387 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$257（≈¥1,723） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/american-phoenix-newark-and-vice-versa-257-basic-economy-387-regular-economy-roundtrip-including-all-taxes/
@@ -94,6 +84,9 @@
 1. **Scandinavian Airlines: Boston – Helsinki, Finland. $394 (Basic Economy) / $494 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$394（≈¥2,641） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-boston-helsinki-finland-394-basic-economy-494-regular-economy-roundtrip-including-all-taxes/
+1. **🏝️ Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double**  
+   价格：€106（≈¥761） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/
 1. **💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris**  
    价格：€1,649（≈¥11,833） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/
@@ -121,9 +114,15 @@
 1. **Qatar Airways: Philadelphia – Dubai, United Arab Emirates. $846. Roundtrip, including all Taxes**  
    价格：$846（≈¥5,671） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/18/qatar-airways-philadelphia-dubai-united-arab-emirates-846-roundtrip-including-all-taxes/
+1. **Bargain fares with one of the best airlines in the world! 😎  Full-service Emirates flights from Naples to Bangkok, Thailand from €547**  
+   价格：€547（≈¥3,925） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/emirates-flights-to-bangkok/
 1. **Scandinavian Airlines: Seattle – Copenhagen, Denmark. $449 (Basic Economy) / $549 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$449（≈¥3,010） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-seattle-copenhagen-denmark-449-basic-economy-549-regular-economy-roundtrip-including-all-taxes/
+1. **United: San Francisco – Seoul, South Korea. $653 (Basic Economy) / $933 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$653（≈¥4,378） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/18/united-san-francisco-seoul-south-korea-653-basic-economy-933-regular-economy-roundtrip-including-all-taxes-3/
 1. **🇳🇦 Namibia from €561 return with Lufthansa Group flights from Stockholm and Oslo**  
    价格：€561（≈¥4,026） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/
