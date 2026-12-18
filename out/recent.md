@@ -1,11 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 09:57
+# 捡漏雷达（最近 12 小时） · 2026-12-18 11:51
 
-扫描 10/10 个来源，301 条 → 新的值得看 14 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
-1. **[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition**  
-   价格：£3.77（≈¥32） · 商家：Steam · 热度：129° · UK · HotUKDeals 热门 · 1 小时前 疑似价格错误  
-   https://www.hotukdeals.com/deals/steampc-banishers-ghosts-of-new-eden-complete-edition-5067969
+1. **Steam Bug (Preisfehler) Gratis The Train Simulator Classic beim kostenlosen Kauf von The Holiday Express DLC**  
+   价格：? · 商家：Steam · 热度：792° · DE · Mydealz 热门 · 0 小时前 疑似价格错误  
+   https://www.mydealz.de/deals/steam-bug-preisfehler-gratis-the-train-simulator-classic-beim-kostenlosen-kauf-von-the-holiday-express-dlc-2897751
+1. **Menu Best Of Big Mac Secret Santa en Click-and-Collect - McDonald's Levallois Wilson (92)**  
+   价格：€2.50（≈¥18），别家最低 €10.80，便宜 77% · 商家：McDonald's · 热度：42° · FR · Dealabs 最新 · 1 小时前 疑似价格错误  
+   https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
@@ -23,15 +26,15 @@
 1. **Infraworld Sauna Panorama Complete Multifunktionssauna (210 x 208 cm) inkl. Infrarotstrahler + Saunaset | 50mm - B-Ware**  
    价格：€3,963.38（≈¥28,464） · 商家：Mein Saunashop · 热度：425° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326
-1. **Grand Theft Auto VI (GTA 6) - PlayStation 5 (Code in der Box) + JBL Quantum 360P, Over-Ear Gaming Kopfhörer (PVG 60 €) bei Joybuy**  
-   价格：€104（≈¥747），别家最低 €131，便宜 21% · 商家：Joybuy · 热度：399° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-playstation-5-code-in-der-box-jbl-quantum-360p-over-ear-gaming-kopfhorer-pvg-60-eur-bei-joybuy-2894463
+1. **Sony PlayStation 5 Slim für 606,99€ (Cdiscount)**  
+   价格：€606.99（≈¥4,359），站方参考价 €819.99 · 商家：Cdiscount · 热度：265° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/sony-playstation-5-slim-fur-60699eur-cdiscount-2897748
 1. **Select Samsung EPP/EDU: 1TB Galaxy S26 Ultra Unlocked Smartphone + $300 Credit $845 + Free S&H**  
    价格：$300（≈¥2,012） · 商家：- · 热度：204° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20550717-samsung-edu-epp-galaxy-s26-ultra-1-tb-with-300-for-accessories-for-844-99
-1. **Carte Graphique Gigabyte Radeon RX 9070 Gaming OC 16 Go**  
-   价格：€842.97（≈¥6,054） · 商家：Amazon · 热度：204° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/carte-graphique-gigabyte-radeon-rx-9070-gaming-oc-16g-3488334
+1. **Mémoire PC RAM 32 Go (2x16Go) GeIL Spear V - DDR5, 6000Mhz, CL36, Intel XMP, AMD Expo**  
+   价格：€444（≈¥3,189） · 商家：Alternate · 热度：201° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579
 1. **XGIMI Elfin Flip 4K RGB-Triple-Laser Google TV Heimkino Projektor mit bis zu 200-Zoll bei Mediamarkt**  
    价格：€759（≈¥5,451），别家最低 €999，便宜 24% · 商家：MediaMarkt · 热度：200° · AT · Preisjäger 热门 · 11 小时前   
    https://www.preisjaeger.at/deals/xgimi-elfin-flip-4k-rgb-triple-laser-google-tv-heimkino-projektor-mit-bis-zu-200-zoll-bei-mediamarkt-374575
@@ -43,6 +46,9 @@
 1. **Kolberg (Polen): 2 Nächte im 5*-Marine Hotel by Zdrojowa | inkl. Frühstück | direkt am Strand | Spa | 2 Personen für 194€ (97€ p.P.)**  
    价格：€194（≈¥1,393），别家最低 €251，便宜 23% · 商家：Secret Escapes · 热度：354° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/kolberg-polen-2-nachte-im-5-marine-hotel-by-zdrojowa-inkl-fruhstuck-direkt-am-strand-spa-2-personen-fur-194eur-97eur-pp-2864330
+1. **❤️‍🔥 4-star Lisbon stay with seriously bold interiors — from just €81/double**  
+   价格：€81（≈¥582） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/
 1. **Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista  for €283**  
    价格：€283（≈¥2,032） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/
@@ -52,6 +58,9 @@
 1. **HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536**  
    价格：€536（≈¥3,849） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/
+1. **Red Sea escape 🌊 🐠 Holiday in Hurghada, Egypt for €381 p.p: Flights from Prague + 7-night All Inclusive stay at well-rated 4* resort**  
+   价格：€381（≈¥2,736） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
