@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 11:51
+# 捡漏雷达（最近 12 小时） · 2026-12-18 14:01
 
 扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
@@ -20,24 +20,18 @@
 1. **Garmin fēnix 8 Smartwatch | 51 mm | MicroLED (ohne LTE/Satellit) um 699 Euro bei iBood**  
    价格：€699（≈¥5,020），别家最低 €1,435.66，便宜 51% · 商家：iBOOD · 热度：200° · AT · Preisjäger 热门 · 18 小时前   
    https://www.preisjaeger.at/deals/garmin-fenix-8-smartwatch-51-mm-microled-ohne-ltesatellit-um-699-euro-bei-ibood-374567
-1. **Lunettes connectées IA Oakley Meta Vanguard - Caméra 12 Mpx, Vidéo 3K, Autonomie 9h**  
-   价格：€274（≈¥1,968），别家最低 €466.65，便宜 41% · 商家：Boulanger · 热度：210° · FR · Dealabs 热门 · 4 小时前   
-   https://www.dealabs.com/bons-plans/lunettes-connectees-ia-oakley-meta-vanguard-camera-12-mpx-video-3k-autonomie-9h-3488278
 1. **Infraworld Sauna Panorama Complete Multifunktionssauna (210 x 208 cm) inkl. Infrarotstrahler + Saunaset | 50mm - B-Ware**  
    价格：€3,963.38（≈¥28,464） · 商家：Mein Saunashop · 热度：425° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326
 1. **Sony PlayStation 5 Slim für 606,99€ (Cdiscount)**  
    价格：€606.99（≈¥4,359），站方参考价 €819.99 · 商家：Cdiscount · 热度：265° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/sony-playstation-5-slim-fur-60699eur-cdiscount-2897748
-1. **Select Samsung EPP/EDU: 1TB Galaxy S26 Ultra Unlocked Smartphone + $300 Credit $845 + Free S&H**  
-   价格：$300（≈¥2,012） · 商家：- · 热度：204° · US · Slickdeals 首页 · 2 小时前   
-   https://slickdeals.net/f/20550717-samsung-edu-epp-galaxy-s26-ultra-1-tb-with-300-for-accessories-for-844-99
+1. **[Client Sosh] Smartphone 6,3" Google Pixel 11 - RAM 12 Go, 256 Go (Via 100€ d'ODR Google & 100€ de Bonus Reprise)**  
+   价格：€479（≈¥3,440） · 商家：Sosh · 热度：200° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/client-sosh-smartphone-63-google-pixel-11-256-go-via-100eur-dodr-google-100eur-de-bonus-reprise-3488669
 1. **Mémoire PC RAM 32 Go (2x16Go) GeIL Spear V - DDR5, 6000Mhz, CL36, Intel XMP, AMD Expo**  
    价格：€444（≈¥3,189） · 商家：Alternate · 热度：201° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/memoire-vive-geil-spear-v-32-go-ddr5-6000-cl36-2x-16-go-3488579
-1. **XGIMI Elfin Flip 4K RGB-Triple-Laser Google TV Heimkino Projektor mit bis zu 200-Zoll bei Mediamarkt**  
-   价格：€759（≈¥5,451），别家最低 €999，便宜 24% · 商家：MediaMarkt · 热度：200° · AT · Preisjäger 热门 · 11 小时前   
-   https://www.preisjaeger.at/deals/xgimi-elfin-flip-4k-rgb-triple-laser-google-tv-heimkino-projektor-mit-bis-zu-200-zoll-bei-mediamarkt-374575
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Tokio (Japan): 11 Nächte im 4*-Tokyo City View Hotel Tabata-Station | inkl. Flug ab Frankfurt & 2 Koffer | 1.139€ p.P. | Jan-Feb**  
@@ -55,6 +49,12 @@
 1. **Full-service flights from Paris to Bali, Indonesia 🌴 for €576**  
    价格：€576（≈¥4,137） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/
+1. **DON’T MISS 🚨 Open-jaw full-service flights from Vienna to Bangkok, Thailand from €385**  
+   价格：€385（≈¥2,765） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/
+1. **🌵🌊 A completely different Mexico! Baja California from Europe from €462 return**  
+   价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/
 1. **HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536**  
    价格：€536（≈¥3,849） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/
