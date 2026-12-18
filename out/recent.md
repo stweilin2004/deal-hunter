@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 05:53
+# 捡漏雷达（最近 12 小时） · 2026-12-18 08:15
 
-扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 14 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition**  
@@ -11,9 +11,15 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
+1. **Garmin fēnix 8 Smartwatch | 51 mm | MicroLED (ohne LTE/Satellit) um 699 Euro bei iBood**  
+   价格：€699（≈¥5,020），别家最低 €1,435.66，便宜 51% · 商家：iBOOD · 热度：200° · AT · Preisjäger 热门 · 18 小时前   
+   https://www.preisjaeger.at/deals/garmin-fenix-8-smartwatch-51-mm-microled-ohne-ltesatellit-um-699-euro-bei-ibood-374567
 1. **Lunettes connectées IA Oakley Meta Vanguard - Caméra 12 Mpx, Vidéo 3K, Autonomie 9h**  
    价格：€274（≈¥1,968），别家最低 €466.65，便宜 41% · 商家：Boulanger · 热度：210° · FR · Dealabs 热门 · 4 小时前   
    https://www.dealabs.com/bons-plans/lunettes-connectees-ia-oakley-meta-vanguard-camera-12-mpx-video-3k-autonomie-9h-3488278
+1. **Infraworld Sauna Panorama Complete Multifunktionssauna (210 x 208 cm) inkl. Infrarotstrahler + Saunaset | 50mm - B-Ware**  
+   价格：€3,963.38（≈¥28,464） · 商家：Mein Saunashop · 热度：425° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326
 1. **Grand Theft Auto VI (GTA 6) - PlayStation 5 (Code in der Box) + JBL Quantum 360P, Over-Ear Gaming Kopfhörer (PVG 60 €) bei Joybuy**  
    价格：€104（≈¥747），别家最低 €131，便宜 21% · 商家：Joybuy · 热度：399° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-playstation-5-code-in-der-box-jbl-quantum-360p-over-ear-gaming-kopfhorer-pvg-60-eur-bei-joybuy-2894463
@@ -28,42 +34,21 @@
    https://www.preisjaeger.at/deals/xgimi-elfin-flip-4k-rgb-triple-laser-google-tv-heimkino-projektor-mit-bis-zu-200-zoll-bei-mediamarkt-374575
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **American: Los Angeles – Boston  (and vice versa). $245 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$245（≈¥1,643） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/17/american-los-angeles-boston-and-vice-versa-245-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
-1. **Alaska Air: Portland – Miami (and vice versa). $224 (Basic Economy) / $315 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$224（≈¥1,502） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/17/alaska-air-portland-miami-and-vice-versa-224-basic-economy-315-regular-economy-roundtrip-including-all-taxes/
-1. **Alaska Air: Phoenix – Seattle (and vice versa). $119 (Basic Economy) / $197 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$119（≈¥798） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/17/alaska-air-phoenix-seattle-and-vice-versa-119-basic-economy-197-regular-economy-roundtrip-including-all-taxes/
-1. **Full-service fligths from London to Xi’an (Terracotta Army), China for £424**  
-   价格：€424（≈¥3,045） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/
+1. **Tokio (Japan): 11 Nächte im 4*-Tokyo City View Hotel Tabata-Station | inkl. Flug ab Frankfurt & 2 Koffer | 1.139€ p.P. | Jan-Feb**  
+   价格：€2,278（≈¥16,360） · 商家：weloveholidays · 热度：1598° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/tokio-japan-11-nachte-im-4-tokyo-city-view-hotel-tabata-station-inkl-flug-ab-frankfurt-2-koffer-1159eur-pp-jan-feb-2863675
+1. **Kolberg (Polen): 2 Nächte im 5*-Marine Hotel by Zdrojowa | inkl. Frühstück | direkt am Strand | Spa | 2 Personen für 194€ (97€ p.P.)**  
+   价格：€194（≈¥1,393），别家最低 €251，便宜 23% · 商家：Secret Escapes · 热度：354° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/kolberg-polen-2-nachte-im-5-marine-hotel-by-zdrojowa-inkl-fruhstuck-direkt-am-strand-spa-2-personen-fur-194eur-97eur-pp-2864330
+1. **Full-service flights from Paris to Bali, Indonesia 🌴 for €576**  
+   价格：€576（≈¥4,137） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/
 1. **🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499**  
    价格：€499（≈¥3,584） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/
-1. **Alaska Air: Newark – Seattle (and vice versa). $181 (Basic Economy) / $272 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$181（≈¥1,214） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/17/alaska-air-newark-seattle-and-vice-versa-181-basic-economy-272-regular-economy-roundtrip-including-all-taxes/
-1. **United: San Francisco – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/17/united-san-francisco-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
-1. **American: Philadelphia – Kauai, Hawaii (and vice versa). $516 (Basic Economy) / $686 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$516（≈¥3,460） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/17/american-philadelphia-kauai-hawaii-and-vice-versa-516-basic-economy-686-regular-economy-roundtrip-including-all-taxes/
-1. **Alaska Air: Seattle – San Diego (and vice versa). $119 (Basic Economy) / $196 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$119（≈¥798） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/17/alaska-air-seattle-san-diego-and-vice-versa-119-basic-economy-196-regular-economy-roundtrip-including-all-taxes/
 1. **Full-service flights from Budapest to Seoul, South Korea for €523**  
    价格：€523（≈¥3,756） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/
-1. **Bucharest Getaway 💕 Well-rated 4* hotel for €52/double**  
-   价格：€52（≈¥373） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/
-1. **United: Los Angeles – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/17/united-los-angeles-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
 1. **Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$284（≈¥1,904） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
