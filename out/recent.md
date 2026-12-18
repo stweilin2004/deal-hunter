@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 15:48
+# 捡漏雷达（最近 12 小时） · 2026-12-18 17:45
 
-扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 2 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 32 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Steam Bug (Preisfehler) Gratis The Train Simulator Classic beim kostenlosen Kauf von The Holiday Express DLC**  
@@ -9,6 +9,9 @@
 1. **Menu Best Of Big Mac Secret Santa en Click-and-Collect - McDonald's Levallois Wilson (92)**  
    价格：€2.50（≈¥18），别家最低 €10.80，便宜 77% · 商家：McDonald's · 热度：42° · FR · Dealabs 最新 · 1 小时前 疑似价格错误  
    https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703
+1. **Wharfedale Super Denton 3-Wege-Lautsprecher**  
+   价格：€750（≈¥5,382），别家最低 €1,178，便宜 36% · 商家：Stassen Hifi · 热度：127° · DE · Mydealz 热门 · 1 小时前 疑似价格错误  
+   https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
@@ -23,12 +26,21 @@
 1. **Infraworld Sauna Panorama Complete Multifunktionssauna (210 x 208 cm) inkl. Infrarotstrahler + Saunaset | 50mm - B-Ware**  
    价格：€3,963.38（≈¥28,464） · 商家：Mein Saunashop · 热度：425° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/infraworld-sauna-panorama-complete-multifunktionssauna-210-x-208-cm-inkl-infrarotstrahler-saunaset-50mm-b-ware-2889326
+1. **Appareil Photo Hybride Nikon Z5 + Objectif Nikkor Z 24-50 f 4-6,3, Garantie 5 ans - Noir**  
+   价格：€599（≈¥4,298），别家最低 €799，便宜 25% · 商家：Nikon · 热度：301° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/appareil-photo-hybride-nikon-z5-objectif-nikkor-z-24-50-f-4-63-garantie-5-ans-noir-3488815
 1. **Sony PlayStation 5 Slim für 606,99€ (Cdiscount)**  
    价格：€606.99（≈¥4,359），站方参考价 €819.99 · 商家：Cdiscount · 热度：265° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/sony-playstation-5-slim-fur-60699eur-cdiscount-2897748
 1. **Ecran PC 24,5" AOC Agon Pro AG256FS - FHD, 390Hz**  
    价格：€126.76（≈¥910） · 商家：JoyBuy · 热度：237° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138
+1. **Ecran PC 27" Acer Nitro VG271UM3 - QHD, 2560x1440, IPS, 180Hz, FreeSync Premium**  
+   价格：€101.99（≈¥732） · 商家：JoyBuy · 热度：220° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/ecran-gaming-pc-27-acer-nitro-vg271um3-qhd-2560x1440-ips-180-hz-freesync-premium-3488773
+1. **Volkswagen Golf Life 1.5TSI|5 Jahre Garantie|schwenkbare AHK|Kamera|Sitzheizung+Lenkradheizung|Massagesitz|Memory|Verschiedene Farben|EU TZ.**  
+   价格：€21,980（≈¥157,722） · 商家：- · 热度：212° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/volkswagen-golf-life-15tsi5-jahre-garantieschwenkbare-ahkkamerasitzheizunglenkradheizungmassagesitzmemoryverschiedene-farbeneu-tz-2897940
 1. **[Client Sosh] Smartphone 6,3" Google Pixel 11 - RAM 12 Go, 256 Go (Via 100€ d'ODR Google & 100€ de Bonus Reprise)**  
    价格：€479（≈¥3,440） · 商家：Sosh · 热度：200° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/client-sosh-smartphone-63-google-pixel-11-256-go-via-100eur-dodr-google-100eur-de-bonus-reprise-3488669
@@ -46,24 +58,45 @@
 1. **Kolberg (Polen): 2 Nächte im 5*-Marine Hotel by Zdrojowa | inkl. Frühstück | direkt am Strand | Spa | 2 Personen für 194€ (97€ p.P.)**  
    价格：€194（≈¥1,393），别家最低 €251，便宜 23% · 商家：Secret Escapes · 热度：354° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/kolberg-polen-2-nachte-im-5-marine-hotel-by-zdrojowa-inkl-fruhstuck-direkt-am-strand-spa-2-personen-fur-194eur-97eur-pp-2864330
+1. **Korean Air: Dallas – Bali, Indonesia. $944. Roundtrip, including all Taxes**  
+   价格：$944（≈¥6,328） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/18/korean-air-dallas-bali-indonesia-944-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: Chicago – Bergen, Norway. $517 (Basic Economy) / $617 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$517（≈¥3,466） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-chicago-bergen-norway-517-basic-economy-617-regular-economy-roundtrip-including-all-taxes/
 1. **❤️‍🔥 4-star Lisbon stay with seriously bold interiors — from just €81/double**  
    价格：€81（≈¥582） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/
+1. **United: Miami – Manila, Philippines. $929 (Basic Economy) / $1,169 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$929（≈¥6,228） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/18/united-miami-manila-philippines-929-basic-economy-1169-regular-economy-roundtrip-including-all-taxes-2/
 1. **Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista  for €283**  
    价格：€283（≈¥2,032） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/
+1. **United: Newark – Seoul, South Korea. $743 (Basic Economy) / $1,023 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$743（≈¥4,981） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/18/united-newark-seoul-south-korea-743-basic-economy-1023-regular-economy-roundtrip-including-all-taxes/
 1. **Full-service flights from Paris to Bali, Indonesia 🌴 for €576**  
    价格：€576（≈¥4,137） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/
 1. **DON’T MISS 🚨 Open-jaw full-service flights from Vienna to Bangkok, Thailand from €385**  
    价格：€385（≈¥2,765） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/
+1. **Scandinavian Airlines: Boston – Helsinki, Finland. $394 (Basic Economy) / $494 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$394（≈¥2,641） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-boston-helsinki-finland-394-basic-economy-494-regular-economy-roundtrip-including-all-taxes/
 1. **💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris**  
    价格：€1,649（≈¥11,833） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/
+1. **Scandinavian Airlines: Washington D.C. – Helsinki, Finland. $392 (Basic Economy) / $492 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$392（≈¥2,628） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-washington-d-c-helsinki-finland-392-basic-economy-492-regular-economy-roundtrip-including-all-taxes/
 1. **🌵🌊 A completely different Mexico! Baja California from Europe from €462 return**  
    价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/
+1. **SPRING 2027 🚢✨ Egypt → spectacular Suez Canal → Greek islands! 7-night cruise for €699 p.p.**  
+   价格：€699（≈¥5,016） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/
 1. **HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536**  
    价格：€536（≈¥3,849） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/
@@ -75,4 +108,6 @@
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-今天没有新的值得推的。
+1. **Grand Theft Auto VI (GTA 6) sur Xbox Series X|S (Dématérialisé)**  
+   价格：€54.92（≈¥394） · 商家：Driffle · 热度：4981° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-sur-xbox-series-xs-dematerialise-3462539
