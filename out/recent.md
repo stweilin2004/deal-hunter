@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 02:00
+# 捡漏雷达（最近 12 小时） · 2026-12-18 03:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 29 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition**  
@@ -11,15 +11,9 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **ComfortXL MASSAGESESSEL bei XXXLutz Marketplace mit gratis Versand**  
-   价格：€312（≈¥2,242），别家最低 €535，便宜 42% · 商家：XXXLutz · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/comfortxl-massagesessel-bei-xxxlutz-marketplace-mit-gratis-versand-374565
 1. **Lunettes connectées IA Oakley Meta Vanguard - Caméra 12 Mpx, Vidéo 3K, Autonomie 9h**  
    价格：€274（≈¥1,968），别家最低 €466.65，便宜 41% · 商家：Boulanger · 热度：210° · FR · Dealabs 热门 · 4 小时前   
    https://www.dealabs.com/bons-plans/lunettes-connectees-ia-oakley-meta-vanguard-camera-12-mpx-video-3k-autonomie-9h-3488278
-1. **Volant de course Logitech G G920 Driving Force - retour de force, pédales, rotation 900°, Xbox Series X|S, Xbox One, PC**  
-   价格：€135.99（≈¥977），别家最低 €195.60，便宜 30% · 商家：Amazon · 热度：251° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/volant-de-course-logitech-g-g920-driving-force-retour-de-force-pedales-rotation-900-xbox-series-xs-xbox-one-pc-3487948
 1. **Grand Theft Auto VI (GTA 6) - PlayStation 5 (Code in der Box) + JBL Quantum 360P, Over-Ear Gaming Kopfhörer (PVG 60 €) bei Joybuy**  
    价格：€104（≈¥747），别家最低 €131，便宜 21% · 商家：Joybuy · 热度：399° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/grand-theft-auto-vi-gta-6-playstation-5-code-in-der-box-jbl-quantum-360p-over-ear-gaming-kopfhorer-pvg-60-eur-bei-joybuy-2894463
@@ -37,9 +31,6 @@
    https://www.preisjaeger.at/deals/xgimi-elfin-flip-4k-rgb-triple-laser-google-tv-heimkino-projektor-mit-bis-zu-200-zoll-bei-mediamarkt-374575
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Kurzurlaub für ZWEI: 3 Nächte inkl. Frühstück für 179€ gesamt | über 80 Hotels zur Wahl in DE o. EU | 29,99€ p.P. /Nacht | auch 1 Nacht mögl**  
-   价格：€179（≈¥1,286） · 商家：Netto Reisen · 热度：1140° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/kurzurlaub-fur-zwei-3-nachte-inkl-fruhstuck-fur-179eur-gesamt-uber-80-hotels-zu-wahl-in-de-o-eu-2999eur-pp-nacht-auch-1-nacht-mogl-2886271
 1. **Alaska Air: Dallas – Seattle (and vice versa). $217 (Basic Economy) / $301 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$217（≈¥1,455） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-dallas-seattle-and-vice-versa-217-basic-economy-301-regular-economy-roundtrip-including-all-taxes/
@@ -73,21 +64,12 @@
 1. **🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499**  
    价格：€499（≈¥3,584） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/
-1. **PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113**  
-   价格：€113（≈¥812） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/
 1. **American: Washington D.C. – Los Angeles (and vice versa). $265 (Basic Economy) / $395 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$265（≈¥1,777） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/american-washington-d-c-los-angeles-and-vice-versa-265-basic-economy-395-regular-economy-roundtrip-including-all-taxes/
 1. **Alaska Air: Newark – Seattle (and vice versa). $181 (Basic Economy) / $272 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$181（≈¥1,214） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-newark-seattle-and-vice-versa-181-basic-economy-272-regular-economy-roundtrip-including-all-taxes/
-1. **Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281**  
-   价格：€281（≈¥2,019） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/
-1. **Thailand will charge tourists to enter. Here’s how much, and when**  
-   价格：€12.40（≈¥89） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/
 1. **United: San Francisco – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/17/united-san-francisco-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
@@ -106,29 +88,17 @@
 1. **Bucharest Getaway 💕 Well-rated 4* hotel for €52/double**  
    价格：€52（≈¥373） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/
-1. **Fares down💥 Cheap flights from Prague to Phuket & Bangkok, Thailand 🌴 from €462**  
-   价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/
 1. **United: Los Angeles – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$266（≈¥1,784） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/17/united-los-angeles-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/
 1. **Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$284（≈¥1,904） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
-1. **Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double**  
-   价格：€63（≈¥453） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/
-1. **Tropical Xmas in Kenya 🎅 🌴  Full-service direct charter flights from Warsaw to Mombasa for €331**  
-   价格：€331（≈¥2,377） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-1. **Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H**  
-   价格：$149（≈¥999） · 商家：- · 热度：2643° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20517429-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-amazon
 1. **Gartenbar mit Barluke und Pultdach**  
    价格：€1,329.40（≈¥9,547），别家最低 €1,564，便宜 15% · 商家：OTTO · 热度：2513° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/gartenbar-mit-barluke-und-pultdach-2886378
