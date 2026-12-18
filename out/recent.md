@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-18 08:15
+# 捡漏雷达（最近 12 小时） · 2026-12-18 09:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 14 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 14 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition**  
@@ -11,6 +11,9 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
+1. **KTC H27D9 - 27" Monitor | WQHD 2560×1440, 100Hz (OC 120Hz), IPS-Panel, HDR10, Adaptive Sync, 99% sRGB, 95% DCI-P3, 2x HDMI 2.0 & 1x DP 1.4**  
+   价格：€95.99（≈¥689），别家最低 €129.99，便宜 26% · 商家：Joybuy · 热度：692° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/ktc-h27d9-27-monitor-wqhd-25601440-100hz-oc-120hz-ips-panel-hdr10-adaptive-sync-99-srgb-95-dci-p3-2x-hdmi-20-1x-dp-14-2880301
 1. **Garmin fēnix 8 Smartwatch | 51 mm | MicroLED (ohne LTE/Satellit) um 699 Euro bei iBood**  
    价格：€699（≈¥5,020），别家最低 €1,435.66，便宜 51% · 商家：iBOOD · 热度：200° · AT · Preisjäger 热门 · 18 小时前   
    https://www.preisjaeger.at/deals/garmin-fenix-8-smartwatch-51-mm-microled-ohne-ltesatellit-um-699-euro-bei-ibood-374567
@@ -40,18 +43,15 @@
 1. **Kolberg (Polen): 2 Nächte im 5*-Marine Hotel by Zdrojowa | inkl. Frühstück | direkt am Strand | Spa | 2 Personen für 194€ (97€ p.P.)**  
    价格：€194（≈¥1,393），别家最低 €251，便宜 23% · 商家：Secret Escapes · 热度：354° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/kolberg-polen-2-nachte-im-5-marine-hotel-by-zdrojowa-inkl-fruhstuck-direkt-am-strand-spa-2-personen-fur-194eur-97eur-pp-2864330
+1. **Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista  for €283**  
+   价格：€283（≈¥2,032） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/
 1. **Full-service flights from Paris to Bali, Indonesia 🌴 for €576**  
    价格：€576（≈¥4,137） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/
-1. **🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499**  
-   价格：€499（≈¥3,584） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/
-1. **Full-service flights from Budapest to Seoul, South Korea for €523**  
-   价格：€523（≈¥3,756） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/
-1. **Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$284（≈¥1,904） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/
+1. **HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536**  
+   价格：€536（≈¥3,849） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
