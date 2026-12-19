@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:44:27.909734+00:00",
+ "generated_at": "2026-12-19T21:43:43.816593+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1757,
@@ -817,6 +817,41 @@
    "first_seen": "2026-12-19T13:49:14.828020+00:00"
   },
   {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Cheap flights from Vienna to Mumbai, India for €385",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+   "guid": "https://www.fly4free.com/?p=786456",
+   "published": "2026-12-19T20:53:48+00:00",
+   "currency": "EUR",
+   "price": 385.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Discover the vibrant energy of Mumbai with this exceptional AZAL flight deal from Vienna. Travelers can fly to India’s largest city from just €385 return, making it an excellent opportunity to experience one of Asia’s most dynamic destinations at great value.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.160838811111111,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Cheap flights from Vienna to Mumbai, India for €385",
+    "price": "€385（≈¥2,763）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/"
+   },
+   "first_seen": "2026-12-19T21:43:43.816593+00:00"
+  },
+  {
    "source": "The Flight Deal",
    "region": "US",
    "title": "jetBlue: New York – Santiago de los Caballeros, Dominican Republic. $325 (Basic Economy) / $365 (Regular Economy). Roundtrip, including all Taxes",
@@ -1204,6 +1239,41 @@
   {
    "source": "The Flight Deal",
    "region": "US",
+   "title": "Korean Air: San Francisco – Busan, South Korea. $773. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/19/korean-air-san-francisco-busan-south-korea-773-roundtrip-including-all-taxes/",
+   "guid": "https://www.theflightdeal.com/?p=330093",
+   "published": "2026-12-19T19:53:14+00:00",
+   "currency": "USD",
+   "price": 773.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "San Francisco",
+   "summary": "A good sale to Busan Sample Travel Date: January 21st – 28th, 2027 This is just ONE SAMPLE travel date, for more Read More",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.208069234722222,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Korean Air: San Francisco – Busan, South Korea. $773. Roundtrip, including all Taxes",
+    "price": "$773（≈¥5,182）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "US · The Flight Deal",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.theflightdeal.com/2026/12/19/korean-air-san-francisco-busan-south-korea-773-roundtrip-including-all-taxes/"
+   },
+   "first_seen": "2026-12-19T21:43:43.816593+00:00"
+  },
+  {
+   "source": "The Flight Deal",
+   "region": "US",
    "title": "Scandinavian Air: Los Angeles – Bergen, Norway. $580 (Basic Economy) / $680 (Regular Economy). Roundtrip, including all Taxes",
    "link": "https://www.theflightdeal.com/2026/12/19/scandinavian-air-los-angeles-bergen-norway-580-basic-economy-680-regular-economy-roundtrip-including-all-taxes/",
    "guid": "https://www.theflightdeal.com/?p=330060",
@@ -1270,6 +1340,41 @@
     "link": "https://www.theflightdeal.com/2026/12/19/korean-air-dallas-shanghai-china-907-roundtrip-including-all-taxes/"
    },
    "first_seen": "2026-12-19T19:44:27.909734+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
+   "guid": "https://www.fly4free.com/?p=786358",
+   "published": "2026-12-19T19:30:26+00:00",
+   "currency": "EUR",
+   "price": 489.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Ready to experience Canada's incredible natural wonders, vibrant cities, and stunning landscapes? Oneworld partners have launched an amazing sale with flights from Poland's capital at unbeatable prices.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -11.108061068055555,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️",
+    "price": "€489（≈¥3,509）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/"
+   },
+   "first_seen": "2026-12-19T21:43:43.816593+00:00"
   }
  ]
 }

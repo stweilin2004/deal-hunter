@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 19:44
+# 捡漏雷达（最近 12 小时） · 2026-12-19 21:43
 
-扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Ikea Stråla elektrischer Kerzenständer (Holz, LED, rot)**  
@@ -79,6 +79,9 @@
 1. **London city break 🇬🇧 Cheap stay at the well-rated hotel in Canary Wharf for €71/double**  
    价格：€71（≈¥509） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/
+1. **Cheap flights from Vienna to Mumbai, India for €385**  
+   价格：€385（≈¥2,763） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/
 1. **jetBlue: New York – Santiago de los Caballeros, Dominican Republic. $325 (Basic Economy) / $365 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$325（≈¥2,179） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/19/jetblue-new-york-santiago-de-los-caballeros-dominican-republic-325-basic-economy-365-regular-economy-roundtrip-including-all-taxes/
@@ -112,12 +115,18 @@
 1. **HIGH SEASON ☀️ Cheap full-service flights from Italy to Cambodia from €469**  
    价格：€469（≈¥3,365） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/
+1. **Korean Air: San Francisco – Busan, South Korea. $773. Roundtrip, including all Taxes**  
+   价格：$773（≈¥5,182） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/19/korean-air-san-francisco-busan-south-korea-773-roundtrip-including-all-taxes/
 1. **Scandinavian Air: Los Angeles – Bergen, Norway. $580 (Basic Economy) / $680 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$580（≈¥3,888） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/19/scandinavian-air-los-angeles-bergen-norway-580-basic-economy-680-regular-economy-roundtrip-including-all-taxes/
 1. **Korean Air: Dallas – Shanghai, China. $907. Roundtrip, including all Taxes**  
    价格：$907（≈¥6,080） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/19/korean-air-dallas-shanghai-china-907-roundtrip-including-all-taxes/
+1. **British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️**  
+   价格：€489（≈¥3,509） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
