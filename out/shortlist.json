@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:52:38.487668+00:00",
+ "generated_at": "2026-12-19T05:47:35.454227+00:00",
  "fx_to_cny": {
   "EUR": 7.1757,
   "CNY": 1.0,
@@ -7,5 +7,30 @@
   "GBP": 8.578447781178271
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Ampli home cinema Denon AVR-X2800H DAB (Sélection de villes)",
+   "link": "https://www.dealabs.com/bons-plans/ampli-home-cinema-denon-avr-x2800h-dab-3489089",
+   "guid": "https://www.dealabs.com/bons-plans/ampli-home-cinema-denon-avr-x2800h-dab-3489089",
+   "published": "2026-12-19T00:08:32+01:00",
+   "currency": "EUR",
+   "price": 549.0,
+   "original": 790.0,
+   "heat": 210,
+   "merchant": "Darty",
+   "category": "High-Tech",
+   "summary": "549€ - Darty Meilleure offre depuis plusieurs années sur les dernières pièces en stock dans de nombreux magasins Darty, à mon avis une super affaire pour cet ampli 7 canaux ...",
+   "kind": "pepper",
+   "next_best": 790.0,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 487.74600288194443,
+   "tags": [],
+   "discount": 31
+  }
+ ]
 }

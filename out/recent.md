@@ -1,11 +1,9 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 03:52
+# 捡漏雷达（最近 12 小时） · 2026-12-19 05:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 26 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 15 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
-1. **Wharfedale Super Denton 3-Wege-Lautsprecher**  
-   价格：€750（≈¥5,382），别家最低 €1,178，便宜 36% · 商家：Stassen Hifi · 热度：127° · DE · Mydealz 热门 · 1 小时前 疑似价格错误  
-   https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 1. **Select Locations: The North Face Men's Tekware Jacket (Bark Mist, size S, M) $36.55 + Store Pick Up**  
@@ -13,56 +11,29 @@
    https://slickdeals.net/f/20541201-the-north-face-men-s-tekware-jacket-bark-mist-48-72
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Appareil Photo Hybride Nikon Z5 + Objectif Nikkor Z 24-50 f 4-6,3, Garantie 5 ans - Noir**  
-   价格：€599（≈¥4,298），别家最低 €799，便宜 25% · 商家：Nikon · 热度：301° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/appareil-photo-hybride-nikon-z5-objectif-nikkor-z-24-50-f-4-63-garantie-5-ans-noir-3488815
-1. **Ecran PC 27" Acer Nitro VG271UM3 - QHD, 2560x1440, IPS, 180Hz, FreeSync Premium**  
-   价格：€101.99（≈¥732） · 商家：JoyBuy · 热度：220° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/ecran-gaming-pc-27-acer-nitro-vg271um3-qhd-2560x1440-ips-180-hz-freesync-premium-3488773
-1. **Volkswagen Golf Life 1.5TSI|5 Jahre Garantie|schwenkbare AHK|Kamera|Sitzheizung+Lenkradheizung|Massagesitz|Memory|Verschiedene Farben|EU TZ.**  
-   价格：€21,980（≈¥157,722） · 商家：- · 热度：212° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/volkswagen-golf-life-15tsi5-jahre-garantieschwenkbare-ahkkamerasitzheizunglenkradheizungmassagesitzmemoryverschiedene-farbeneu-tz-2897940
+1. **Ampli home cinema Denon AVR-X2800H DAB (Sélection de villes)**  
+   价格：€549（≈¥3,939），别家最低 €790，便宜 31% · 商家：Darty · 热度：210° · FR · Dealabs 热门 · 7 小时前   
+   https://www.dealabs.com/bons-plans/ampli-home-cinema-denon-avr-x2800h-dab-3489089
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Funchal, Madeira (Portugal): 7 Nächte im 5*-The Editory Ocean Way | inkl. Direktflug & Frühstück | 589€ p.P. | Neueröffnung 2025 | Jan**  
    价格：€1,178（≈¥8,453） · 商家：Urlaubspiraten · 热度：1770° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214
-1. **Korean Air: Dallas – Bali, Indonesia. $944. Roundtrip, including all Taxes**  
-   价格：$944（≈¥6,328） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/18/korean-air-dallas-bali-indonesia-944-roundtrip-including-all-taxes/
-1. **Scandinavian Airlines: Chicago – Bergen, Norway. $517 (Basic Economy) / $617 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$517（≈¥3,466） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-chicago-bergen-norway-517-basic-economy-617-regular-economy-roundtrip-including-all-taxes/
-1. **United: Miami – Manila, Philippines. $929 (Basic Economy) / $1,169 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$929（≈¥6,228） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/18/united-miami-manila-philippines-929-basic-economy-1169-regular-economy-roundtrip-including-all-taxes-2/
 1. **Singapore Air: Los Angeles – Kuala Lumpur, Malaysia. $628. Roundtrip, including all Taxes**  
    价格：$628（≈¥4,210） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/18/singapore-air-los-angeles-kuala-lumpur-malaysia-628-roundtrip-including-all-taxes/
 1. **Air Canada: Portland – Hong Kong. $781. Roundtrip, including all Taxes**  
    价格：$781（≈¥5,236） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/air-canada-portland-hong-kong-781-roundtrip-including-all-taxes/
-1. **United: Newark – Seoul, South Korea. $743 (Basic Economy) / $1,023 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$743（≈¥4,981） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/18/united-newark-seoul-south-korea-743-basic-economy-1023-regular-economy-roundtrip-including-all-taxes/
 1. **American: Phoenix – Newark (and vice versa).  $257 (Basic Economy) / $387 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$257（≈¥1,723） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/american-phoenix-newark-and-vice-versa-257-basic-economy-387-regular-economy-roundtrip-including-all-taxes/
-1. **Scandinavian Airlines: Boston – Helsinki, Finland. $394 (Basic Economy) / $494 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$394（≈¥2,641） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-boston-helsinki-finland-394-basic-economy-494-regular-economy-roundtrip-including-all-taxes/
 1. **🏝️ Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double**  
    价格：€106（≈¥761） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/
-1. **Scandinavian Airlines: Washington D.C. – Helsinki, Finland. $392 (Basic Economy) / $492 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$392（≈¥2,628） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-washington-d-c-helsinki-finland-392-basic-economy-492-regular-economy-roundtrip-including-all-taxes/
 1. **American: New York – St. Thomas, US Virgin Islands. $281 (Basic Economy) / $381 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$281（≈¥1,884） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/american-new-york-st-thomas-us-virgin-islands-281-basic-economy-381-regular-economy-roundtrip-including-all-taxes/
-1. **SPRING 2027 🚢✨ Egypt → spectacular Suez Canal → Greek islands! 7-night cruise for €699 p.p.**  
-   价格：€699（≈¥5,016） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/
 1. **Singapore Air: San Francisco – Hanoi, Vietnam, Vietnam. $604. Roundtrip, including all Taxes**  
    价格：$604（≈¥4,049） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/18/singapore-air-san-francisco-hanoi-vietnam-vietnam-604-roundtrip-including-all-taxes/
@@ -89,6 +60,4 @@
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-1. **Grand Theft Auto VI (GTA 6) sur Xbox Series X|S (Dématérialisé)**  
-   价格：€54.92（≈¥394） · 商家：Driffle · 热度：4981° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/grand-theft-auto-vi-gta-6-sur-xbox-series-xs-dematerialise-3462539
+今天没有新的值得推的。
