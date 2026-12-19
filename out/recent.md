@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 13:49
+# 捡漏雷达（最近 12 小时） · 2026-12-19 15:43
 
-扫描 10/10 个来源，301 条 → 新的值得看 13 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,6 +12,9 @@
 1. **Montre connectée Huawei Watch Fit 5 - GPS, AMOLED 1,82'', Résistance à l'eau 5 ATM, Détection des Chutes, 10 Jours d'autonomie, coloris vert**  
    价格：€89.41（≈¥642），别家最低 €175.82，便宜 49% · 商家：Amazon.it · 热度：210° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/montre-connectee-huawei-watch-fit-5-gpsamoled-182-suivi-sante-resistance-a-leau-5-atm-detection-des-chutes-10-jours-dautonomie-3489310
+1. **New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro $100/month for 36 months after Bill Credits + Taxes & Fees + Free S&H**  
+   价格：$100（≈¥670） · 商家：- · 热度：606° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees
 1. **Ampli home cinema Denon AVR-X2800H DAB (Sélection de villes)**  
    价格：€549（≈¥3,939），别家最低 €790，便宜 31% · 商家：Darty · 热度：210° · FR · Dealabs 热门 · 7 小时前   
    https://www.dealabs.com/bons-plans/ampli-home-cinema-denon-avr-x2800h-dab-3489089
@@ -32,6 +35,9 @@
 1. **12 Tage (11 ÜN) Japan & Taiwan Kreuzfahrt mit Norwegian Jade: Hongkong → Tokio ab 1.027€ p.P. (Innenkabine) / 1.822€ Balkon im Feb 27**  
    价格：€2,054（≈¥14,739） · 商家：Seereisedienst · 热度：312° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/12-tage-11-un-japan-taiwan-kreuzfahrt-mit-norwegian-jade-hongkong-tokio-ab-1027eur-pp-innenkabine-1822eur-balkon-im-feb-27-2891429
+1. **Romantic escape! 💕 🥂 Well-rated hotel in the heart of Venice for €69/double**  
+   价格：€69（≈¥495） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/
 1. **Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575**  
    价格：€575（≈¥4,126） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/
@@ -41,6 +47,9 @@
 1. **London city break 🇬🇧 Cheap stay at the well-rated hotel in Canary Wharf for €71/double**  
    价格：€71（≈¥509） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/
+1. **HIGH SEASON 🌴 🥥 Flights from Czechia & Italy to Zanzibar from €484**  
+   价格：€484（≈¥3,473） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e484/
 1. **PEAK SEASON 🌴 🥥 Non-stop flights from Frankfurt to exotic Maldives for €578**  
    价格：€578（≈¥4,148） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/
