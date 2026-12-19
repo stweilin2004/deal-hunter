@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 15:43
+# 捡漏雷达（最近 12 小时） · 2026-12-19 17:41
 
-扫描 10/10 个来源，301 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 24 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -27,6 +27,9 @@
 1. **[Fnac+] TV 77" Samsung OLED TQ77S95H - 196 cm, 2026**  
    价格：€2,199（≈¥15,779），别家最低 €3,000，便宜 27% · 商家：Fnac · 热度：215° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/tv-samsung-oled-tq77s95h-196-cm-2026-adherent-fnac-3489269
+1. **Enceinte portable JBL Boombox 3 Noir**  
+   价格：€224.99（≈¥1,614） · 商家：Boulanger · 热度：216° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/enceinte-portable-jbl-boombox-3-noir-3489099
 1. **Pack Zendure 2,4kWh SolarFlow 2400 Pro + 4 Panneaux DMEGC 520W**  
    价格：€1,109（≈¥7,958） · 商家：Solarchoc · 热度：215° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/zendure-pack-24kwh-solarflow-2400-pro-4-panneaux-dmegc-520w-3489081
@@ -35,6 +38,21 @@
 1. **12 Tage (11 ÜN) Japan & Taiwan Kreuzfahrt mit Norwegian Jade: Hongkong → Tokio ab 1.027€ p.P. (Innenkabine) / 1.822€ Balkon im Feb 27**  
    价格：€2,054（≈¥14,739） · 商家：Seereisedienst · 热度：312° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/12-tage-11-un-japan-taiwan-kreuzfahrt-mit-norwegian-jade-hongkong-tokio-ab-1027eur-pp-innenkabine-1822eur-balkon-im-feb-27-2891429
+1. **American: Chicago – Auckland, New Zealand. $880 (Basic Economy) / $1,080 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$880（≈¥5,899） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/19/american-chicago-auckland-new-zealand-880-basic-economy-1080-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Miami – Auckland, New Zealand. $955 (Basic Economy) / $1,195 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$955（≈¥6,402） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/19/delta-miami-auckland-new-zealand-955-basic-economy-1195-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: New York – Phnom Penh, Cambodia. $847. Roundtrip, including all Taxes**  
+   价格：$847（≈¥5,678） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/19/korean-air-new-york-phnom-penh-cambodia-847-roundtrip-including-all-taxes/
+1. **Delta: Boston – Auckland, New Zealand. $915 (Basic Economy) / $1,155 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$915（≈¥6,134） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/19/delta-boston-auckland-new-zealand-915-basic-economy-1155-regular-economy-roundtrip-including-all-taxes/
+1. **Top-rated and stylish 4* hotel in central Porto 💕 🇵🇹 for €53/double**  
+   价格：€53（≈¥380） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e53/
 1. **Romantic escape! 💕 🥂 Well-rated hotel in the heart of Venice for €69/double**  
    价格：€69（≈¥495） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/
@@ -44,9 +62,15 @@
 1. **Emirates deal 😎 ✌️ Full-service flights from many European cities to South East Asia from €547**  
    价格：€547（≈¥3,925） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/
+1. **Delta: Washington D.C. – Auckland, New Zealand. $915 (Basic Economy) / $1,155 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$915（≈¥6,134） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/19/delta-washington-d-c-auckland-new-zealand-915-basic-economy-1155-regular-economy-roundtrip-including-all-taxes/
 1. **London city break 🇬🇧 Cheap stay at the well-rated hotel in Canary Wharf for €71/double**  
    价格：€71（≈¥509） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/
+1. **Cheap full-service flights from London to Seoul, South Korea for £440**  
+   价格：€440（≈¥3,157） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seoul-p440-3/
 1. **HIGH SEASON 🌴 🥥 Flights from Czechia & Italy to Zanzibar from €484**  
    价格：€484（≈¥3,473） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e484/
