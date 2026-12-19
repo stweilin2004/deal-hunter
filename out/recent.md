@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 02:00
+# 捡漏雷达（最近 12 小时） · 2026-12-19 03:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 32 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 26 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Wharfedale Super Denton 3-Wege-Lautsprecher**  
@@ -16,26 +16,17 @@
 1. **Appareil Photo Hybride Nikon Z5 + Objectif Nikkor Z 24-50 f 4-6,3, Garantie 5 ans - Noir**  
    价格：€599（≈¥4,298），别家最低 €799，便宜 25% · 商家：Nikon · 热度：301° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/appareil-photo-hybride-nikon-z5-objectif-nikkor-z-24-50-f-4-63-garantie-5-ans-noir-3488815
-1. **Ecran PC 24,5" AOC Agon Pro AG256FS - FHD, 390Hz**  
-   价格：€126.76（≈¥910） · 商家：JoyBuy · 热度：237° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/ecran-pc-245-aoc-agon-pro-ag256fs-fhd-390hz-3481138
 1. **Ecran PC 27" Acer Nitro VG271UM3 - QHD, 2560x1440, IPS, 180Hz, FreeSync Premium**  
    价格：€101.99（≈¥732） · 商家：JoyBuy · 热度：220° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ecran-gaming-pc-27-acer-nitro-vg271um3-qhd-2560x1440-ips-180-hz-freesync-premium-3488773
 1. **Volkswagen Golf Life 1.5TSI|5 Jahre Garantie|schwenkbare AHK|Kamera|Sitzheizung+Lenkradheizung|Massagesitz|Memory|Verschiedene Farben|EU TZ.**  
    价格：€21,980（≈¥157,722） · 商家：- · 热度：212° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/volkswagen-golf-life-15tsi5-jahre-garantieschwenkbare-ahkkamerasitzheizunglenkradheizungmassagesitzmemoryverschiedene-farbeneu-tz-2897940
-1. **[Client Sosh] Smartphone 6,3" Google Pixel 11 - RAM 12 Go, 256 Go (Via 100€ d'ODR Google & 100€ de Bonus Reprise)**  
-   价格：€479（≈¥3,440） · 商家：Sosh · 热度：200° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/client-sosh-smartphone-63-google-pixel-11-256-go-via-100eur-dodr-google-100eur-de-bonus-reprise-3488669
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Funchal, Madeira (Portugal): 7 Nächte im 5*-The Editory Ocean Way | inkl. Direktflug & Frühstück | 589€ p.P. | Neueröffnung 2025 | Jan**  
    价格：€1,178（≈¥8,453） · 商家：Urlaubspiraten · 热度：1770° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/funchal-madeira-portugal-7-nachte-im-5-the-editory-ocean-way-inkl-direktflug-fruhstuck-659eur-pp-neueroffnung-2025-dez-2026-2856214
-1. **Skiurlaub: 3 Nächte in Tirol mit All Inclusive + SKIPASS | 578€ für 2 Personen | Kids bis 6J. übernachten kostenfrei**  
-   价格：€578（≈¥4,148） · 商家：Urlaubspiraten · 热度：675° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/skiurlaub-3-nachte-in-tirol-mit-all-inclusive-skipass-578eur-fur-2-personen-kids-bis-6j-ubernachten-kostenfrei-2879882
 1. **Korean Air: Dallas – Bali, Indonesia. $944. Roundtrip, including all Taxes**  
    价格：$944（≈¥6,328） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/18/korean-air-dallas-bali-indonesia-944-roundtrip-including-all-taxes/
@@ -57,27 +48,18 @@
 1. **American: Phoenix – Newark (and vice versa).  $257 (Basic Economy) / $387 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$257（≈¥1,723） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/american-phoenix-newark-and-vice-versa-257-basic-economy-387-regular-economy-roundtrip-including-all-taxes/
-1. **DON’T MISS 🚨 Open-jaw full-service flights from Vienna to Bangkok, Thailand from €385**  
-   价格：€385（≈¥2,765） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/
 1. **Scandinavian Airlines: Boston – Helsinki, Finland. $394 (Basic Economy) / $494 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$394（≈¥2,641） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-boston-helsinki-finland-394-basic-economy-494-regular-economy-roundtrip-including-all-taxes/
 1. **🏝️ Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double**  
    价格：€106（≈¥761） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/
-1. **💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris**  
-   价格：€1,649（≈¥11,833） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/
 1. **Scandinavian Airlines: Washington D.C. – Helsinki, Finland. $392 (Basic Economy) / $492 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$392（≈¥2,628） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/scandinavian-airlines-washington-d-c-helsinki-finland-392-basic-economy-492-regular-economy-roundtrip-including-all-taxes/
 1. **American: New York – St. Thomas, US Virgin Islands. $281 (Basic Economy) / $381 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$281（≈¥1,884） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/18/american-new-york-st-thomas-us-virgin-islands-281-basic-economy-381-regular-economy-roundtrip-including-all-taxes/
-1. **🌵🌊 A completely different Mexico! Baja California from Europe from €462 return**  
-   价格：€462（≈¥3,318） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/
 1. **SPRING 2027 🚢✨ Egypt → spectacular Suez Canal → Greek islands! 7-night cruise for €699 p.p.**  
    价格：€699（≈¥5,016） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/
