@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-19 21:43
+# 捡漏雷达（最近 12 小时） · 2026-12-19 23:40
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Ikea Stråla elektrischer Kerzenständer (Holz, LED, rot)**  
@@ -32,14 +32,8 @@
 1. **Enceinte portable JBL Boombox 3 Noir**  
    价格：€224.99（≈¥1,614） · 商家：Boulanger · 热度：216° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/enceinte-portable-jbl-boombox-3-noir-3489099
-1. **Pack Zendure 2,4kWh SolarFlow 2400 Pro + 4 Panneaux DMEGC 520W**  
-   价格：€1,109（≈¥7,958） · 商家：Solarchoc · 热度：215° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/zendure-pack-24kwh-solarflow-2400-pro-4-panneaux-dmegc-520w-3489081
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **12 Tage (11 ÜN) Japan & Taiwan Kreuzfahrt mit Norwegian Jade: Hongkong → Tokio ab 1.027€ p.P. (Innenkabine) / 1.822€ Balkon im Feb 27**  
-   价格：€2,054（≈¥14,739） · 商家：Seereisedienst · 热度：312° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/12-tage-11-un-japan-taiwan-kreuzfahrt-mit-norwegian-jade-hongkong-tokio-ab-1027eur-pp-innenkabine-1822eur-balkon-im-feb-27-2891429
 1. **American: Chicago – Auckland, New Zealand. $880 (Basic Economy) / $1,080 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$880（≈¥5,899） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/19/american-chicago-auckland-new-zealand-880-basic-economy-1080-regular-economy-roundtrip-including-all-taxes/
@@ -70,9 +64,6 @@
 1. **Exotic combination of flights 😎 🌴 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575**  
    价格：€575（≈¥4,126） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/
-1. **Emirates deal 😎 ✌️ Full-service flights from many European cities to South East Asia from €547**  
-   价格：€547（≈¥3,925） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/
 1. **Delta: Washington D.C. – Auckland, New Zealand. $915 (Basic Economy) / $1,155 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$915（≈¥6,134） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/19/delta-washington-d-c-auckland-new-zealand-915-basic-economy-1155-regular-economy-roundtrip-including-all-taxes/
@@ -109,9 +100,6 @@
 1. **Bargain fares 😎 Cheap full-service flights from Manchester to several Chinese cities from £393**  
    价格：€393（≈¥2,820） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/
-1. **Price drop for your tropical Xmas in Kenya 💥 🌴  Full-service direct charter flights from Warsaw to Mombasa for €307**  
-   价格：€307（≈¥2,203） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e307/
 1. **HIGH SEASON ☀️ Cheap full-service flights from Italy to Cambodia from €469**  
    价格：€469（≈¥3,365） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/
