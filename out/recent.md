@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-20 15:48
+# 捡漏雷达（最近 12 小时） · 2026-12-20 17:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 23 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -23,9 +23,21 @@
    https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-serie-11-gps-46mm-boitier-obsidienne-bracelet-noir-taille-ml-3489246
 
 ## ✈️ 机票 / 酒店 / 出行
+1. **Qatar Airways: Philadelphia – Hyderabad, India. $953. Roundtrip, including all Taxes**  
+   价格：$953（≈¥6,389） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/20/qatar-airways-philadelphia-hyderabad-india-953-roundtrip-including-all-taxes/
+1. **Korean Air: Seattle – Angeles, Philippines. $865. Roundtrip, including all Taxes**  
+   价格：$865（≈¥5,799） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/20/korean-air-seattle-angeles-philippines-865-roundtrip-including-all-taxes/
 1. **American: Miami – Nagoya, Japan. $903 (Basic Economy) / $1,203 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$903（≈¥6,053） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/20/american-miami-nagoya-japan-903-basic-economy-1203-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: Los Angeles – Dalian, China. $704. Roundtrip, including all Taxes**  
+   价格：$704（≈¥4,719） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/20/korean-air-los-angeles-dalian-china-704-roundtrip-including-all-taxes/
+1. **Delta: Dallas – Mumbai, India. $845 (Basic Economy) / $995 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$845（≈¥5,665） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/20/delta-dallas-mumbai-india-845-basic-economy-995-regular-economy-roundtrip-including-all-taxes/
 1. **HIGH SEASON ☀️ Cheap full-service flights from Frankfurt to Cambodia for €528**  
    价格：€528（≈¥3,789） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/
@@ -38,6 +50,9 @@
 1. **Copa Air: New York – Porto Alegre, Brazil. $501 (Basic Economy / $714 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$501（≈¥3,359） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/copa-air-new-york-porto-alegre-brazil-501-basic-economy-714-regular-economy-roundtrip-including-all-taxes/
+1. **Well-rated 4* Omid Saldanha Hotel in Lisbon 💕 for €64/double**  
+   价格：€64（≈¥459） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/
 1. **Full-service flights from several European cities to exotic Seychelles 🏝️ from €515**  
    价格：€515（≈¥3,695） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/
@@ -56,9 +71,15 @@
 1. **PEAK SUMMER ☀️ Full-service flights from Prague & Tirana to New York 🗽 from €510**  
    价格：€510（≈¥3,660） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-tirana-to-new-york-e510/
+1. **Holiday in Gran Canaria from €397 p.p. 🌞 🏖️ Direct flights from Germany & Austria + car hire + 7-night stay at top-rated hotel**  
+   价格：€397（≈¥2,849） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-germany-austria/
 1. **B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double**  
    价格：€70（≈¥502） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/
+1. **Air Canada: Chicago – Hong Kong. $883. Roundtrip, including all Taxes**  
+   价格：$883（≈¥5,919） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/20/air-canada-chicago-hong-kong-883-roundtrip-including-all-taxes/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
