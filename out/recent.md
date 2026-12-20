@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-20 11:44
+# 捡漏雷达（最近 12 小时） · 2026-12-20 14:00
 
-扫描 10/10 个来源，301 条 → 新的值得看 6 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,6 +12,9 @@
 1. **Sony WH-1000X THE COLLEXION (WH-1000XX) Over-Ear ANC Kopfhörer in Gojischwarz für 399€ + Gratis 40€ Vinyl**  
    价格：€399（≈¥2,863），别家最低 €499，便宜 20% · 商家：expert · 热度：312° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/sony-wh-1000x-the-collexion-wh-1000xx-over-ear-anc-kopfhorer-in-gojischwarz-fur-eur429-payback-6-fach-eff-eur417-gratis-vinyl-2889432
+1. **Philips Hue Secure kabelgebundene Kamera mit Standfuß (Prime o. Philips Hue)**  
+   价格：€95.98（≈¥689），别家最低 €129.99，便宜 26% · 商家：Amazon · 热度：227° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914
 1. **Montre connectée Apple Watch Serie 11 GPS 46mm - boîtier obsidienne, bracelet noir taille M/L**  
    价格：€349（≈¥2,504），别家最低 €425.40，便宜 18% · 商家：Amazon · 热度：222° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-serie-11-gps-46mm-boitier-obsidienne-bracelet-noir-taille-ml-3489246
@@ -23,12 +26,18 @@
 1. **Full-service flights from many European cities to Sri Lanka 🌴 from £480/€529**  
    价格：€480（≈¥3,444） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/
+1. **Full-service flights from several European cities to exotic Seychelles 🏝️ from €515**  
+   价格：€515（≈¥3,695） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/
 1. **Full-service direct flights from Amsterdam to Mumbai, India from €491**  
    价格：€491（≈¥3,523） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/
 1. **HIGH SEASON  ☀️ Full-service flights from Paris to Bangkok, Thailand for €570**  
    价格：€570（≈¥4,090） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/
+1. **B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double**  
+   价格：€70（≈¥502） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

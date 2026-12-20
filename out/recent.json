@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:44:05.417781+00:00",
+ "generated_at": "2026-12-20T14:00:30.328820+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1757,
@@ -43,6 +43,41 @@
     "link": "https://www.mydealz.de/deals/sony-wh-1000x-the-collexion-wh-1000xx-over-ear-anc-kopfhorer-in-gojischwarz-fur-eur429-payback-6-fach-eff-eur417-gratis-vinyl-2889432"
    },
    "first_seen": "2026-12-20T09:46:58.871520+00:00"
+  },
+  {
+   "source": "Mydealz 热门",
+   "region": "DE",
+   "title": "Philips Hue Secure kabelgebundene Kamera mit Standfuß (Prime o. Philips Hue)",
+   "link": "https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914",
+   "guid": "https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914",
+   "published": "2026-12-20T13:30:50+01:00",
+   "currency": "EUR",
+   "price": 95.98,
+   "original": 129.99,
+   "heat": 227,
+   "merchant": "Amazon",
+   "category": "Elektronik",
+   "summary": "95,98€ - Amazon Moin, über <a href=\"https://www.amazon.de/dp/B0CDM9PXYQ?m=A3JWKAKR8XB7XF&tag=idealode-am-pk-21&ascsubtag=2026-12-20_4d7a0d2243ab30b54d49e6fff47...",
+   "kind": "pepper",
+   "next_best": 129.99,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 220.52810309305556,
+   "tags": [],
+   "discount": 26,
+   "line": {
+    "title": "Philips Hue Secure kabelgebundene Kamera mit Standfuß (Prime o. Philips Hue)",
+    "price": "€95.98（≈¥689），别家最低 €129.99，便宜 26%",
+    "merchant": "Amazon",
+    "heat": "227°",
+    "where": "DE · Mydealz 热门",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914"
+   },
+   "first_seen": "2026-12-20T14:00:30.328820+00:00"
   },
   {
    "source": "Dealabs 热门",
@@ -152,6 +187,41 @@
   {
    "source": "Fly4free",
    "region": "EU",
+   "title": "Full-service flights from several European cities to exotic Seychelles 🏝️ from €515",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/",
+   "guid": "https://www.fly4free.com/?p=786523",
+   "published": "2026-12-20T13:00:45+00:00",
+   "currency": "EUR",
+   "price": 515.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "The Seychelles are the kind of place that rarely disappoints expectations. Think powder-white beaches framed by giant granite boulders, crystal-clear turquoise water, lush tropical hills, and an atmosphere that feels wonderfully removed from the rush of everyday life.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.978841545833333,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Full-service flights from several European cities to exotic Seychelles 🏝️ from €515",
+    "price": "€515（≈¥3,695）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/"
+   },
+   "first_seen": "2026-12-20T14:00:30.328820+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
    "title": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
    "guid": "https://www.fly4free.com/?p=786497",
@@ -218,6 +288,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/"
    },
    "first_seen": "2026-12-20T09:46:58.871520+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
+   "guid": "https://www.fly4free.com/?p=786519",
+   "published": "2026-12-20T12:00:41+00:00",
+   "currency": "EUR",
+   "price": 70.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Discover Prague in style with an exceptional stay at the luxurious 5-star Hilton Prague Atrium for just €70 per double room. This fantastic B&B deal combines premium comfort, an excellent city-centre location and the high standards you would expect from one of Prague’s most renowned luxury hotels.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.984397123611112,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double",
+    "price": "€70（≈¥502）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/"
+   },
+   "first_seen": "2026-12-20T14:00:30.328820+00:00"
   }
  ]
 }
