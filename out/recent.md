@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-20 01:54
+# 捡漏雷达（最近 12 小时） · 2026-12-20 03:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 27 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 24 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 1. **Ikea Stråla elektrischer Kerzenständer (Holz, LED, rot)**  
@@ -11,9 +11,6 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro $100/month for 36 months after Bill Credits + Taxes & Fees + Free S&H**  
-   价格：$100（≈¥670） · 商家：- · 热度：606° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees
 1. **New AT&T Customers via Costco: 4x Unlimited Value 2.0 + 4x 256GB iPhone 18 Pro + $400 Shop Card $100/Mo. for 36 Mos. After Bill Credits + Taxes & Fees + Free S&H**  
    价格：$400（≈¥2,682） · 商家：Costco · 热度：267° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20559723-costco-at-t-port-in-4x-iphone-18-pro-256gb-no-trade-in-4-lines-101-mo-400-shop-card
@@ -46,9 +43,6 @@
 1. **Top-rated and stylish 4* hotel in central Porto 💕 🇵🇹 for €53/double**  
    价格：€53（≈¥380） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e53/
-1. **Romantic escape! 💕 🥂 Well-rated hotel in the heart of Venice for €69/double**  
-   价格：€69（≈¥495） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69/
 1. **Delta: Washington D.C. – Auckland, New Zealand. $915 (Basic Economy) / $1,155 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$915（≈¥6,134） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/19/delta-washington-d-c-auckland-new-zealand-915-basic-economy-1155-regular-economy-roundtrip-including-all-taxes/
@@ -73,9 +67,6 @@
 1. **Cheap full-service flights from London to Seoul, South Korea for £440**  
    价格：€440（≈¥3,157） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seoul-p440-3/
-1. **HIGH SEASON 🌴 🥥 Flights from Czechia & Italy to Zanzibar from €484**  
-   价格：€484（≈¥3,473） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e484/
 1. **Bargain fares 😎 Cheap full-service flights from Manchester to several Chinese cities from £393**  
    价格：€393（≈¥2,820） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/
