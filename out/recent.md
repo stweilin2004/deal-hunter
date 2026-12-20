@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-20 21:57
+# 捡漏雷达（最近 12 小时） · 2026-12-20 23:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -18,9 +18,6 @@
 1. **Philips Hue Secure kabelgebundene Kamera mit Standfuß (Prime o. Philips Hue)**  
    价格：€95.98（≈¥689），别家最低 €129.99，便宜 26% · 商家：Amazon · 热度：227° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914
-1. **Montre connectée Apple Watch Serie 11 GPS 46mm - boîtier obsidienne, bracelet noir taille M/L**  
-   价格：€349（≈¥2,504），别家最低 €425.40，便宜 18% · 商家：Amazon · 热度：222° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-serie-11-gps-46mm-boitier-obsidienne-bracelet-noir-taille-ml-3489246
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Qatar Airways: Philadelphia – Hyderabad, India. $953. Roundtrip, including all Taxes**  
@@ -47,9 +44,6 @@
 1. **Delta: Dallas – Mumbai, India. $845 (Basic Economy) / $995 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$845（≈¥5,665） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/delta-dallas-mumbai-india-845-basic-economy-995-regular-economy-roundtrip-including-all-taxes/
-1. **HIGH SEASON ☀️ Cheap full-service flights from Frankfurt to Cambodia for €528**  
-   价格：€528（≈¥3,789） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/
 1. **Thailand’s best season ☀️ 🌊 B&B stay at seaview 4* Supalai Scenic Bay Resort & Spa in Phuket for €63/double**  
    价格：€63（≈¥452） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e63/
@@ -80,9 +74,6 @@
 1. **Singapore Air: San Francisco – Jakarta, Indonesia. $688. Roundtrip, including all Taxes**  
    价格：$688（≈¥4,612） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/singapore-air-san-francisco-jakarta-indonesia-688-roundtrip-including-all-taxes/
-1. **Full-service direct flights from Amsterdam to Mumbai, India from €491**  
-   价格：€491（≈¥3,523） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/
 1. **PEAK SUMMER ☀️ Full-service flights from Prague & Tirana to New York 🗽 from €510**  
    价格：€510（≈¥3,660） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-tirana-to-new-york-e510/
