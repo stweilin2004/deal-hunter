@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 19:54
+# 捡漏雷达（最近 12 小时） · 2026-12-21 21:51
 
-扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **Bosch Linienlaser Atino (Obi Abholung)**  
@@ -13,21 +13,30 @@
    https://www.dealabs.com/bons-plans/doudoune-de-randonnee-en-duvet-north-face-erebus-down-tailles-xs-a-xl-3490524
 
 ## 💻 高价值电子产品（社区高热度）
+1. **iPhone 16 Pro Titan Schwarz, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie**  
+   价格：€625.99（≈¥4,493） · 商家：Back Market · 热度：1299° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047
+1. **Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6", 16GB RAM, 512GB SSD $999 & More + Free S&H**  
+   价格：$999（≈¥6,698） · 商家：- · 热度：792° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy
 1. **BOSE QuietComfort Earbuds (2024), Black**  
    价格：€98.99（≈¥711），别家最低 €120.99，便宜 18% · 商家：MediaMarkt · 热度：279° · AT · Preisjäger 热门 · 1 小时前   
    https://www.preisjaeger.at/deals/bose-quietcomfort-earbuds-2024-black-374468
+1. **HP OMEN Transcend 14 Gaming Laptop - Intel Core Ultra 7 - 255H | 32 GB RAM | RTX 5060 | 3K OLED 120 Hz | 1 TB SSD**  
+   价格：€1,529.14（≈¥10,976），别家最低 €1,798.99，便宜 15% · 商家：HP · 热度：255° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/hp-omen-transcend-14-intel-core-ultra-7-255h-32-gb-ram-rtx-5060-2899779
 1. **Casque sans fil Sony WH-1000XM6 - Réduction de Bruit Active, Noir**  
    价格：€269.99（≈¥1,938），别家最低 €351.40，便宜 23% · 商家：Boulanger · 热度：238° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/casque-sony-wh-1000xm6-reduction-de-bruit-active-autonomie-jusqua-30-h-avec-anc-3490497
 1. **NINTENDO Switch 2 Konsole The Duskbloods Limited Edition vorbestellbar**  
    价格：€529（≈¥3,797） · 商家：Pagro / Libro · 热度：243° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/nintendo-switch-2-konsole-the-duskbloods-limited-edition-vorbestellbar-374744
-1. **Philips Hue White and Color Ambiance Xamento L**  
-   价格：€192.49（≈¥1,381），别家最低 €225.16，便宜 15% · 商家：XXXLutz · 热度：233° · AT · Preisjäger 热门 · 11 小时前   
-   https://www.preisjaeger.at/deals/philips-hue-white-and-color-ambiance-xamento-l-374702
 1. **Philips Hue White Ambiance Devere L LED Panel 33.5W**  
    价格：€165.83（≈¥1,190），别家最低 €203.19，便宜 18% · 商家：XXXLutz · 热度：209° · AT · Preisjäger 热门 · 8 小时前   
    https://www.preisjaeger.at/deals/philips-hue-white-ambiance-devere-l-led-panel-335w-374700
+1. **ASUS TUF Gaming VG34VQL3A 34 Zoll QHD 180Hz Ultrawide Gaming Monitor (Lieferung nach Weihanchten)**  
+   价格：€236.34（≈¥1,696），别家最低 €293.65，便宜 20% · 商家：Amazon · 热度：201° · AT · Preisjäger 热门 · 6 小时前   
+   https://www.preisjaeger.at/deals/asus-tuf-gaming-vg34vql3a-34-zoll-qhd-180hz-ultrawide-gaming-monitor-lieferung-nach-weihanchten-374736
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Séjour pour 2 à Stuttgart : 2J/1N dans un hôtel 3* | petit dej + Musées Mercedes-Benz et Porsche + 6 autres attractions | 49€/p (jan à mai)**  
@@ -54,9 +63,6 @@
 1. **American: Miami – Osaka, Japan. $901 (Basic Economy) / $1,201 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$901（≈¥6,040） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/american-miami-osaka-japan-901-basic-economy-1201-regular-economy-roundtrip-including-all-taxes/
-1. **Cheap British Airways non-stop flights from London to Seattle for £398**  
-   价格：€398（≈¥2,856） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/
 1. **Air Canada: Portland – Auckland, New Zealand. $656. Roundtrip, including all Taxes**  
    价格：$656（≈¥4,398） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/air-canada-portland-auckland-new-zealand-656-roundtrip-including-all-taxes/
@@ -69,6 +75,9 @@
 1. **Scandinavian Airlines: Boston – Oslo, Norway. $428 (Basic Economy) / $528 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$428（≈¥2,869） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/scandinavian-airlines-boston-oslo-norway-428-basic-economy-528-regular-economy-roundtrip-including-all-taxes/
+1. **PRICE DROP 💥 Full-service flights from Paris & Amsterdam to Bali, Indonesia 🌴 for €547**  
+   价格：€547（≈¥3,926） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-paris-amsterdam-to-bali-e547/
 1. **Highly rated and stylish 4* hotel in Krakow for €54/double**  
    价格：€54（≈¥388） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e54/
@@ -93,9 +102,6 @@
 1. **Full-service flights from Milan & Madrid to Bali, Indonesia 🌸 from €577**  
    价格：€577（≈¥4,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-milan-madrid-to-bali-e604/
-1. **PEAK SEASON 🌴 🥥 2-in-1 flights from Vienna, Prague & Bucharest to Abu Dhabi & Sri Lanka from €562**  
-   价格：€562（≈¥4,033） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/
 1. **Singapore Air: San Francisco – Da Nang, Vietnam, Vietnam. $702. Roundtrip, including all Taxes**  
    价格：$702（≈¥4,706） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/21/singapore-air-san-francisco-da-nang-vietnam-vietnam-702-roundtrip-including-all-taxes-2/
@@ -105,6 +111,9 @@
 1. **Scandinavian Airlines: Seattle – Mumbai, India.  $708 (Basic Economy) / $808 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$708（≈¥4,747） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/21/scandinavian-airlines-seattle-mumbai-india-708-basic-economy-808-regular-economy-roundtrip-including-all-taxes/
+1. **HIGH SEASON ☀️ Full-service flights from Warsaw to Kuala Lumpur, Malaysia for €586**  
+   价格：€586（≈¥4,206） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-kuala-lumpur-e586-2/
 1. **CHEAP 💥 Non-stop flights from Barcelona to Calgary, Canada for €296**  
    价格：€296（≈¥2,125） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-barcelona-to-calgary-e296/
