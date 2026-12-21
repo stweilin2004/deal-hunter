@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 11:56
+# 捡漏雷达（最近 12 小时） · 2026-12-21 14:14
 
-扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 12 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -26,6 +26,9 @@
 1. **Fare cut 💥 Cheap flights from many European cities to Mexico’s Pacific Coast 🌊 🌵 from €444**  
    价格：€444（≈¥3,186） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/
+1. **SUMMER ☀️ 🏄  Cheap flights from Dusseldorf to San Francisco for €391**  
+   价格：€391（≈¥2,806） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e391/
 1. **Cheap British Airways non-stop flights from London to Seattle for £398**  
    价格：€398（≈¥2,856） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/
@@ -35,9 +38,15 @@
 1. **Special fares! 🤩 Cheap high season full-service flights from Dublin to South East Asia from €468**  
    价格：€468（≈¥3,358） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/
+1. **Full-service flights from Milan & Madrid to Bali, Indonesia 🌸 from €577**  
+   价格：€577（≈¥4,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-milan-madrid-to-bali-e604/
 1. **PEAK SEASON 🌴 🥥 2-in-1 flights from Vienna, Prague & Bucharest to Abu Dhabi & Sri Lanka from €562**  
    价格：€562（≈¥4,033） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/
+1. **Barcelona city break 😍 Well-rated and central 4* Ikonik Ramblas for €73/double**  
+   价格：€73（≈¥524） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e73/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
