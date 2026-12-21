@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:12:18.945329+00:00",
+ "generated_at": "2026-12-21T11:56:30.833112+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1757,
@@ -218,6 +218,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/"
    },
    "first_seen": "2026-12-21T08:30:33.102652+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Thailand’s High Season 🌴🥥 Cheap full-service flights from London to major Thai cities from £394",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/",
+   "guid": "https://www.fly4free.com/?p=786692",
+   "published": "2026-12-21T11:00:05+00:00",
+   "currency": "EUR",
+   "price": 394.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Explore the vibrant streets of Bangkok, indulge in delicious street food, and soak up the sun on Phuket’s stunning beaches — all without breaking the bank. Don’t miss out these discounted Air China flights — Thailand is calling!",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.7025322972222225,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Thailand’s High Season 🌴🥥 Cheap full-service flights from London to major Thai cities from £394",
+    "price": "€394（≈¥2,827）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/"
+   },
+   "first_seen": "2026-12-21T11:56:30.833112+00:00"
   },
   {
    "source": "Fly4free",

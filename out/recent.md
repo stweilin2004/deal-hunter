@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 10:12
+# 捡漏雷达（最近 12 小时） · 2026-12-21 11:56
 
-扫描 10/10 个来源，301 条 → 新的值得看 8 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 1 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -29,6 +29,9 @@
 1. **Cheap British Airways non-stop flights from London to Seattle for £398**  
    价格：€398（≈¥2,856） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/
+1. **Thailand’s High Season 🌴🥥 Cheap full-service flights from London to major Thai cities from £394**  
+   价格：€394（≈¥2,827） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/
 1. **Special fares! 🤩 Cheap high season full-service flights from Dublin to South East Asia from €468**  
    价格：€468（≈¥3,358） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/
