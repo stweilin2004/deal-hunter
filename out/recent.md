@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 04:06
+# 捡漏雷达（最近 12 小时） · 2026-12-21 06:10
 
-扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 13 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -20,27 +20,15 @@
    https://www.mydealz.de/deals/motorola-razr-fold-656-aussendisplay-809-2k-ltpo-innendisplay-16-512-gb-6000-mah-80w-turbopower-aufladen-120-hz-6200-nits-2897530
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Qatar Airways: Philadelphia – Hyderabad, India. $953. Roundtrip, including all Taxes**  
-   价格：$953（≈¥6,389） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/20/qatar-airways-philadelphia-hyderabad-india-953-roundtrip-including-all-taxes/
-1. **Korean Air: Seattle – Angeles, Philippines. $865. Roundtrip, including all Taxes**  
-   价格：$865（≈¥5,799） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/20/korean-air-seattle-angeles-philippines-865-roundtrip-including-all-taxes/
 1. **Singapore Air: Los Angeles – Jakarta, Indonesia. $661. Roundtrip, including all Taxes**  
    价格：$661（≈¥4,431） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/20/singapore-air-los-angeles-jakarta-indonesia-661-roundtrip-including-all-taxes/
-1. **Korean Air: Los Angeles – Dalian, China. $704. Roundtrip, including all Taxes**  
-   价格：$704（≈¥4,719） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/20/korean-air-los-angeles-dalian-china-704-roundtrip-including-all-taxes/
 1. **Icelandair: Portland – Oslo, Norway. $519 (Basic Economy) / $639 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$519（≈¥3,479） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/20/icelandair-portland-oslo-norway-519-basic-economy-639-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Phoenix – Tampa, Florida (and vice versa). $182 (Basic Economy) / $302 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$182（≈¥1,220） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/delta-phoenix-tampa-florida-and-vice-versa-182-basic-economy-302-regular-economy-roundtrip-including-all-taxes/
-1. **Delta: Dallas – Mumbai, India. $845 (Basic Economy) / $995 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$845（≈¥5,665） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/20/delta-dallas-mumbai-india-845-basic-economy-995-regular-economy-roundtrip-including-all-taxes/
 1. **LOT non-stop flights from Warsaw to Kazakhstan for €376**  
    价格：€376（≈¥2,698） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/
@@ -50,9 +38,6 @@
 1. **BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527**  
    价格：€527（≈¥3,782） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/
-1. **Well-rated 4* Omid Saldanha Hotel in Lisbon 💕 for €64/double**  
-   价格：€64（≈¥459） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/
 1. **Singapore Air: San Francisco – Jakarta, Indonesia. $688. Roundtrip, including all Taxes**  
    价格：$688（≈¥4,612） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/singapore-air-san-francisco-jakarta-indonesia-688-roundtrip-including-all-taxes/
@@ -62,15 +47,9 @@
 1. **Cheap flights from many European cities to Vancouver, Western Canada 🍁 from €459**  
    价格：€459（≈¥3,294） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/
-1. **Holiday in Gran Canaria from €397 p.p. 🌞 🏖️ Direct flights from Germany & Austria + car hire + 7-night stay at top-rated hotel**  
-   价格：€397（≈¥2,849） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-germany-austria/
 1. **Singapore Air: San Francisco – Bengaluru, India. $731. Roundtrip, including all Taxes**  
    价格：$731（≈¥4,900） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/20/singapore-air-san-francisco-bengaluru-india-731-roundtrip-including-all-taxes/
-1. **Air Canada: Chicago – Hong Kong. $883. Roundtrip, including all Taxes**  
-   价格：$883（≈¥5,919） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/20/air-canada-chicago-hong-kong-883-roundtrip-including-all-taxes/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
