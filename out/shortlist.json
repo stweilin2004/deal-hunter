@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:49:33.368829+00:00",
+ "generated_at": "2026-12-21T02:19:07.389102+00:00",
  "fx_to_cny": {
   "EUR": 7.1757,
   "CNY": 1.0,
@@ -7,5 +7,30 @@
   "GBP": 8.578447781178271
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "HotUKDeals 热门",
+   "region": "UK",
+   "title": "ASUS Expertbook A7, Intel Core 7 350, 16GB RAM, 512GB SSD, 14 Inch OLED (2880 x 1800) Laptop, A7406CMA-U80666W",
+   "link": "https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434",
+   "guid": "https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434",
+   "published": "2026-12-21T00:10:01+00:00",
+   "currency": "GBP",
+   "price": 779.98,
+   "original": null,
+   "heat": 228,
+   "merchant": "Costco",
+   "category": "Electronics",
+   "summary": "£779.98 - Costco - Intel Core 7 350 Processor - Integrated Intel graphics - Windows 11 Home - 14 inch WQXGA+ (2880 x 1800) OLED Display - Up to 26 hours B...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 218.2420573986111,
+   "tags": [],
+   "discount": null
+  }
+ ]
 }

@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-20 23:49
+# 捡漏雷达（最近 12 小时） · 2026-12-21 02:19
 
-扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 26 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -15,9 +15,9 @@
 1. **Écouteurs sans fil Sony WF-1000XM5 - Réduction de Bruit, Plusieurs Coloris**  
    价格：€129.99（≈¥933），别家最低 €193.88，便宜 33% · 商家：Amazon · 热度：246° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-plusieurs-coloris-3489877
-1. **Philips Hue Secure kabelgebundene Kamera mit Standfuß (Prime o. Philips Hue)**  
-   价格：€95.98（≈¥689），别家最低 €129.99，便宜 26% · 商家：Amazon · 热度：227° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/philips-hue-secure-kabelgebundene-kamera-mit-standfuss-prime-o-philips-hue-2898914
+1. **ASUS Expertbook A7, Intel Core 7 350, 16GB RAM, 512GB SSD, 14 Inch OLED (2880 x 1800) Laptop, A7406CMA-U80666W**  
+   价格：£779.98（≈¥6,691） · 商家：Costco · 热度：228° · UK · HotUKDeals 热门 · 2 小时前   
+   https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Qatar Airways: Philadelphia – Hyderabad, India. $953. Roundtrip, including all Taxes**  
@@ -62,9 +62,6 @@
 1. **Well-rated 4* Omid Saldanha Hotel in Lisbon 💕 for €64/double**  
    价格：€64（≈¥459） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/
-1. **Full-service flights from several European cities to exotic Seychelles 🏝️ from €515**  
-   价格：€515（≈¥3,695） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e515/
 1. **American: Boston – Osaka, Japan. $902 (Basic Economy) / $1,162 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$902（≈¥6,047） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/20/american-boston-osaka-japan-902-basic-economy-1162-regular-economy-roundtrip-including-all-taxes/
@@ -86,9 +83,6 @@
 1. **Holiday in Gran Canaria from €397 p.p. 🌞 🏖️ Direct flights from Germany & Austria + car hire + 7-night stay at top-rated hotel**  
    价格：€397（≈¥2,849） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-germany-austria/
-1. **B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double**  
-   价格：€70（≈¥502） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/
 1. **Singapore Air: San Francisco – Bengaluru, India. $731. Roundtrip, including all Taxes**  
    价格：$731（≈¥4,900） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/20/singapore-air-san-francisco-bengaluru-india-731-roundtrip-including-all-taxes/
