@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 06:10
+# 捡漏雷达（最近 12 小时） · 2026-12-21 08:30
 
-扫描 10/10 个来源，301 条 → 新的值得看 13 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
+扫描 10/10 个来源，301 条 → 新的值得看 8 条（已剔除过期 2 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,41 +9,26 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **HP EliteDesk 805 G6 Mini PC – AMD Ryzen 4350GE, 8GB RAM aufrüstbar, 2x M.2 SSD NVMe Slots, USB-C mit Power Delievery - refurbished Office PC**  
-   价格：€189.99（≈¥1,363） · 商家：RAM-König · 热度：5843° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/hp-elitedesk-805-g6-mini-pc-amd-ryzen-4350ge-8gb-ram-aufrustbar-2x-m2-ssd-nvme-slots-usb-c-mit-powerdelievery-refurbished-office-pc-2854170
 1. **ASUS Expertbook A7, Intel Core 7 350, 16GB RAM, 512GB SSD, 14 Inch OLED (2880 x 1800) Laptop, A7406CMA-U80666W**  
    价格：£779.98（≈¥6,691） · 商家：Costco · 热度：228° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434
 1. **MOTOROLA razr fold | 6,56"-Außendisplay - 8,09"-2K-LTPO-Innendisplay | 16 / 512 GB, 6000 mAh, 80W-TurboPower-Aufladen, 120 Hz, 6.200 Nits**  
    价格：€999（≈¥7,169），别家最低 €1,255.95，便宜 20% · 商家：MediaMarkt · 热度：229° · DE · Mydealz 热门 · 4 小时前   
    https://www.mydealz.de/deals/motorola-razr-fold-656-aussendisplay-809-2k-ltpo-innendisplay-16-512-gb-6000-mah-80w-turbopower-aufladen-120-hz-6200-nits-2897530
+1. **Philips Hue White and Color Ambiance Xamento L**  
+   价格：€192.49（≈¥1,381），别家最低 €225.16，便宜 15% · 商家：XXXLutz · 热度：233° · AT · Preisjäger 热门 · 11 小时前   
+   https://www.preisjaeger.at/deals/philips-hue-white-and-color-ambiance-xamento-l-374702
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Singapore Air: Los Angeles – Jakarta, Indonesia. $661. Roundtrip, including all Taxes**  
-   价格：$661（≈¥4,431） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/20/singapore-air-los-angeles-jakarta-indonesia-661-roundtrip-including-all-taxes/
-1. **Icelandair: Portland – Oslo, Norway. $519 (Basic Economy) / $639 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$519（≈¥3,479） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/20/icelandair-portland-oslo-norway-519-basic-economy-639-regular-economy-roundtrip-including-all-taxes/
-1. **Delta: Phoenix – Tampa, Florida (and vice versa). $182 (Basic Economy) / $302 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$182（≈¥1,220） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/20/delta-phoenix-tampa-florida-and-vice-versa-182-basic-economy-302-regular-economy-roundtrip-including-all-taxes/
-1. **LOT non-stop flights from Warsaw to Kazakhstan for €376**  
-   价格：€376（≈¥2,698） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/
-1. **jetBlue: New York – Providenciales, Turks and Caicos. $337 (Basic Economy) / $387 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$337（≈¥2,259） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/20/jetblue-new-york-providenciales-turks-and-caicos-337-basic-economy-387-regular-economy-roundtrip-including-all-taxes/
+1. **Cheap British Airways non-stop flights from London to Seattle for £398**  
+   价格：€398（≈¥2,856） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/
 1. **BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527**  
    价格：€527（≈¥3,782） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/
-1. **Singapore Air: San Francisco – Jakarta, Indonesia. $688. Roundtrip, including all Taxes**  
-   价格：$688（≈¥4,612） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/20/singapore-air-san-francisco-jakarta-indonesia-688-roundtrip-including-all-taxes/
-1. **PEAK SEASON ☀️ 🌊 Direct flights from the UK to Cancun, Mexico from £413**  
-   价格：€413（≈¥2,964） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p413/
+1. **PEAK SEASON 🌴 🥥 2-in-1 flights from Vienna, Prague & Bucharest to Abu Dhabi & Sri Lanka from €562**  
+   价格：€562（≈¥4,033） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/
 1. **Cheap flights from many European cities to Vancouver, Western Canada 🍁 from €459**  
    价格：€459（≈¥3,294） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/
