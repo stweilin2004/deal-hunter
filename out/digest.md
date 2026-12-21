@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-21 02:19
+# 捡漏雷达 · 2026-12-21 04:06
 
 扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.58）
 
@@ -9,9 +9,9 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **ASUS Expertbook A7, Intel Core 7 350, 16GB RAM, 512GB SSD, 14 Inch OLED (2880 x 1800) Laptop, A7406CMA-U80666W**  
-   价格：£779.98（≈¥6,691） · 商家：Costco · 热度：228° · UK · HotUKDeals 热门 · 2 小时前   
-   https://www.hotukdeals.com/deals/asus-expertbook-a7-intel-core-7-350-16gb-ram-512gb-ssd-14-inch-oled-2880-x-1800-laptop-a7406cma-u80666w-5068434
+1. **MOTOROLA razr fold | 6,56"-Außendisplay - 8,09"-2K-LTPO-Innendisplay | 16 / 512 GB, 6000 mAh, 80W-TurboPower-Aufladen, 120 Hz, 6.200 Nits**  
+   价格：€999（≈¥7,169），别家最低 €1,255.95，便宜 20% · 商家：MediaMarkt · 热度：229° · DE · Mydealz 热门 · 4 小时前   
+   https://www.mydealz.de/deals/motorola-razr-fold-656-aussendisplay-809-2k-ltpo-innendisplay-16-512-gb-6000-mah-80w-turbopower-aufladen-120-hz-6200-nits-2897530
 
 ## ✈️ 机票 / 酒店 / 出行
 今天没有新的值得推的。
