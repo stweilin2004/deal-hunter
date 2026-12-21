@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 21:51
+# 捡漏雷达（最近 12 小时） · 2026-12-21 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **Bosch Linienlaser Atino (Obi Abholung)**  
@@ -31,9 +31,6 @@
 1. **NINTENDO Switch 2 Konsole The Duskbloods Limited Edition vorbestellbar**  
    价格：€529（≈¥3,797） · 商家：Pagro / Libro · 热度：243° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/nintendo-switch-2-konsole-the-duskbloods-limited-edition-vorbestellbar-374744
-1. **Philips Hue White Ambiance Devere L LED Panel 33.5W**  
-   价格：€165.83（≈¥1,190），别家最低 €203.19，便宜 18% · 商家：XXXLutz · 热度：209° · AT · Preisjäger 热门 · 8 小时前   
-   https://www.preisjaeger.at/deals/philips-hue-white-ambiance-devere-l-led-panel-335w-374700
 1. **ASUS TUF Gaming VG34VQL3A 34 Zoll QHD 180Hz Ultrawide Gaming Monitor (Lieferung nach Weihanchten)**  
    价格：€236.34（≈¥1,696），别家最低 €293.65，便宜 20% · 商家：Amazon · 热度：201° · AT · Preisjäger 热门 · 6 小时前   
    https://www.preisjaeger.at/deals/asus-tuf-gaming-vg34vql3a-34-zoll-qhd-180hz-ultrawide-gaming-monitor-lieferung-nach-weihanchten-374736
@@ -48,9 +45,6 @@
 1. **Korean Air: Dallas – Ho Chi Minh City, Vietnam. $837. Roundtrip, including all Taxes**  
    价格：$837（≈¥5,611） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/korean-air-dallas-ho-chi-minh-vietnam-837-roundtrip-including-all-taxes/
-1. **Fare cut 💥 Cheap flights from many European cities to Mexico’s Pacific Coast 🌊 🌵 from €444**  
-   价格：€444（≈¥3,186） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/
 1. **SUMMER ☀️ 🏄  Cheap flights from Dusseldorf to San Francisco for €391**  
    价格：€391（≈¥2,806） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e391/
@@ -96,9 +90,6 @@
 1. **jetBlue: New York – Punta Cana, Dominican Republic. $279 (Basic Economy) / $349 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$279（≈¥1,870） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/jetblue-new-york-punta-cana-dominican-republic-279-basic-economy-349-regular-economy-roundtrip-including-all-taxes/
-1. **Special fares! 🤩 Cheap high season full-service flights from Dublin to South East Asia from €468**  
-   价格：€468（≈¥3,358） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/
 1. **Full-service flights from Milan & Madrid to Bali, Indonesia 🌸 from €577**  
    价格：€577（≈¥4,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-milan-madrid-to-bali-e604/
