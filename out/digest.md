@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-22 21:50
+# 捡漏雷达 · 2026-12-22 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 3 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,17 +9,12 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Legion 5a Laptop: 15.3" 1600p OLED, Ryzen 7 250, RTX 5070, 16GB, 512GB $1299 + Free S&H**  
-   价格：$1,299（≈¥8,712） · 商家：- · 热度：252° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart
+1. **Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv**  
+   价格：€167.22（≈¥1,199），别家最低 €269.99，便宜 38% · 商家：Amazon · 热度：213° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **🇪🇸 Well-rated 4* Eurostars hotel in Seville with huge outdoor pool and gardens for €56/double**  
-   价格：€56（≈¥401） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/
-1. **Africa is calling! 🐘 Cheap flights from Italy to Kenya from €449**  
-   价格：€449（≈¥3,219） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/
+今天没有新的值得推的。
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

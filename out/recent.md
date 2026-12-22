@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 21:50
+# 捡漏雷达（最近 12 小时） · 2026-12-22 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)**  
@@ -19,6 +19,9 @@
 1. **Personalisiert, MediaMarkt online/offline: Google Pixel 11 256GB eff. 549€ mit 100€ Gutschein & 150€ Trade in**  
    价格：€549（≈¥3,941） · 商家：MediaMarkt · 热度：1047° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/personalisiert-mediamarkt-onlineoffline-google-pixel-11-256gb-eff-549eur-mit-100eur-gutschein-150eur-trade-in-2890749
+1. **Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv**  
+   价格：€167.22（≈¥1,199），别家最低 €269.99，便宜 38% · 商家：Amazon · 热度：213° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851
 1. **Nintendo Console Switch 2 - Batterie Remplaçable (Via Coupon)**  
    价格：€409.99（≈¥2,943） · 商家：Amazon · 热度：401° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/nintendo-console-switch-2-batterie-remplacable-par-lutilisateur-via-coupon-3491347
@@ -28,9 +31,6 @@
 1. **Legion 5a Laptop: 15.3" 1600p OLED, Ryzen 7 250, RTX 5070, 16GB, 512GB $1299 + Free S&H**  
    价格：$1,299（≈¥8,712） · 商家：- · 热度：252° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart
-1. **Pack Volant & Pédales Logitech G29 Driving Force - Compatible PS4, PS5, PC & Mac (Via 40€ d'ODR - Sélection de Magasin)**  
-   价格：€129.99（≈¥933），别家最低 €169.99，便宜 24% · 商家：Darty · 热度：246° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/pack-volant-pedales-logitech-g29-driving-force-compatible-ps4-ps5-pc-et-mac-via-odr-40eur-retrait-magasin-3491063
 1. **(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display**  
    价格：€1,158（≈¥8,312），别家最低 €1,479，便宜 22% · 商家：MediaMarkt · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777
@@ -40,9 +40,6 @@
 1. **Sony PULSE Elite Midnight Black Gaming Headset (PS5, PC, Mac) im Angebot**  
    价格：€105.98（≈¥761），别家最低 €138.80，便宜 24% · 商家：XZone · 热度：225° · AT · Preisjäger 热门 · 0 小时前   
    https://www.preisjaeger.at/deals/sony-pulse-elite-midnight-black-gaming-headset-ps5-pc-mac-im-angebot-374473
-1. **Console Nintendo Switch 2 (Via 89,8€ en bon d'achat) - Bonneuil-sur-Marne (94)**  
-   价格：€359.20（≈¥2,578），别家最低 €449，便宜 20% · 商家：E.Leclerc · 热度：219° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/switch-2-batterie-amovible-3491080
 1. **2TB Corsair MP600 PRO PCIe Gen 4.0 x4 M.2 SSD up to 7000MB/s with Heatsink Refurb. 2 Years Warranty w/code at RealtimeDistribution**  
    价格：£184.99（≈¥1,586） · 商家：eBay · 热度：208° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/2tb-corsair-mp600-pro-pcie-gen-40-x4-m2-ssd-up-to-7000mbs-with-heatsink-refurb-2-years-warranty-wcode-at-realtimedistribution-5071602
@@ -93,9 +90,6 @@
 1. **Air Canada: Boston – Tokyo, Japan. $890. Roundtrip, including all Taxes**  
    价格：$890（≈¥5,969） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/22/air-canada-boston-tokyo-japan-890-roundtrip-including-all-taxes/
-1. **✨Aurora hunting and skiing in Finland! Cheap direct flights from Berlin to Kuuasamo for €105**  
-   价格：€105（≈¥754） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/
 1. **Cheap non-stop flights from Prague to Dubai 😎 from €271**  
    价格：€271（≈¥1,943） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/
@@ -117,9 +111,6 @@
 1. **Delta: Philadelphia – San Diego (and vice versa). $295 (Basic Economy) / $425 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$295（≈¥1,978） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/22/delta-philadelphia-san-diego-and-vice-versa-295-basic-economy-425-regular-economy-roundtrip-including-all-taxes/
-1. **KLM flights from the Baltic countries to Bali, Indonesia 🌸 from €667**  
-   价格：€667（≈¥4,788） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/
 1. **Africa is calling! 🐘 Cheap flights from Italy to Kenya from €449**  
    价格：€449（≈¥3,219） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/
