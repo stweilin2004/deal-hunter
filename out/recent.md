@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 14:13
+# 捡漏雷达（最近 12 小时） · 2026-12-22 15:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 18 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 22 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)**  
@@ -16,6 +16,9 @@
    https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091
 
 ## 💻 高价值电子产品（社区高热度）
+1. **Unitree R1 Air – Intelligenter humanoider KI-Roboter mit 20 Freiheitsgraden**  
+   价格：€5,290（≈¥37,925），别家最低 €7,996.80，便宜 34% · 商家：Joybuy · 热度：822° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/unitree-r1-air-intelligenter-humanoider-ki-roboter-mit-20-freiheitsgraden-2880005
 1. **Personalisiert, MediaMarkt online/offline: Google Pixel 11 256GB eff. 549€ mit 100€ Gutschein & 150€ Trade in**  
    价格：€549（≈¥3,941） · 商家：MediaMarkt · 热度：1047° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/personalisiert-mediamarkt-onlineoffline-google-pixel-11-256gb-eff-549eur-mit-100eur-gutschein-150eur-trade-in-2890749
@@ -25,6 +28,9 @@
 1. **Skoda Kodiaq Selection Edition 1.5 eTSI / 160PS DSG / Sitzheizung / Rückfahrkamera / auch andere Motorisierungen o. Varianten / EU-Neu**  
    价格：€32,880（≈¥236,019） · 商家：Automobile Voit · 热度：298° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/skoda-kodiaq-selection-edition-15-etsi-160ps-dsg-sitzheizung-ruckfahrkamera-auch-andere-motorisierungen-o-varianten-eu-neu-2864504
+1. **[eff. 355,-]Samsung Q-Serie Soundbar HW-QS95GH 7.1.2 All-in-One-Sound (2026) + 10% Coupon | mit "WERO50" - 50,- Rabatt | +4% SHOOP**  
+   价格：€368.10（≈¥2,639），别家最低 €509，便宜 28% · 商家：Samsung · 热度：281° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/eff-355-samsung-q-serie-soundbar-hw-qs95gh-712-all-in-one-sound-2026-10-coupon-mit-wero50-50-rabatt-4-shoop-2899052
 1. **Pack Volant & Pédales Logitech G29 Driving Force - Compatible PS4, PS5, PC & Mac (Via 40€ d'ODR - Sélection de Magasin)**  
    价格：€129.99（≈¥933），别家最低 €169.99，便宜 24% · 商家：Darty · 热度：246° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/pack-volant-pedales-logitech-g29-driving-force-compatible-ps4-ps5-pc-et-mac-via-odr-40eur-retrait-magasin-3491063
@@ -42,9 +48,15 @@
    https://www.hotukdeals.com/deals/2tb-corsair-mp600-pro-pcie-gen-40-x4-m2-ssd-up-to-7000mbs-with-heatsink-refurb-2-years-warranty-wcode-at-realtimedistribution-5071602
 
 ## ✈️ 机票 / 酒店 / 出行
+1. **VIP Lounge am Flughafen Wien Schwechat ab 29€**  
+   价格：€29（≈¥208），别家最低 €55，便宜 47% · 商家：- · 热度：301° · AT · Preisjäger 热门 · 4 小时前   
+   https://www.preisjaeger.at/deals/vip-lounge-am-flughafen-wien-schwechat-ab-29eur-374794
 1. **Cheap flights from Spain to San Francisco ☀️ 🏄 from €325**  
    价格：€325（≈¥2,333） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/
+1. **SPRING 2027🚢 Cheap Mediterranean cruise aboard MSC Euribia from just €218 p.p.**  
+   价格：€218（≈¥1,563） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/
 1. **✨Aurora hunting and skiing in Finland! Cheap direct flights from Berlin to Kuuasamo for €105**  
    价格：€105（≈¥754） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/
