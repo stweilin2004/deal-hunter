@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-21 23:47
+# 捡漏雷达（最近 12 小时） · 2026-12-22 02:12
 
 扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
 
@@ -11,6 +11,9 @@
 1. **Doudoune de randonnée en Duvet North Face Erebus Down - tailles XS à XL**  
    价格：€139.99（≈¥1,005） · 商家：Intersport · 热度：208° · FR · Dealabs 热门 · 2 小时前 The North Face 羽绒  
    https://www.dealabs.com/bons-plans/doudoune-de-randonnee-en-duvet-north-face-erebus-down-tailles-xs-a-xl-3490524
+1. **The North Face Hydrenalite Daunenjacke mit Kapuze • 600er Fillpower • S - XXL | 3% TCB 1,5% Shoop | Anson's • Peek & Cloppenburg**  
+   价格：€129.56（≈¥930），别家最低 €161.95，便宜 20% · 商家：ANSONS · 热度：104° · DE · Mydealz 热门 · 0 小时前 The North Face 羽绒  
+   https://www.mydealz.de/deals/the-north-face-hydrenalite-daunenjacke-mit-kapuze-600er-fillpower-s-xxl-3-tcb-15-shoop-ansons-peek-cloppenburg-2899790
 
 ## 💻 高价值电子产品（社区高热度）
 1. **iPhone 16 Pro Titan Schwarz, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie**  
@@ -78,9 +81,6 @@
 1. **Full-service flights from Paris to exotic Seychelles 🏝️ for €587**  
    价格：€587（≈¥4,214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-seychelles-e587/
-1. **Thailand’s High Season 🌴🥥 Cheap full-service flights from London to major Thai cities from £394**  
-   价格：€394（≈¥2,827） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/
 1. **Tuscany getaway 💕🍷 Well-rated hotel & spa in lovely Val d’Orcia for €57/double**  
    价格：€57（≈¥409） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/hotel/cheap-hotel-in-tuscany-e57/
