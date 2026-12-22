@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 17:54
+# 捡漏雷达（最近 12 小时） · 2026-12-22 19:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)**  
@@ -37,6 +37,9 @@
 1. **(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display**  
    价格：€1,158（≈¥8,312），别家最低 €1,479，便宜 22% · 商家：MediaMarkt · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777
+1. **Console Nintendo Switch 2 (via 50€ sur la carte) - Amilly (45)**  
+   价格：€384.99（≈¥2,760） · 商家：Carrefour · 热度：231° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/console-switch-2-nintendo-3491498
 1. **Sony PULSE Elite Midnight Black Gaming Headset (PS5, PC, Mac) im Angebot**  
    价格：€105.98（≈¥761），别家最低 €138.80，便宜 24% · 商家：XZone · 热度：225° · AT · Preisjäger 热门 · 0 小时前   
    https://www.preisjaeger.at/deals/sony-pulse-elite-midnight-black-gaming-headset-ps5-pc-mac-im-angebot-374473
@@ -57,6 +60,9 @@
 1. **Air Canada: Los Angeles – Sydney, Australia. $887. Roundtrip, including all Taxes**  
    价格：$887（≈¥5,949） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/22/air-canada-los-angeles-sydney-australia-887-roundtrip-including-all-taxes/
+1. **Air Canada: San Francisco – Brisbane, Australia. $917. Roundtrip, including all Taxes**  
+   价格：$917（≈¥6,150） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/22/air-canada-san-francisco-brisbane-australia-917-roundtrip-including-all-taxes/
 1. **American: Dallas – Kona, Hawaii (and vice versa). $500 (Basic Economy) / $650 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$500（≈¥3,353） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/22/american-dallas-kona-hawaii-and-vice-versa-500-basic-economy-650-regular-economy-roundtrip-including-all-taxes/
@@ -69,9 +75,18 @@
 1. **SPRING 2027🚢 Cheap Mediterranean cruise aboard MSC Euribia from just €218 p.p.**  
    价格：€218（≈¥1,563） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/
+1. **Scandinavian Airlines: Los Angeles – Oslo, Norway. $570 (Basic Economy) / $670 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$570（≈¥3,823） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/22/scandinavian-airlines-los-angeles-oslo-norway-570-basic-economy-670-regular-economy-roundtrip-including-all-taxes/
 1. **Air Canada: Miami – Hong Kong. $930. Roundtrip, including all Taxes**  
    价格：$930（≈¥6,237） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/22/air-canada-miami-hong-kong-930-roundtrip-including-all-taxes/
+1. **Delta: Portland – Billund, Denmark. $601 (Basic Economy) / $861 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$601（≈¥4,031） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/delta-portland-billund-denmark-601-basic-economy-861-regular-economy-roundtrip-including-all-taxes/
+1. **American: Phoenix – Nagoya, Japan. $903 (Basic Economy) / $1,203 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$903（≈¥6,056） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/american-phoenix-nagoya-japan-903-basic-economy-1203-regular-economy-roundtrip-including-all-taxes/
 1. **Copa Air: New York – Rio de Janeiro, Brazil. $489 (Basic Economy / $683 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$489（≈¥3,279） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/22/copa-new-york-rio-de-janeiro-brazil-489-basic-economy-683-regular-economy-roundtrip-including-all-taxes/
@@ -90,15 +105,30 @@
 1. **Korean Air: Washington D.C. – Manila, Philippines. $764. Roundtrip, including all Taxes**  
    价格：$764（≈¥5,124） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/22/korean-air-washington-d-c-manila-philippines-764-roundtrip-including-all-taxes/
+1. **The shorthaul – jetBlue: New York – Fort Lauderdale (and vice versa). $149 (Basic Economy) / $239 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$149（≈¥999） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/the-shorthaul-jetblue-new-york-fort-lauderdale-and-vice-versa-149-basic-economy-239-regular-economy-roundtrip-including-all-taxes/
 1. **HIGH SEASON ☀️ Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515**  
    价格：€515（≈¥3,697） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/
+1. **🌍✈️ Around the world for €1218 from Berlin! United States + Asia + Europe in one trip**  
+   价格：€1,218（≈¥8,732） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/round-the-world-trip-from-berlin-for-e1218/
+1. **Singapore Air: San Francisco – Phuket, Thailand. $754. Roundtrip, including all Taxes**  
+   价格：$754（≈¥5,057） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/22/singapore-air-san-francisco-phuket-thailand-754-roundtrip-including-all-taxes/
+1. **Delta: Philadelphia – San Diego (and vice versa). $295 (Basic Economy) / $425 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$295（≈¥1,978） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/22/delta-philadelphia-san-diego-and-vice-versa-295-basic-economy-425-regular-economy-roundtrip-including-all-taxes/
 1. **KLM flights from the Baltic countries to Bali, Indonesia 🌸 from €667**  
    价格：€667（≈¥4,788） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/
 1. **Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665**  
    价格：€665（≈¥4,774） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/
+1. **Air Canada: Seattle – Hong Kong. $703. Roundtrip, including all Taxes**  
+   价格：$703（≈¥4,715） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/22/air-canada-seattle-hong-kong-703-roundtrip-including-all-taxes/
 1. **Amazing business class deal!💥 Gulf Air flights from London to Bangkok, Thailand for £1375**  
    价格：€1,375（≈¥9,870） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/
