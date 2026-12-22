@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:12:23.812829+00:00",
+ "generated_at": "2026-12-22T03:59:40.328978+00:00",
  "fx_to_cny": {
   "EUR": 7.1782,
   "CNY": 1.0,
@@ -7,32 +7,5 @@
   "GBP": 8.571701515350536
  },
  "errors": [],
- "deals": [
-  {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "The North Face Hydrenalite Daunenjacke mit Kapuze • 600er Fillpower • S - XXL | 3% TCB 1,5% Shoop | Anson's • Peek & Cloppenburg",
-   "link": "https://www.mydealz.de/deals/the-north-face-hydrenalite-daunenjacke-mit-kapuze-600er-fillpower-s-xxl-3-tcb-15-shoop-ansons-peek-cloppenburg-2899790",
-   "guid": "https://www.mydealz.de/deals/the-north-face-hydrenalite-daunenjacke-mit-kapuze-600er-fillpower-s-xxl-3-tcb-15-shoop-ansons-peek-cloppenburg-2899790",
-   "published": "2026-12-22T02:55:15+01:00",
-   "currency": "EUR",
-   "price": 129.56,
-   "original": 161.95,
-   "heat": 104,
-   "merchant": "ANSONS",
-   "category": "Fashion & Accessoires",
-   "summary": "129,56€ - ANSONS Servus, bei Anson's sowie Peek & Cloppenburg bekommt ihr aktuell die Hydrenalite Daunenjacke von The North Face für ca. 130€. Im Vergleich fallen l...",
-   "kind": "pepper",
-   "next_best": 161.95,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "watch",
-   "score": 102.57190318611111,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": 20
-  }
- ]
+ "deals": []
 }

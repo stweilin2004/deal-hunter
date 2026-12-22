@@ -1,11 +1,9 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 02:12
+# 捡漏雷达（最近 12 小时） · 2026-12-22 03:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
-1. **Bosch Linienlaser Atino (Obi Abholung)**  
-   价格：€9.99（≈¥72），别家最低 €25.95，便宜 62% · 商家：OBI · 热度：101° · DE · Mydealz 最新 · 0 小时前 疑似价格错误  
-   https://www.mydealz.de/deals/bosch-linienlaser-atino-obi-abholung-2899667
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 1. **Doudoune de randonnée en Duvet North Face Erebus Down - tailles XS à XL**  
@@ -22,15 +20,9 @@
 1. **Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6", 16GB RAM, 512GB SSD $999 & More + Free S&H**  
    价格：$999（≈¥6,698） · 商家：- · 热度：792° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy
-1. **BOSE QuietComfort Earbuds (2024), Black**  
-   价格：€98.99（≈¥711），别家最低 €120.99，便宜 18% · 商家：MediaMarkt · 热度：279° · AT · Preisjäger 热门 · 1 小时前   
-   https://www.preisjaeger.at/deals/bose-quietcomfort-earbuds-2024-black-374468
 1. **HP OMEN Transcend 14 Gaming Laptop - Intel Core Ultra 7 - 255H | 32 GB RAM | RTX 5060 | 3K OLED 120 Hz | 1 TB SSD**  
    价格：€1,529.14（≈¥10,976），别家最低 €1,798.99，便宜 15% · 商家：HP · 热度：255° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hp-omen-transcend-14-intel-core-ultra-7-255h-32-gb-ram-rtx-5060-2899779
-1. **Casque sans fil Sony WH-1000XM6 - Réduction de Bruit Active, Noir**  
-   价格：€269.99（≈¥1,938），别家最低 €351.40，便宜 23% · 商家：Boulanger · 热度：238° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/casque-sony-wh-1000xm6-reduction-de-bruit-active-autonomie-jusqua-30-h-avec-anc-3490497
 1. **NINTENDO Switch 2 Konsole The Duskbloods Limited Edition vorbestellbar**  
    价格：€529（≈¥3,797） · 商家：Pagro / Libro · 热度：243° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/nintendo-switch-2-konsole-the-duskbloods-limited-edition-vorbestellbar-374744
@@ -39,18 +31,12 @@
    https://www.preisjaeger.at/deals/asus-tuf-gaming-vg34vql3a-34-zoll-qhd-180hz-ultrawide-gaming-monitor-lieferung-nach-weihanchten-374736
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Séjour pour 2 à Stuttgart : 2J/1N dans un hôtel 3* | petit dej + Musées Mercedes-Benz et Porsche + 6 autres attractions | 49€/p (jan à mai)**  
-   价格：€98（≈¥703） · 商家：Travelcircus · 热度：332° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/sejour-pour-2-a-stuttgart-2j1n-dans-un-hotel-3-petit-dej-musees-mercedes-benz-et-porsche-6-autres-attractions-49eurp-jan-a-mai-3490509
 1. **United: San Francisco – Seoul, South Korea. $613 (Basic Economy) / $893 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$613（≈¥4,110） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/united-san-francisco-seoul-south-korea-613-basic-economy-893-regular-economy-roundtrip-including-all-taxes/
 1. **Korean Air: Dallas – Ho Chi Minh City, Vietnam. $837. Roundtrip, including all Taxes**  
    价格：$837（≈¥5,611） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/korean-air-dallas-ho-chi-minh-vietnam-837-roundtrip-including-all-taxes/
-1. **SUMMER ☀️ 🏄  Cheap flights from Dusseldorf to San Francisco for €391**  
-   价格：€391（≈¥2,806） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco-e391/
 1. **Korean Air: Chicago – Bali, Indonesia. $876. Roundtrip, including all Taxes**  
    价格：$876（≈¥5,873） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/korean-air-chicago-bali-indonesia-876-roundtrip-including-all-taxes/
@@ -81,18 +67,12 @@
 1. **Full-service flights from Paris to exotic Seychelles 🏝️ for €587**  
    价格：€587（≈¥4,214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-seychelles-e587/
-1. **Tuscany getaway 💕🍷 Well-rated hotel & spa in lovely Val d’Orcia for €57/double**  
-   价格：€57（≈¥409） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/hotel/cheap-hotel-in-tuscany-e57/
 1. **Scandinavian Airlines: Washington D.C. – Stockholm, Sweden. $475 (Basic Economy) / $575 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$475（≈¥3,185） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/scandinavian-airlines-washington-d-c-stockholm-sweden-475-basic-economy-575-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – Punta Cana, Dominican Republic. $279 (Basic Economy) / $349 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$279（≈¥1,870） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/jetblue-new-york-punta-cana-dominican-republic-279-basic-economy-349-regular-economy-roundtrip-including-all-taxes/
-1. **Full-service flights from Milan & Madrid to Bali, Indonesia 🌸 from €577**  
-   价格：€577（≈¥4,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-milan-madrid-to-bali-e604/
 1. **Singapore Air: San Francisco – Da Nang, Vietnam, Vietnam. $702. Roundtrip, including all Taxes**  
    价格：$702（≈¥4,706） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/21/singapore-air-san-francisco-da-nang-vietnam-vietnam-702-roundtrip-including-all-taxes-2/
@@ -114,9 +94,6 @@
 1. **Korean Air: Los Angeles – Chiang Mai, Thailand. $780. Roundtrip, including all Taxes**  
    价格：$780（≈¥5,229） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/21/korean-air-los-angeles-chiang-mai-thailand-780-roundtrip-including-all-taxes/
-1. **Barcelona city break 😍 Well-rated and central 4* Ikonik Ramblas for €73/double**  
-   价格：€73（≈¥524） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e73/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
