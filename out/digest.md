@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-22 15:58
+# 捡漏雷达 · 2026-12-22 17:54
 
-扫描 10/10 个来源，301 条 → 新的值得看 4 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,20 +9,36 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Unitree R1 Air – Intelligenter humanoider KI-Roboter mit 20 Freiheitsgraden**  
-   价格：€5,290（≈¥37,925），别家最低 €7,996.80，便宜 34% · 商家：Joybuy · 热度：822° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/unitree-r1-air-intelligenter-humanoider-ki-roboter-mit-20-freiheitsgraden-2880005
-1. **[eff. 355,-]Samsung Q-Serie Soundbar HW-QS95GH 7.1.2 All-in-One-Sound (2026) + 10% Coupon | mit "WERO50" - 50,- Rabatt | +4% SHOOP**  
-   价格：€368.10（≈¥2,639），别家最低 €509，便宜 28% · 商家：Samsung · 热度：281° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/eff-355-samsung-q-serie-soundbar-hw-qs95gh-712-all-in-one-sound-2026-10-coupon-mit-wero50-50-rabatt-4-shoop-2899052
+今天没有新的值得推的。
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **VIP Lounge am Flughafen Wien Schwechat ab 29€**  
-   价格：€29（≈¥208），别家最低 €55，便宜 47% · 商家：- · 热度：301° · AT · Preisjäger 热门 · 4 小时前   
-   https://www.preisjaeger.at/deals/vip-lounge-am-flughafen-wien-schwechat-ab-29eur-374794
-1. **SPRING 2027🚢 Cheap Mediterranean cruise aboard MSC Euribia from just €218 p.p.**  
-   价格：€218（≈¥1,563） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/
+1. **Thüringer Wald (Deutschland): 2 Nächte im 4*-Waldhotel Berghof | inkl. Halbpension & Massage | 124€ p.P. | 4 Nächte zahlen für 3 (372€)**  
+   价格：€248（≈¥1,778） · 商家：Urlaubspiraten · 热度：328° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/thuringer-wald-deutschland-2-nachte-im-4-waldhotel-berghof-inkl-halbpension-massage-124eur-pp-4-nachte-zahlen-fur-3-372eur-2885489
+1. **Air Canada: Los Angeles – Sydney, Australia. $887. Roundtrip, including all Taxes**  
+   价格：$887（≈¥5,949） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/22/air-canada-los-angeles-sydney-australia-887-roundtrip-including-all-taxes/
+1. **American: Dallas – Kona, Hawaii (and vice versa). $500 (Basic Economy) / $650 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$500（≈¥3,353） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/22/american-dallas-kona-hawaii-and-vice-versa-500-basic-economy-650-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: Chicago – Manila, Philippines. $757. Roundtrip, including all Taxes**  
+   价格：$757（≈¥5,077） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/22/korean-air-chicago-manila-philippines-757-roundtrip-including-all-taxes/
+1. **Air Canada: Miami – Hong Kong. $930. Roundtrip, including all Taxes**  
+   价格：$930（≈¥6,237） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/air-canada-miami-hong-kong-930-roundtrip-including-all-taxes/
+1. **Copa Air: New York – Rio de Janeiro, Brazil. $489 (Basic Economy / $683 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$489（≈¥3,279） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/copa-new-york-rio-de-janeiro-brazil-489-basic-economy-683-regular-economy-roundtrip-including-all-taxes/
+1. **Air Canada: Boston – Tokyo, Japan. $890. Roundtrip, including all Taxes**  
+   价格：$890（≈¥5,969） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/air-canada-boston-tokyo-japan-890-roundtrip-including-all-taxes/
+1. **Cheap non-stop flights from Prague to Dubai 😎 from €271**  
+   价格：€271（≈¥1,943） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/
+1. **Korean Air: Washington D.C. – Manila, Philippines. $764. Roundtrip, including all Taxes**  
+   价格：$764（≈¥5,124） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/22/korean-air-washington-d-c-manila-philippines-764-roundtrip-including-all-taxes/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
