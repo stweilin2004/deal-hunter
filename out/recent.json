@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:58:59.327872+00:00",
+ "generated_at": "2026-12-22T11:54:33.367530+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1782,
@@ -85,6 +85,43 @@
    "first_seen": "2026-12-22T02:12:23.793545+00:00"
   },
   {
+   "source": "Mydealz 最新",
+   "region": "DE",
+   "title": "The North Face Siurana Herren Jacke schwarz (XS, M–XXL) für 72,99€ bei BestSecret",
+   "link": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091",
+   "guid": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091",
+   "published": "2026-12-22T12:01:12+01:00",
+   "currency": "EUR",
+   "price": 72.99,
+   "original": 93.99,
+   "heat": 24,
+   "merchant": "Best Secret",
+   "category": "Fashion & Accessoires",
+   "summary": "72,99€ - Best Secret Bei BestSecret gibt es die The North Face Siurana Jacke für Herren (Artikel NF0A8DNM) in Schwarz für 72,99 €. BestSecret nennt 220 € UVP – die nehme ich nicht als Maßstab: Der günstigste Vergleich, den ich gefunden habe, liegt bei 88 € + 5,99 € Versand (nur Größe L, Mindestbestellwert 99 €), weitere Angebote liegen bei rund 120 € und darüber. Aktuell verfügbar (Stand 22.12.): ",
+   "kind": "pepper",
+   "next_best": 93.99,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "watch",
+   "score": -4.445516173611111,
+   "tags": [
+    "The North Face 羽绒"
+   ],
+   "discount": 22,
+   "line": {
+    "title": "The North Face Siurana Herren Jacke schwarz (XS, M–XXL) für 72,99€ bei BestSecret",
+    "price": "€72.99（≈¥524），别家最低 €93.99，便宜 22%",
+    "merchant": "Best Secret",
+    "heat": "24°",
+    "where": "DE · Mydealz 最新",
+    "age": "1 小时前",
+    "tags": "The North Face 羽绒",
+    "link": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091"
+   },
+   "first_seen": "2026-12-22T11:54:33.367530+00:00"
+  },
+  {
    "source": "Mydealz 热门",
    "region": "DE",
    "title": "Skoda Kodiaq Selection Edition 1.5 eTSI / 160PS DSG / Sitzheizung / Rückfahrkamera / auch andere Motorisierungen o. Varianten / EU-Neu",
@@ -153,6 +190,41 @@
     "link": "https://www.dealabs.com/bons-plans/pack-volant-pedales-logitech-g29-driving-force-compatible-ps4-ps5-pc-et-mac-via-odr-40eur-retrait-magasin-3491063"
    },
    "first_seen": "2026-12-22T09:58:59.327872+00:00"
+  },
+  {
+   "source": "Preisjäger 热门",
+   "region": "AT",
+   "title": "(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display",
+   "link": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777",
+   "guid": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777",
+   "published": "2026-12-22T09:56:50+01:00",
+   "currency": "EUR",
+   "price": 1158.0,
+   "original": 1479.0,
+   "heat": 248,
+   "merchant": "MediaMarkt",
+   "category": "Elektronik",
+   "summary": "1.158€ - MediaMarkt Den TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display gibt es bei Mediamarkt im Angebot. Aber nu...",
+   "kind": "pepper",
+   "next_best": 1479.0,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 229.19059670555555,
+   "tags": [],
+   "discount": 22,
+   "line": {
+    "title": "(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display",
+    "price": "€1,158（≈¥8,312），别家最低 €1,479，便宜 22%",
+    "merchant": "MediaMarkt",
+    "heat": "248°",
+    "where": "AT · Preisjäger 热门",
+    "age": "3 小时前",
+    "tags": "",
+    "link": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777"
+   },
+   "first_seen": "2026-12-22T11:54:33.367530+00:00"
   },
   {
    "source": "Dealabs 热门",
@@ -227,6 +299,41 @@
   {
    "source": "Fly4free",
    "region": "EU",
+   "title": "✨ 5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
+   "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
+   "guid": "https://www.fly4free.com/?p=786822",
+   "published": "2026-12-22T11:00:06+00:00",
+   "currency": "EUR",
+   "price": 196.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "A 5-star boutique hotel in Paris for €196 per night is already a very attractive find — especially when it looks this good. Hidden in the 9th arrondissement, close to Pigalle and Montmartre, this intimate property combines bold vintage design, a leafy courtyard and its own indoor pool and sauna.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.537179652777778,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "✨ 5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
+    "price": "€196（≈¥1,407）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/"
+   },
+   "first_seen": "2026-12-22T11:54:33.367530+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
    "title": "HIGH SEASON ☀️ Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
    "guid": "https://www.fly4free.com/?p=786828",
@@ -293,6 +400,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/"
    },
    "first_seen": "2026-12-22T09:58:59.327872+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
+   "guid": "https://www.fly4free.com/?p=786847",
+   "published": "2026-12-22T10:03:25+00:00",
+   "currency": "EUR",
+   "price": 665.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "This is the perfect deal for those planning an extended stay in Australia! Air China offering discounted full-service flights to Sydney starting at only €665 for a round trip.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.260790791666667,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665",
+    "price": "€665（≈¥4,774）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/"
+   },
+   "first_seen": "2026-12-22T11:54:33.367530+00:00"
   }
  ]
 }
