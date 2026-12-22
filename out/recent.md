@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 03:59
+# 捡漏雷达（最近 12 小时） · 2026-12-22 05:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.18，1$≈¥6.70，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -34,42 +34,21 @@
 1. **United: San Francisco – Seoul, South Korea. $613 (Basic Economy) / $893 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$613（≈¥4,110） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/united-san-francisco-seoul-south-korea-613-basic-economy-893-regular-economy-roundtrip-including-all-taxes/
-1. **Korean Air: Dallas – Ho Chi Minh City, Vietnam. $837. Roundtrip, including all Taxes**  
-   价格：$837（≈¥5,611） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/21/korean-air-dallas-ho-chi-minh-vietnam-837-roundtrip-including-all-taxes/
-1. **Korean Air: Chicago – Bali, Indonesia. $876. Roundtrip, including all Taxes**  
-   价格：$876（≈¥5,873） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/21/korean-air-chicago-bali-indonesia-876-roundtrip-including-all-taxes/
 1. **Cathay Pacific: Los Angeles – Koh Samui, Thailand. $852. Roundtrip, including all Taxes**  
    价格：$852（≈¥5,712） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/21/cathay-pacific-los-angeles-koh-samui-thailand-852-roundtrip-including-all-taxes-4/
-1. **American: Miami – Osaka, Japan. $901 (Basic Economy) / $1,201 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$901（≈¥6,040） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/21/american-miami-osaka-japan-901-basic-economy-1201-regular-economy-roundtrip-including-all-taxes/
 1. **Air Canada: Portland – Auckland, New Zealand. $656. Roundtrip, including all Taxes**  
    价格：$656（≈¥4,398） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/air-canada-portland-auckland-new-zealand-656-roundtrip-including-all-taxes/
 1. **Delta: Phoenix – Raleigh / Durham, North Carolina (and vice versa). $236 (Basic Economy) / $356 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$236（≈¥1,582） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/delta-phoenix-raleigh-durham-north-carolina-and-vice-versa-236-basic-economy-356-regular-economy-roundtrip-including-all-taxes/
-1. **Korean Air: New York – Bali, Indonesia. $878. Roundtrip, including all Taxes**  
-   价格：$878（≈¥5,886） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/21/korean-air-new-york-bali-indonesia-878-roundtrip-including-all-taxes/
-1. **Scandinavian Airlines: Boston – Oslo, Norway. $428 (Basic Economy) / $528 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$428（≈¥2,869） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/21/scandinavian-airlines-boston-oslo-norway-428-basic-economy-528-regular-economy-roundtrip-including-all-taxes/
 1. **PRICE DROP 💥 Full-service flights from Paris & Amsterdam to Bali, Indonesia 🌴 for €547**  
    价格：€547（≈¥3,926） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-amsterdam-to-bali-e547/
-1. **Highly rated and stylish 4* hotel in Krakow for €54/double**  
-   价格：€54（≈¥388） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e54/
 1. **Full-service flights from Paris to exotic Seychelles 🏝️ for €587**  
    价格：€587（≈¥4,214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-seychelles-e587/
-1. **Scandinavian Airlines: Washington D.C. – Stockholm, Sweden. $475 (Basic Economy) / $575 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$475（≈¥3,185） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/21/scandinavian-airlines-washington-d-c-stockholm-sweden-475-basic-economy-575-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – Punta Cana, Dominican Republic. $279 (Basic Economy) / $349 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$279（≈¥1,870） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/21/jetblue-new-york-punta-cana-dominican-republic-279-basic-economy-349-regular-economy-roundtrip-including-all-taxes/
@@ -85,9 +64,6 @@
 1. **HIGH SEASON ☀️ Full-service flights from Warsaw to Kuala Lumpur, Malaysia for €586**  
    价格：€586（≈¥4,206） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-kuala-lumpur-e586-2/
-1. **CHEAP 💥 Non-stop flights from Barcelona to Calgary, Canada for €296**  
-   价格：€296（≈¥2,125） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-barcelona-to-calgary-e296/
 1. **Cheap full-service flights from Budapest to Taiwan for €477**  
    价格：€477（≈¥3,424） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-taiwan-e477-2/
