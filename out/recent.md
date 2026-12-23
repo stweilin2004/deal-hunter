@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 14:11
+# 捡漏雷达（最近 12 小时） · 2026-12-23 15:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 2 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 21 条（已剔除过期 1 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -20,6 +20,9 @@
 1. **Smartphone 6,7" Samsung Galaxy A56 5G - RAM 8 Go, 128 Go (Via 250€ sur la Carte de Fidélité - Sélection de magasins)**  
    价格：€249.99（≈¥1,792），别家最低 €399.99，便宜 38% · 商家：Carrefour · 热度：246° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ventes-privees-smartphone-67-samsung-galaxy-a56-5g-128-go-8-go-ram-exynos-1580-via-250eur-sur-la-carte-carrefour-3491789
+1. **Select Google Play Members (Gold+): Pixel 11 / 11 Pro Phones via Google Store up to $225 off (Eligibility May Vary)**  
+   价格：$225（≈¥1,508） · 商家：- · 热度：414° · US · Slickdeals 首页 · 0 小时前   
+   https://slickdeals.net/f/20569122-ymmv-200-or-225-off-pixel-11-pro-through-play-offer-stacks-with-350-off-and-trade-in-89
 1. **Nintendo Switch 2 - Selected EE One Rewards customers**  
    价格：£299（≈¥2,564） · 商家：EE Tech &amp; Gaming · 热度：413° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/nintendo-switch-2-ee-one-rewards-5072286
@@ -49,6 +52,9 @@
 1. **Cheap non-stop flights from Prague to Kazakhstan for €376**  
    价格：€376（≈¥2,696） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/
+1. **Well-rated 4* hotel in Costa Brava, Spain ☀️ 🏖️ for €50/double**  
+   价格：€50（≈¥358） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/
 1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
    价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
