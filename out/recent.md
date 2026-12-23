@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 17:55
+# 捡漏雷达（最近 12 小时） · 2026-12-23 19:54
 
-扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -38,6 +38,12 @@
 1. **Lokal - PlayStation 5 beim Saturn in Köln Porz**  
    价格：€599（≈¥4,294），别家最低 €773.73，便宜 23% · 商家：Saturn · 热度：277° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/playstation-5-beim-saturn-in-koln-porz-2900605
+1. **Vidéoprojecteur Ultra Courte Focale 4K Hisense PT1 - Triple Laser Trichroma, LPU Tech, IMAX Enhanced, Dolby Vision, Dolby Vision, HDR10+**  
+   价格：€1,110.05（≈¥7,945），别家最低 €1,508，便宜 26% · 商家：Amazon.es · 热度：232° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/videoprojecteur-ultra-courte-focale-4k-hisense-pt1-triple-laser-trichroma-lpu-tech-imax-enhanced-dolby-vision-dolby-vision-hdr10-3491979
+1. **LG OLED77C69LB OLED TV (77 Zoll (195 cm), 4K UHD, HDR, Smart TV | TANDEM OLED| 15,97% MwSt Abzug | Expert Klein Filialen bei Abholung LOKAL**  
+   价格：€1,679.76（≈¥12,023），别家最低 €2,199，便宜 24% · 商家：expert · 热度：221° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/lg-oled77c69lb-oled-tv-77-zoll-195-cm-4k-uhd-hdr-smart-tv-tandem-oled-1597-mwst-abzug-expert-klein-filialen-bei-abholung-lokal-2900894
 1. **Intel Arc Pro B50 (16gb) zum TiefstPreis**  
    价格：€485.90（≈¥3,484），别家最低 €648.29，便宜 25% · 商家：alza · 热度：204° · AT · Preisjäger 热门 · 6 小时前   
    https://www.preisjaeger.at/deals/intel-arc-pro-b50-zum-tiefstpreis-374822
@@ -46,6 +52,9 @@
 1. **Mallorca: Urlaub im neuen 4*-Hotel Blau Cala Mandia | inkl. Halbpension | 3 Nächte ab 246€ p.P. | 7 Nächte ab 528€ pP | Adults Only | ab Mai**  
    价格：€492（≈¥3,527），别家最低 €773，便宜 36% · 商家：Voyage Privé · 热度：638° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/mallorca-urlaub-im-neuen-4-hotel-blau-cala-mandia-inkl-halbpension-3-nachte-ab-249eur-pp-7-nachte-ab-534eur-pp-adults-only-mai-2844381
+1. **United: San Francisco – Miami (and vice versa).  $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$299（≈¥2,004） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/
 1. **United: Los Angeles – Chicago (and vice versa). $197 (Basic Economy) / $317 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$197（≈¥1,320） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/23/united-los-angeles-chicago-and-vice-versa-197-basic-economy-317-regular-economy-roundtrip-including-all-taxes/
@@ -61,15 +70,27 @@
 1. **Korean Air: Chicago – Angeles, Philippines. $751. Roundtrip, including all Taxes**  
    价格：$751（≈¥5,034） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/23/korean-air-chicago-angeles-philippines-751-roundtrip-including-all-taxes/
+1. **Scandinavian Air: Los Angeles – Trondheim, Norway. $590 (Basic Economy) / $690 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$590（≈¥3,955） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/23/scandinavian-air-los-angeles-trondheim-norway-590-basic-economy-690-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Portland – Aalborg, Denmark. $596 (Basic Economy) / $856 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$596（≈¥3,995） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/23/delta-portland-aalborg-denmark-596-basic-economy-856-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: Fort Lauderdale – San Juan, Puerto Rico. $195 (Basic Economy) / $235 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$195（≈¥1,307） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/jetblue-fort-lauderdale-san-juan-puerto-rico-195-basic-economy-235-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Phoenix – Stockholm, Sweden. $721 (Basic Economy) / $981 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$721（≈¥4,833） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/23/delta-phoenix-stockholm-sweden-721-basic-economy-981-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – Montego Bay, Jamaica. $289 (Basic Economy) / $339 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$289（≈¥1,937） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/jetblue-new-york-montego-bay-jamaica-289-basic-economy-339-regular-economy-roundtrip-including-all-taxes/
 1. **Korean Air: Boston – Chiang Mai, Thailand. $919. Roundtrip, including all Taxes**  
    价格：$919（≈¥6,160） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/korean-air-boston-chiang-mai-thailand-919-roundtrip-including-all-taxes/
+1. **Prices down 💥 Cheap flights from many European cities to Mexico’s Pacific Coast 🌊 🌵 from €385**  
+   价格：€385（≈¥2,756） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e385/
 1. **Cheap non-stop flights from Prague to Kazakhstan for €376**  
    价格：€376（≈¥2,696） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/
@@ -82,6 +103,9 @@
 1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
    价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
+1. **Korean Air: New York – Macao. $896. Roundtrip, including all Taxes**  
+   价格：$896（≈¥6,006） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/23/korean-air-new-york-macao-896-roundtrip-including-all-taxes/
 1. **Qatar Airways: Washington D.C. – Muscat, Oman. $773. Roundtrip, including all Taxes**  
    价格：$773（≈¥5,181） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/qatar-airways-washington-d-c-muscat-oman-773-roundtrip-including-all-taxes/
@@ -91,9 +115,21 @@
 1. **IBERIA SALE 🤩 Cheap flights from many Spanish cities to major US destinations from €325**  
    价格：€325（≈¥2,330） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/
+1. **Singapore Air: San Francisco – Manila, Philippines. $733. Roundtrip, including all Taxes**  
+   价格：$733（≈¥4,913） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/23/singapore-air-san-francisco-manila-philippines-733-roundtrip-including-all-taxes-2/
+1. **Alaska Air: Philadelphia – Fairbanks, Alaska (and vice versa). $494 (Basic Economy) / $604 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$494（≈¥3,311） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/23/alaska-air-philadelphia-fairbanks-alaska-and-vice-versa-494-basic-economy-604-regular-economy-roundtrip-including-all-taxes-2/
+1. **Singapore Air: Seattle – Singapore. $721. Roundtrip, including all Taxes**  
+   价格：$721（≈¥4,833） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/23/singapore-air-seattle-singapore-721-roundtrip-including-all-taxes/
 1. **PEAK SEASON 🌴 Turkish Airlines flights from Germany & Austria to South East Asia from €556**  
    价格：€556（≈¥3,986） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/
+1. **British Airways direct flights from London to exotic Saint Lucia & Antigua and Barbuda 🏝️ from £449**  
+   价格：€449（≈¥3,214） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/british-airways-direct-flights-from-london-to-saint-lucia-antigua-and-barbuda-p449/
 1. **Cheap non-stop flights from Prague to Egypt’s Red Sea Coast 🐠 and Dubai 🏙️ from €178**  
    价格：€178（≈¥1,274） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hurghada-dubai-e178/
