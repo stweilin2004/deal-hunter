@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 21:50
+# 捡漏雷达（最近 12 小时） · 2026-12-23 23:48
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 4 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,9 +9,6 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Ecouteurs sans fil Apple AirPods Pro - 2ème Génération, Blanc, MTJV3ZM/A (Via 114,5€ sur la Carte de Fidélité)**  
-   价格：€114.99（≈¥824），别家最低 €229，便宜 50% · 商家：Carrefour · 热度：392° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705
 1. **Smartphone 6,7" Samsung Galaxy A56 5G - RAM 8 Go, 128 Go (Via 250€ sur la Carte de Fidélité - Sélection de magasins)**  
    价格：€249.99（≈¥1,792），别家最低 €399.99，便宜 38% · 商家：Carrefour · 热度：246° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ventes-privees-smartphone-67-samsung-galaxy-a56-5g-128-go-8-go-ram-exynos-1580-via-250eur-sur-la-carte-carrefour-3491789
@@ -21,9 +18,9 @@
 1. **Carte graphique Carte Graphique Asus Radeon RX 9070 XT PRIME WHITE 16GB GDDR6 PCI Express 5.0**  
    价格：€991.73（≈¥7,098） · 商家：PcComponentes · 热度：340° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962
-1. **UGREEN Revodok Pro 14-in-1 Docking Station, 3 Monitore, 2x HDMI 4K60, DP 8K, 100 W PD, 10 Gbps, Gigabit-LAN**  
-   价格：€89.99（≈¥645），别家最低 €119.99，便宜 25% · 商家：Amazon · 热度：303° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/ugreen-revodok-pro-14-in-1-docking-station-3-monitore-2x-hdmi-4k60-dp-8k-100-w-pd-10-gbps-gigabit-lan-2876090
+1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
+   价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
 1. **Lokal - PlayStation 5 beim Saturn in Köln Porz**  
    价格：€599（≈¥4,294），别家最低 €773.73，便宜 23% · 商家：Saturn · 热度：277° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/playstation-5-beim-saturn-in-koln-porz-2900605
@@ -41,6 +38,9 @@
    https://www.preisjaeger.at/deals/intel-arc-pro-b50-zum-tiefstpreis-374822
 
 ## ✈️ 机票 / 酒店 / 出行
+1. **9 Nächte Honolulu (Hawaii) im 4-Sterne-Hotel am Waikiki Beach inkl. Flug & Gepäck - 2 Personen**  
+   价格：€2,535.55（≈¥18,148） · 商家：Urlaubspiraten · 热度：342° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/9-nachte-honolulu-im-4-sterne-hotel-am-waikiki-beach-inkl-flug-gepack-2-personen-2889508
 1. **United: San Francisco – Miami (and vice versa).  $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$299（≈¥2,004） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/
@@ -89,9 +89,6 @@
 1. **Well-rated 4* hotel in Costa Brava, Spain ☀️ 🏖️ for €50/double**  
    价格：€50（≈¥358） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/
-1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
-   价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
 1. **Korean Air: New York – Macao. $896. Roundtrip, including all Taxes**  
    价格：$896（≈¥6,006） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/korean-air-new-york-macao-896-roundtrip-including-all-taxes/

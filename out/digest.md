@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-23 21:50
+# 捡漏雷达 · 2026-12-23 23:48
 
-扫描 10/10 个来源，301 条 → 新的值得看 3 条（已剔除过期 4 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 2 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,17 +9,14 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Pack Console Nintendo Switch 2 Noir + Jeu Nintendo Switch Sports Resort (Via 30€ sur le compte, Sélection de magasins)**  
-   价格：€389.57（≈¥2,788） · 商家：Auchan · 热度：254° · FR · Dealabs 热门 · 0 小时前   
-   https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-via-30eur-sur-le-compte-selection-de-magasins-3492119
+1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
+   价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **British Airways direct flights from London to Buenos Aires for £696**  
-   价格：€696（≈¥4,982） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
-1. **Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €335**  
-   价格：€335（≈¥2,398） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/
+1. **9 Nächte Honolulu (Hawaii) im 4-Sterne-Hotel am Waikiki Beach inkl. Flug & Gepäck - 2 Personen**  
+   价格：€2,535.55（≈¥18,148） · 商家：Urlaubspiraten · 热度：342° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/9-nachte-honolulu-im-4-sterne-hotel-am-waikiki-beach-inkl-flug-gepack-2-personen-2889508
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
