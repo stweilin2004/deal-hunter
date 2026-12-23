@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 08:20
+# 捡漏雷达（最近 12 小时） · 2026-12-23 09:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 12 条（已剔除过期 2 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 12 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer**  
@@ -16,6 +16,9 @@
 1. **[Ventes Privées] Sélection de produits Maison & Loisirs en promotion - Ex: TV 65" QLED 4K Samsung TQ65Q7FAAUXXC (Via 489,99€ fidélité)**  
    价格：€210（≈¥1,506），别家最低 €699.99，便宜 70% · 商家：Carrefour · 热度：254° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/ventes-privees-selection-de-produits-maison-loisirs-en-promotion-ex-tv-65-qled-4k-samsung-tq65q7faauxxc-via-48999eur-fidelite-3491698
+1. **Ecouteurs sans fil Apple AirPods Pro - 2ème Génération, Blanc, MTJV3ZM/A (Via 114,5€ sur la Carte de Fidélité)**  
+   价格：€114.99（≈¥824），别家最低 €229，便宜 50% · 商家：Carrefour · 热度：392° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705
 1. **Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv**  
    价格：€167.22（≈¥1,199），别家最低 €269.99，便宜 38% · 商家：Amazon · 热度：213° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851
@@ -25,9 +28,9 @@
 1. **Console Nintendo Switch 2 - avec Mario Kart World (Dématérialisé - Via 120€ sur la Carte de Fidélité) - Wasquehal (59)**  
    价格：€398.99（≈¥2,860），别家最低 €518.99，便宜 23% · 商家：Carrefour · 热度：325° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/nintendo-console-switch-2-mario-kart-world-via-120-euros-credites-sur-la-carte-fidelite-carrefour-wasquehal-3491662
-1. **Legion 5a Laptop: 15.3" 1600p OLED, Ryzen 7 250, RTX 5070, 16GB, 512GB $1299 + Free S&H**  
-   价格：$1,299（≈¥8,712） · 商家：- · 热度：252° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart
+1. **UGREEN Revodok Pro 14-in-1 Docking Station, 3 Monitore, 2x HDMI 4K60, DP 8K, 100 W PD, 10 Gbps, Gigabit-LAN**  
+   价格：€89.99（≈¥645），别家最低 €119.99，便宜 25% · 商家：Amazon · 热度：303° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/ugreen-revodok-pro-14-in-1-docking-station-3-monitore-2x-hdmi-4k60-dp-8k-100-w-pd-10-gbps-gigabit-lan-2876090
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Mallorca: Urlaub im neuen 4*-Hotel Blau Cala Mandia | inkl. Halbpension | 3 Nächte ab 246€ p.P. | 7 Nächte ab 528€ pP | Adults Only | ab Mai**  
@@ -36,15 +39,12 @@
 1. **Cheap full-service flights from London & Amsterdam to Bali, Indonesia 🌸 from £463**  
    价格：€463（≈¥3,319） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/
-1. **🇪🇸 Well-rated 4* Eurostars hotel in Seville with huge outdoor pool and gardens for €56/double**  
-   价格：€56（≈¥401） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/
+1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
+   价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
 1. **IBERIA SALE 🤩 Cheap flights from many Spanish cities to major US destinations from €325**  
    价格：€325（≈¥2,330） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/
-1. **Africa is calling! 🐘 Cheap flights from Italy to Kenya from €449**  
-   价格：€449（≈¥3,219） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
