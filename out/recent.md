@@ -1,51 +1,27 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 02:11
+# 捡漏雷达（最近 12 小时） · 2026-12-23 04:00
 
-扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 24 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer**  
    价格：£599（≈¥5,136），别家最低 £1,599，便宜 63% · 商家：John Lewis &amp; Partners · 热度：13° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
    https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160
-1. **Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)**  
-   价格：€189（≈¥1,357），别家最低 €239，便宜 21% · 商家：MediaMarkt · 热度：9° · DE · Mydealz 最新 · 0 小时前 疑似价格错误  
-   https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Unitree R1 Air – Intelligenter humanoider KI-Roboter mit 20 Freiheitsgraden**  
-   价格：€5,290（≈¥37,925），别家最低 €7,996.80，便宜 34% · 商家：Joybuy · 热度：822° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/unitree-r1-air-intelligenter-humanoider-ki-roboter-mit-20-freiheitsgraden-2880005
-1. **Personalisiert, MediaMarkt online/offline: Google Pixel 11 256GB eff. 549€ mit 100€ Gutschein & 150€ Trade in**  
-   价格：€549（≈¥3,941） · 商家：MediaMarkt · 热度：1047° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/personalisiert-mediamarkt-onlineoffline-google-pixel-11-256gb-eff-549eur-mit-100eur-gutschein-150eur-trade-in-2890749
 1. **Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv**  
    价格：€167.22（≈¥1,199），别家最低 €269.99，便宜 38% · 商家：Amazon · 热度：213° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851
-1. **Nintendo Console Switch 2 - Batterie Remplaçable (Via Coupon)**  
-   价格：€409.99（≈¥2,943） · 商家：Amazon · 热度：401° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/nintendo-console-switch-2-batterie-remplacable-par-lutilisateur-via-coupon-3491347
-1. **[eff. 355,-]Samsung Q-Serie Soundbar HW-QS95GH 7.1.2 All-in-One-Sound (2026) + 10% Coupon | mit "WERO50" - 50,- Rabatt | +4% SHOOP**  
-   价格：€368.10（≈¥2,639），别家最低 €509，便宜 28% · 商家：Samsung · 热度：281° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/eff-355-samsung-q-serie-soundbar-hw-qs95gh-712-all-in-one-sound-2026-10-coupon-mit-wero50-50-rabatt-4-shoop-2899052
 1. **Legion 5a Laptop: 15.3" 1600p OLED, Ryzen 7 250, RTX 5070, 16GB, 512GB $1299 + Free S&H**  
    价格：$1,299（≈¥8,712） · 商家：- · 热度：252° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart
 1. **Console Nintendo Switch 2 (via 50€ sur la carte) - Amilly (45)**  
    价格：€384.99（≈¥2,760） · 商家：Carrefour · 热度：231° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/console-switch-2-nintendo-3491498
-1. **Sony PULSE Elite Midnight Black Gaming Headset (PS5, PC, Mac) im Angebot**  
-   价格：€105.98（≈¥761），别家最低 €138.80，便宜 24% · 商家：XZone · 热度：225° · AT · Preisjäger 热门 · 0 小时前   
-   https://www.preisjaeger.at/deals/sony-pulse-elite-midnight-black-gaming-headset-ps5-pc-mac-im-angebot-374473
-1. **2TB Corsair MP600 PRO PCIe Gen 4.0 x4 M.2 SSD up to 7000MB/s with Heatsink Refurb. 2 Years Warranty w/code at RealtimeDistribution**  
-   价格：£184.99（≈¥1,586） · 商家：eBay · 热度：208° · UK · HotUKDeals 热门 · 2 小时前   
-   https://www.hotukdeals.com/deals/2tb-corsair-mp600-pro-pcie-gen-40-x4-m2-ssd-up-to-7000mbs-with-heatsink-refurb-2-years-warranty-wcode-at-realtimedistribution-5071602
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **VIP Lounge am Flughafen Wien Schwechat ab 29€**  
-   价格：€29（≈¥208），别家最低 €55，便宜 47% · 商家：- · 热度：301° · AT · Preisjäger 热门 · 4 小时前   
-   https://www.preisjaeger.at/deals/vip-lounge-am-flughafen-wien-schwechat-ab-29eur-374794
 1. **Thüringer Wald (Deutschland): 2 Nächte im 4*-Waldhotel Berghof | inkl. Halbpension & Massage | 124€ p.P. | 4 Nächte zahlen für 3 (372€)**  
    价格：€248（≈¥1,778） · 商家：Urlaubspiraten · 热度：328° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/thuringer-wald-deutschland-2-nachte-im-4-waldhotel-berghof-inkl-halbpension-massage-124eur-pp-4-nachte-zahlen-fur-3-372eur-2885489
@@ -58,15 +34,9 @@
 1. **American: Dallas – Kona, Hawaii (and vice versa). $500 (Basic Economy) / $650 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$500（≈¥3,353） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/22/american-dallas-kona-hawaii-and-vice-versa-500-basic-economy-650-regular-economy-roundtrip-including-all-taxes/
-1. **Cheap flights from Spain to San Francisco ☀️ 🏄 from €325**  
-   价格：€325（≈¥2,333） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-dusseldorf-to-san-francisco/
 1. **Korean Air: Chicago – Manila, Philippines. $757. Roundtrip, including all Taxes**  
    价格：$757（≈¥5,077） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/22/korean-air-chicago-manila-philippines-757-roundtrip-including-all-taxes/
-1. **SPRING 2027🚢 Cheap Mediterranean cruise aboard MSC Euribia from just €218 p.p.**  
-   价格：€218（≈¥1,563） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/cruise-msc-euribia-e218/
 1. **Scandinavian Airlines: Los Angeles – Oslo, Norway. $570 (Basic Economy) / $670 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$570（≈¥3,823） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/22/scandinavian-airlines-los-angeles-oslo-norway-570-basic-economy-670-regular-economy-roundtrip-including-all-taxes/
@@ -112,9 +82,6 @@
 1. **Air Canada: Seattle – Hong Kong. $703. Roundtrip, including all Taxes**  
    价格：$703（≈¥4,715） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/22/air-canada-seattle-hong-kong-703-roundtrip-including-all-taxes/
-1. **Amazing business class deal!💥 Gulf Air flights from London to Bangkok, Thailand for £1375**  
-   价格：€1,375（≈¥9,870） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

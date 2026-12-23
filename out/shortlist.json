@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:11:25.039803+00:00",
+ "generated_at": "2026-12-23T04:00:42.488003+00:00",
  "fx_to_cny": {
   "EUR": 7.1692,
   "CNY": 1.0,
@@ -7,32 +7,5 @@
   "GBP": 8.574674975182097
  },
  "errors": [],
- "deals": [
-  {
-   "source": "HotUKDeals 最新",
-   "region": "UK",
-   "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
-   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
-   "guid": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
-   "published": "2026-12-23T02:05:10+00:00",
-   "currency": "GBP",
-   "price": 599.0,
-   "original": 1599.0,
-   "heat": 13,
-   "merchant": "John Lewis &amp; Partners",
-   "category": "Home & Living",
-   "summary": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after two knocks • Door-in-Door section provides access through a second door in the fridge door • FRESHConverter drawer has adjustable temperature settings for vegetables, fish and meat • UVNano uses UV light to treat the water dispenser eve",
-   "kind": "pepper",
-   "next_best": 1599.0,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "error",
-   "score": 1629.479906309722,
-   "tags": [
-    "疑似价格错误"
-   ],
-   "discount": 63
-  }
- ]
+ "deals": []
 }
