@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 09:59
+# 捡漏雷达（最近 12 小时） · 2026-12-23 11:54
 
-扫描 10/10 个来源，301 条 → 新的值得看 12 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 15 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
 1. **LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer**  
@@ -19,9 +19,6 @@
 1. **Ecouteurs sans fil Apple AirPods Pro - 2ème Génération, Blanc, MTJV3ZM/A (Via 114,5€ sur la Carte de Fidélité)**  
    价格：€114.99（≈¥824），别家最低 €229，便宜 50% · 商家：Carrefour · 热度：392° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705
-1. **Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv**  
-   价格：€167.22（≈¥1,199），别家最低 €269.99，便宜 38% · 商家：Amazon · 热度：213° · DE · Mydealz 热门 · 2 小时前   
-   https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851
 1. **Nintendo Switch 2 - Selected EE One Rewards customers**  
    价格：£299（≈¥2,564） · 商家：EE Tech &amp; Gaming · 热度：413° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/nintendo-switch-2-ee-one-rewards-5072286
@@ -31,6 +28,12 @@
 1. **UGREEN Revodok Pro 14-in-1 Docking Station, 3 Monitore, 2x HDMI 4K60, DP 8K, 100 W PD, 10 Gbps, Gigabit-LAN**  
    价格：€89.99（≈¥645），别家最低 €119.99，便宜 25% · 商家：Amazon · 热度：303° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/ugreen-revodok-pro-14-in-1-docking-station-3-monitore-2x-hdmi-4k60-dp-8k-100-w-pd-10-gbps-gigabit-lan-2876090
+1. **Lokal - PlayStation 5 beim Saturn in Köln Porz**  
+   价格：€599（≈¥4,294），别家最低 €773.73，便宜 23% · 商家：Saturn · 热度：277° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/playstation-5-beim-saturn-in-koln-porz-2900605
+1. **Intel Arc Pro B50 (16gb) zum TiefstPreis**  
+   价格：€485.90（≈¥3,484），别家最低 €648.29，便宜 25% · 商家：alza · 热度：204° · AT · Preisjäger 热门 · 6 小时前   
+   https://www.preisjaeger.at/deals/intel-arc-pro-b50-zum-tiefstpreis-374822
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Mallorca: Urlaub im neuen 4*-Hotel Blau Cala Mandia | inkl. Halbpension | 3 Nächte ab 246€ p.P. | 7 Nächte ab 528€ pP | Adults Only | ab Mai**  
@@ -39,12 +42,18 @@
 1. **Cheap full-service flights from London & Amsterdam to Bali, Indonesia 🌸 from £463**  
    价格：€463（≈¥3,319） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/
+1. **Cheap non-stop flights from Prague to Kazakhstan for €376**  
+   价格：€376（≈¥2,696） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/
 1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
    价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
 1. **IBERIA SALE 🤩 Cheap flights from many Spanish cities to major US destinations from €325**  
    价格：€325（≈¥2,330） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/
+1. **PEAK SEASON 🌴 Turkish Airlines flights from Germany & Austria to South East Asia from €556**  
+   价格：€556（≈¥3,986） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
