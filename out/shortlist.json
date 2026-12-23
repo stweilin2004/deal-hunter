@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:47:04.806022+00:00",
+ "generated_at": "2026-12-23T02:11:25.039803+00:00",
  "fx_to_cny": {
   "EUR": 7.1692,
   "CNY": 1.0,
@@ -9,28 +9,30 @@
  "errors": [],
  "deals": [
   {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv",
-   "link": "https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851",
-   "guid": "https://www.mydealz.de/deals/sony-e-pz-16-50mm-35-56-oss-ii-objektiv-2872851",
-   "published": "2026-12-22T22:47:35+01:00",
-   "currency": "EUR",
-   "price": 167.22,
-   "original": 269.99,
-   "heat": 213,
-   "merchant": "Amazon",
-   "category": "Elektronik",
-   "summary": "167,22€ - Amazon Aktuell bei Amazon, mega günstig, das Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv Typ: Universal-Zoom-Objektiv Brennweite: 16-50mm (Kleinbild-Äquiv...",
+   "source": "HotUKDeals 最新",
+   "region": "UK",
+   "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
+   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
+   "guid": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
+   "published": "2026-12-23T02:05:10+00:00",
+   "currency": "GBP",
+   "price": 599.0,
+   "original": 1599.0,
+   "heat": 13,
+   "merchant": "John Lewis &amp; Partners",
+   "category": "Home & Living",
+   "summary": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after two knocks • Door-in-Door section provides access through a second door in the fridge door • FRESHConverter drawer has adjustable temperature settings for vegetables, fish and meat • UVNano uses UV light to treat the water dispenser eve",
    "kind": "pepper",
-   "next_best": 269.99,
+   "next_best": 1599.0,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
-   "section": "electronics",
-   "score": 584.0426309388889,
-   "tags": [],
-   "discount": 38
+   "section": "error",
+   "score": 1629.479906309722,
+   "tags": [
+    "疑似价格错误"
+   ],
+   "discount": 63
   }
  ]
 }

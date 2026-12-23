@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:47:04.795477+00:00",
+ "generated_at": "2026-12-23T02:11:25.025290+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1692,
@@ -9,6 +9,80 @@
  },
  "errors": [],
  "deals": [
+  {
+   "source": "HotUKDeals 最新",
+   "region": "UK",
+   "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
+   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
+   "guid": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
+   "published": "2026-12-23T02:05:10+00:00",
+   "currency": "GBP",
+   "price": 599.0,
+   "original": 1599.0,
+   "heat": 13,
+   "merchant": "John Lewis &amp; Partners",
+   "category": "Home & Living",
+   "summary": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after two knocks • Door-in-Door section provides access through a second door in the fridge door • FRESHConverter drawer has adjustable temperature settings for vegetables, fish and meat • UVNano uses UV light to treat the water dispenser eve",
+   "kind": "pepper",
+   "next_best": 1599.0,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "error",
+   "score": 1629.479906309722,
+   "tags": [
+    "疑似价格错误"
+   ],
+   "discount": 63,
+   "line": {
+    "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
+    "price": "£599（≈¥5,136），别家最低 £1,599，便宜 63%",
+    "merchant": "John Lewis &amp; Partners",
+    "heat": "13°",
+    "where": "UK · HotUKDeals 最新",
+    "age": "0 小时前",
+    "tags": "疑似价格错误",
+    "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160"
+   },
+   "first_seen": "2026-12-23T02:11:25.025290+00:00"
+  },
+  {
+   "source": "Mydealz 最新",
+   "region": "DE",
+   "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
+   "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
+   "guid": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
+   "published": "2026-12-22T15:09:16+01:00",
+   "currency": "EUR",
+   "price": 189.0,
+   "original": 239.0,
+   "heat": 9,
+   "merchant": "MediaMarkt",
+   "category": "Elektronik",
+   "summary": "189€ - MediaMarkt Im Mediamarkt in Bamberg/Hallstadt gibt es aktuell den Bose Quietcomfort der 2. Generation gerade zu einem sehr guten Preis – sieht beinahe nach einem Preisfehler aus. Ich habe noch drei Stück im Laden gesehen. Ob es noch mehr gibt, weiß ich nicht. Verfügbarkeit ließe sich aber über die Marktabholung prüfen. Die wichtigsten Daten zum Gerät: ANC: adaptiv, dazu ein Transparenzmodus",
+   "kind": "pepper",
+   "next_best": 239.0,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "error",
+   "score": 999.6836483111111,
+   "tags": [
+    "疑似价格错误"
+   ],
+   "discount": 21,
+   "line": {
+    "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
+    "price": "€189（≈¥1,357），别家最低 €239，便宜 21%",
+    "merchant": "MediaMarkt",
+    "heat": "9°",
+    "where": "DE · Mydealz 最新",
+    "age": "0 小时前",
+    "tags": "疑似价格错误",
+    "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200"
+   },
+   "first_seen": "2026-12-22T14:13:04.540953+00:00"
+  },
   {
    "source": "Mydealz 热门",
    "region": "DE",
@@ -220,41 +294,6 @@
    "first_seen": "2026-12-22T21:50:01.191887+00:00"
   },
   {
-   "source": "Preisjäger 热门",
-   "region": "AT",
-   "title": "(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display",
-   "link": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777",
-   "guid": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777",
-   "published": "2026-12-22T09:56:50+01:00",
-   "currency": "EUR",
-   "price": 1158.0,
-   "original": 1479.0,
-   "heat": 248,
-   "merchant": "MediaMarkt",
-   "category": "Elektronik",
-   "summary": "1.158€ - MediaMarkt Den TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display gibt es bei Mediamarkt im Angebot. Aber nu...",
-   "kind": "pepper",
-   "next_best": 1479.0,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 229.19059670555555,
-   "tags": [],
-   "discount": 22,
-   "line": {
-    "title": "(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display",
-    "price": "€1,158（≈¥8,312），别家最低 €1,479，便宜 22%",
-    "merchant": "MediaMarkt",
-    "heat": "248°",
-    "where": "AT · Preisjäger 热门",
-    "age": "3 小时前",
-    "tags": "",
-    "link": "https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777"
-   },
-   "first_seen": "2026-12-22T11:54:33.367530+00:00"
-  },
-  {
    "source": "Dealabs 热门",
    "region": "FR",
    "title": "Console Nintendo Switch 2 (via 50€ sur la carte) - Amilly (45)",
@@ -356,43 +395,6 @@
     "age": "2 小时前",
     "tags": "",
     "link": "https://www.hotukdeals.com/deals/2tb-corsair-mp600-pro-pcie-gen-40-x4-m2-ssd-up-to-7000mbs-with-heatsink-refurb-2-years-warranty-wcode-at-realtimedistribution-5071602"
-   },
-   "first_seen": "2026-12-22T14:13:04.540953+00:00"
-  },
-  {
-   "source": "Mydealz 最新",
-   "region": "DE",
-   "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
-   "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
-   "guid": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
-   "published": "2026-12-22T15:09:16+01:00",
-   "currency": "EUR",
-   "price": 189.0,
-   "original": 239.0,
-   "heat": 9,
-   "merchant": "MediaMarkt",
-   "category": "Elektronik",
-   "summary": "189€ - MediaMarkt Im Mediamarkt in Bamberg/Hallstadt gibt es aktuell den Bose Quietcomfort der 2. Generation gerade zu einem sehr guten Preis – sieht beinahe nach einem Preisfehler aus. Ich habe noch drei Stück im Laden gesehen. Ob es noch mehr gibt, weiß ich nicht. Verfügbarkeit ließe sich aber über die Marktabholung prüfen. Die wichtigsten Daten zum Gerät: ANC: adaptiv, dazu ein Transparenzmodus",
-   "kind": "pepper",
-   "next_best": 239.0,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "error",
-   "score": 999.6836483111111,
-   "tags": [
-    "疑似价格错误"
-   ],
-   "discount": 21,
-   "line": {
-    "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
-    "price": "€189（≈¥1,357），别家最低 €239，便宜 21%",
-    "merchant": "MediaMarkt",
-    "heat": "9°",
-    "where": "DE · Mydealz 最新",
-    "age": "0 小时前",
-    "tags": "疑似价格错误",
-    "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200"
    },
    "first_seen": "2026-12-22T14:13:04.540953+00:00"
   },
@@ -957,41 +959,6 @@
    "first_seen": "2026-12-22T17:54:13.425328+00:00"
   },
   {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "✨ 5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
-   "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
-   "guid": "https://www.fly4free.com/?p=786822",
-   "published": "2026-12-22T11:00:06+00:00",
-   "currency": "EUR",
-   "price": 196.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "A 5-star boutique hotel in Paris for €196 per night is already a very attractive find — especially when it looks this good. Hidden in the 9th arrondissement, close to Pigalle and Montmartre, this intimate property combines bold vintage design, a leafy courtyard and its own indoor pool and sauna.",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -4.537179652777778,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "✨ 5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
-    "price": "€196（≈¥1,407）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "1 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/"
-   },
-   "first_seen": "2026-12-22T11:54:33.367530+00:00"
-  },
-  {
    "source": "The Flight Deal",
    "region": "US",
    "title": "Korean Air: Washington D.C. – Manila, Philippines. $764. Roundtrip, including all Taxes",
@@ -1202,41 +1169,6 @@
    "first_seen": "2026-12-22T21:50:01.191887+00:00"
   },
   {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
-   "guid": "https://www.fly4free.com/?p=786847",
-   "published": "2026-12-22T10:03:25+00:00",
-   "currency": "EUR",
-   "price": 665.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "This is the perfect deal for those planning an extended stay in Australia! Air China offering discounted full-service flights to Sydney starting at only €665 for a round trip.",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -9.260790791666667,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665",
-    "price": "€665（≈¥4,774）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "2 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/"
-   },
-   "first_seen": "2026-12-22T11:54:33.367530+00:00"
-  },
-  {
    "source": "The Flight Deal",
    "region": "US",
    "title": "Air Canada: Seattle – Hong Kong. $703. Roundtrip, including all Taxes",
@@ -1305,43 +1237,6 @@
     "link": "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/"
    },
    "first_seen": "2026-12-22T14:13:04.540953+00:00"
-  },
-  {
-   "source": "Mydealz 最新",
-   "region": "DE",
-   "title": "The North Face Siurana Herren Jacke schwarz (XS, M–XXL) für 72,99€ bei BestSecret",
-   "link": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091",
-   "guid": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091",
-   "published": "2026-12-22T12:01:12+01:00",
-   "currency": "EUR",
-   "price": 72.99,
-   "original": 93.99,
-   "heat": 24,
-   "merchant": "Best Secret",
-   "category": "Fashion & Accessoires",
-   "summary": "72,99€ - Best Secret Bei BestSecret gibt es die The North Face Siurana Jacke für Herren (Artikel NF0A8DNM) in Schwarz für 72,99 €. BestSecret nennt 220 € UVP – die nehme ich nicht als Maßstab: Der günstigste Vergleich, den ich gefunden habe, liegt bei 88 € + 5,99 € Versand (nur Größe L, Mindestbestellwert 99 €), weitere Angebote liegen bei rund 120 € und darüber. Aktuell verfügbar (Stand 22.12.): ",
-   "kind": "pepper",
-   "next_best": 93.99,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "watch",
-   "score": -4.445516173611111,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": 22,
-   "line": {
-    "title": "The North Face Siurana Herren Jacke schwarz (XS, M–XXL) für 72,99€ bei BestSecret",
-    "price": "€72.99（≈¥524），别家最低 €93.99，便宜 22%",
-    "merchant": "Best Secret",
-    "heat": "24°",
-    "where": "DE · Mydealz 最新",
-    "age": "1 小时前",
-    "tags": "The North Face 羽绒",
-    "link": "https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091"
-   },
-   "first_seen": "2026-12-22T11:54:33.367530+00:00"
   }
  ]
 }

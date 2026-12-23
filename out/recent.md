@@ -1,16 +1,17 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-22 23:47
+# 捡漏雷达（最近 12 小时） · 2026-12-23 02:11
 
-扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
+1. **LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer**  
+   价格：£599（≈¥5,136），别家最低 £1,599，便宜 63% · 商家：John Lewis &amp; Partners · 热度：13° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
+   https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160
 1. **Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)**  
    价格：€189（≈¥1,357），别家最低 €239，便宜 21% · 商家：MediaMarkt · 热度：9° · DE · Mydealz 最新 · 0 小时前 疑似价格错误  
    https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **The North Face Siurana Herren Jacke schwarz (XS, M–XXL) für 72,99€ bei BestSecret**  
-   价格：€72.99（≈¥524），别家最低 €93.99，便宜 22% · 商家：Best Secret · 热度：24° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/the-north-face-siurana-herren-jacke-schwarz-xs-m-xxl-fur-7299eur-bei-bestsecret-2900091
+今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
 1. **Unitree R1 Air – Intelligenter humanoider KI-Roboter mit 20 Freiheitsgraden**  
@@ -31,9 +32,6 @@
 1. **Legion 5a Laptop: 15.3" 1600p OLED, Ryzen 7 250, RTX 5070, 16GB, 512GB $1299 + Free S&H**  
    价格：$1,299（≈¥8,712） · 商家：- · 热度：252° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart
-1. **(Schnell sein) TCL 75C7L (2026) 75 Zoll SQD-Mini LED TV, Audio by Bang & Olufsen, 144 Hz natives Display**  
-   价格：€1,158（≈¥8,312），别家最低 €1,479，便宜 22% · 商家：MediaMarkt · 热度：248° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/schnell-sein-tcl-75c7l-2026-75-zoll-sqd-mini-led-tv-audio-by-bang-olufsen-144-hz-natives-display-374777
 1. **Console Nintendo Switch 2 (via 50€ sur la carte) - Amilly (45)**  
    价格：€384.99（≈¥2,760） · 商家：Carrefour · 热度：231° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/console-switch-2-nintendo-3491498
@@ -93,9 +91,6 @@
 1. **Cheap non-stop flights from Prague to Dubai 😎 from €271**  
    价格：€271（≈¥1,943） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-dubai-e271/
-1. **✨ 5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night**  
-   价格：€196（≈¥1,407） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/
 1. **Korean Air: Washington D.C. – Manila, Philippines. $764. Roundtrip, including all Taxes**  
    价格：$764（≈¥5,124） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/22/korean-air-washington-d-c-manila-philippines-764-roundtrip-including-all-taxes/
@@ -114,9 +109,6 @@
 1. **Africa is calling! 🐘 Cheap flights from Italy to Kenya from €449**  
    价格：€449（≈¥3,219） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/
-1. **Australian Summer 😎 🏄  Cheap full-service flights from Italy to Sydney from €665**  
-   价格：€665（≈¥4,774） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/
 1. **Air Canada: Seattle – Hong Kong. $703. Roundtrip, including all Taxes**  
    价格：$703（≈¥4,715） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/22/air-canada-seattle-hong-kong-703-roundtrip-including-all-taxes/
