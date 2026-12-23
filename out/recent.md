@@ -1,11 +1,9 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-23 11:54
+# 捡漏雷达（最近 12 小时） · 2026-12-23 14:11
 
-扫描 10/10 个来源，301 条 → 新的值得看 15 条（已剔除过期 1 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
+扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 2 条）（汇率：1€≈¥7.17，1$≈¥6.71，1£≈¥8.57）
 
 ## 🐞 Bug价 / 价格错误
-1. **LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer**  
-   价格：£599（≈¥5,136），别家最低 £1,599，便宜 63% · 商家：John Lewis &amp; Partners · 热度：13° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
-   https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 1. **The North Face DryVent Signal 2.5L Kapuzenjacke Regenjacke Damen**  
@@ -19,6 +17,9 @@
 1. **Ecouteurs sans fil Apple AirPods Pro - 2ème Génération, Blanc, MTJV3ZM/A (Via 114,5€ sur la Carte de Fidélité)**  
    价格：€114.99（≈¥824），别家最低 €229，便宜 50% · 商家：Carrefour · 热度：392° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/ecouteurs-airpods-pro-2eme-generation-mtjv3zma-apple-3491705
+1. **Smartphone 6,7" Samsung Galaxy A56 5G - RAM 8 Go, 128 Go (Via 250€ sur la Carte de Fidélité - Sélection de magasins)**  
+   价格：€249.99（≈¥1,792），别家最低 €399.99，便宜 38% · 商家：Carrefour · 热度：246° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/ventes-privees-smartphone-67-samsung-galaxy-a56-5g-128-go-8-go-ram-exynos-1580-via-250eur-sur-la-carte-carrefour-3491789
 1. **Nintendo Switch 2 - Selected EE One Rewards customers**  
    价格：£299（≈¥2,564） · 商家：EE Tech &amp; Gaming · 热度：413° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/nintendo-switch-2-ee-one-rewards-5072286
@@ -39,6 +40,9 @@
 1. **Mallorca: Urlaub im neuen 4*-Hotel Blau Cala Mandia | inkl. Halbpension | 3 Nächte ab 246€ p.P. | 7 Nächte ab 528€ pP | Adults Only | ab Mai**  
    价格：€492（≈¥3,527），别家最低 €773，便宜 36% · 商家：Voyage Privé · 热度：638° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/mallorca-urlaub-im-neuen-4-hotel-blau-cala-mandia-inkl-halbpension-3-nachte-ab-249eur-pp-7-nachte-ab-534eur-pp-adults-only-mai-2844381
+1. **Full-service flights from Dublin to New Zealand for €651**  
+   价格：€651（≈¥4,667） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-new-zealand-e651/
 1. **Cheap full-service flights from London & Amsterdam to Bali, Indonesia 🌸 from £463**  
    价格：€463（≈¥3,319） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/
@@ -48,15 +52,23 @@
 1. **Wild Kenya awaits! 🐘 Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446**  
    价格：€427（≈¥3,061） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/
+1. **Non-stop flights from Manchester to Atlanta, USA for £426**  
+   价格：€426（≈¥3,054） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-atlanta-p426/
 1. **IBERIA SALE 🤩 Cheap flights from many Spanish cities to major US destinations from €325**  
    价格：€325（≈¥2,330） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/
 1. **PEAK SEASON 🌴 Turkish Airlines flights from Germany & Austria to South East Asia from €556**  
    价格：€556（≈¥3,986） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/
+1. **Venice escape! 💕 🥂 Well-rated and central Hotel Carlton Capri for €69/double**  
+   价格：€69（≈¥495） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-今天没有新的值得推的。
+1. **TCL CP1210WA0 Waschtrockner (10 kg Waschen / 6 kg Trocknen, Dampf, 15-Minuten-Schnellprogramm, Energieklasse A/E) | Joybuy**  
+   价格：€294（≈¥2,108），别家最低 €459.99，便宜 36% · 商家：Joybuy · 热度：2543° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/tcl-cp1210wa0-waschtrockner-10-kg-waschen-6-kg-trocknen-dampf-15-minuten-schnellprogramm-energieklasse-ae-joybuy-2852799
