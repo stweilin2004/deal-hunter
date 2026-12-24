@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 21:49
+# 捡漏雷达（最近 12 小时） · 2026-12-24 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -17,12 +17,6 @@
 1. **Sapphire PURE AMD Radeon RX 9070 16GB OC Edition**  
    价格：€855.61（≈¥6,112），别家最低 €1,174.32，便宜 27% · 商家：PC Componentes · 热度：346° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/sapphire-pure-amd-radeon-rx-9070-16gb-2901314
-1. **[electronic4you / Majdic] 100-Zoll-TV - Hisense 100E7S PRO (4K Hi-QLED, 144 Hz) – neuer Bestpreis**  
-   价格：€1,111（≈¥7,952），别家最低 €1,469，便宜 24% · 商家：Electronic4you · 热度：231° · AT · Preisjäger 热门 · 2 小时前   
-   https://www.preisjaeger.at/deals/electronic4you-majdic-100-zoll-tv-hisense-100e7s-pro-4k-hi-qled-144-hz-neuer-bestpreis-374868
-1. **[eBay App] Apple iPhone Air 256 GB (refurbished, Sehr gut) in Schwarz, Weiß oder Gold | nur eSIM | 30 Tage Rückgabe | nur heute**  
-   价格：€615.88（≈¥4,408） · 商家：eBay · 热度：220° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/ebay-app-apple-iphone-air-256-gb-refurbished-sehr-gut-in-schwarz-weiss-oder-gold-nur-esim-30-tage-ruckgabe-nur-heute-2901024
 1. **Google Pixel 11 256GB | +3M Amazon Music | blau / Lavendel / frost [Amazon.it]**  
    价格：€613.97（≈¥4,394），别家最低 €718.96，便宜 15% · 商家：Amazon · 热度：214° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/google-pixel-11-256gb-3m-amazon-music-blau-lavendel-frost-amazonit-2901240
@@ -76,9 +70,6 @@
 1. **Delta: Washington D.C. – Hyderabad, India.  $881 (Basic Economy) / $1,031 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$881（≈¥5,884） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-washington-d-c-hyderabad-india-881-basic-economy-1031-regular-economy-roundtrip-including-all-taxes/
-1. **Caribbean calling! 🏝️ Flights from Brussels to the Dominican Republic for €545**  
-   价格：€545（≈¥3,901） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/
 1. **Delta: New York – Mumbai, India. $817 (Basic Economy) / $967 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$817（≈¥5,457） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-new-york-mumbai-india-817-basic-economy-967-regular-economy-roundtrip-including-all-taxes/
@@ -111,9 +102,6 @@
    https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-bangkok-e56-5/
 
 ## 🍔 餐饮离谱低价
-1. **[KFC Colonel Club] 2 Menus Colonel Original ou Tower**  
-   价格：€10（≈¥72） · 商家：KFC · 热度：496° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/2-menus-colonel-original-ou-tower-3492213
 1. **Melissa & Doug Wooden Pizza Food Truck Activity Center $58.50 + Free S&H**  
    价格：$58.50（≈¥392） · 商家：Amazon · 热度：45° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20581851-melissa-doug-wooden-pizza-food-truck-activity-center-58-50-free-s-h

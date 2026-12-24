@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:49:25.852690+00:00",
+ "generated_at": "2026-12-24T23:47:59.401426+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -7,54 +7,5 @@
   "GBP": 8.532573640077402
  },
  "errors": [],
- "deals": [
-  {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "Sapphire PURE AMD Radeon RX 9070 16GB OC Edition",
-   "link": "https://www.mydealz.de/deals/sapphire-pure-amd-radeon-rx-9070-16gb-2901314",
-   "guid": "https://www.mydealz.de/deals/sapphire-pure-amd-radeon-rx-9070-16gb-2901314",
-   "published": "2026-12-24T20:40:29+01:00",
-   "currency": "EUR",
-   "price": 855.61,
-   "original": 1174.32,
-   "heat": 346,
-   "merchant": "PC Componentes",
-   "category": "Elektronik",
-   "summary": "855,61€ - PC Componentes Der Shop ist lt. Google Suche vertrauenswürdig. Vergleichbar mit Mediamark. Ansässig in Spanien und Zahlung mit Paypal. Verteten auch in Deutschland. Ic...",
-   "kind": "pepper",
-   "next_best": 1174.32,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 334.25524554444445,
-   "tags": [],
-   "discount": 27
-  },
-  {
-   "source": "The Flight Deal",
-   "region": "US",
-   "title": "Korean Air: San Francisco – Angeles, Philippines. $816. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
-   "guid": "https://www.theflightdeal.com/?p=330396",
-   "published": "2026-12-24T19:53:37+00:00",
-   "currency": "USD",
-   "price": 816.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "San Francisco",
-   "summary": "A good sale to Angeles Sample Travel Date: April 5th – 14th, 2027 This is just ONE SAMPLE travel date, for more Read More",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -9.650311977777777,
-   "tags": [],
-   "discount": null
-  }
- ]
+ "deals": []
 }
