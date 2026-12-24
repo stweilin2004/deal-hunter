@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 08:23
+# 捡漏雷达（最近 12 小时） · 2026-12-24 09:59
 
-扫描 9/10 个来源，271 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -21,15 +21,18 @@
 1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
    价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
-1. **Pack Console Nintendo Switch 2 Noir + Jeu Nintendo Switch Sports Resort (Via 30€ sur le compte, Sélection de magasins)**  
-   价格：€389.57（≈¥2,788） · 商家：Auchan · 热度：254° · FR · Dealabs 热门 · 0 小时前   
-   https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-via-30eur-sur-le-compte-selection-de-magasins-3492119
 1. **Hässliches MacBook Pro (2021,M1 series) mit Sticker-Spuren**  
    价格：€818.50（≈¥5,858） · 商家：Back Market · 热度：245° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hassliches-macbook-pro-2021m1-series-mit-sticker-spuren-2900995
 1. **LG TV Bundle: 75" MRGB95 Micro RGB evo 4K 120Hz + 42" C6 OLED evo 120Hz $2000 + Free S&H**  
    价格：$2,000（≈¥13,406） · 商家：Best Buy · 热度：234° · US · Slickdeals 首页 · 0 小时前   
    https://slickdeals.net/f/20552955-75-lg-mrgb95-micro-rgb-evo-ai-4k-smart-webos-tv-42-lg-c6-oled-evo-ai-4k-smart-webos-tv-1999-99-best-buy
+1. **[electronic4you / Majdic] 100-Zoll-TV - Hisense 100E7S PRO (4K Hi-QLED, 144 Hz) – neuer Bestpreis**  
+   价格：€1,111（≈¥7,952），别家最低 €1,469，便宜 24% · 商家：Electronic4you · 热度：231° · AT · Preisjäger 热门 · 2 小时前   
+   https://www.preisjaeger.at/deals/electronic4you-majdic-100-zoll-tv-hisense-100e7s-pro-4k-hi-qled-144-hz-neuer-bestpreis-374868
+1. **[eBay App] Apple iPhone Air 256 GB (refurbished, Sehr gut) in Schwarz, Weiß oder Gold | nur eSIM | 30 Tage Rückgabe | nur heute**  
+   价格：€615.88（≈¥4,408） · 商家：eBay · 热度：220° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/ebay-app-apple-iphone-air-256-gb-refurbished-sehr-gut-in-schwarz-weiss-oder-gold-nur-esim-30-tage-ruckgabe-nur-heute-2901024
 1. **SONY PlayStation VR2 bei Mediamarkt zum Black-Friday-Preis**  
    价格：€349.99（≈¥2,505），别家最低 €445，便宜 21% · 商家：MediaMarkt · 热度：204° · AT · Preisjäger 热门 · 8 小时前   
    https://www.preisjaeger.at/deals/sony-playstation-vr2-bei-mediamarkt-zum-black-friday-preis-374855
@@ -44,17 +47,17 @@
 1. **Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574**  
    价格：€574（≈¥4,108） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/
-1. **British Airways direct flights from London to Buenos Aires for £696**  
-   价格：€696（≈¥4,982） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
+1. **Caribbean calling! 🏝️ Flights from Brussels to the Dominican Republic for €545**  
+   价格：€545（≈¥3,901） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/
 1. **PEAK SEASON 😎  Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571**  
    价格：€571（≈¥4,087） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/
-1. **Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €335**  
-   价格：€335（≈¥2,398） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/
 
 ## 🍔 餐饮离谱低价
+1. **[KFC Colonel Club] 2 Menus Colonel Original ou Tower**  
+   价格：€10（≈¥72） · 商家：KFC · 热度：496° · FR · Dealabs 热门 · 3 小时前   
+   https://www.dealabs.com/bons-plans/2-menus-colonel-original-ou-tower-3492213
 1. **Melissa & Doug Top & Bake Pizza Counter Play Set $14.70 + Free S&H**  
    价格：$14.70（≈¥99） · 商家：vipoutlet via eBay · 热度：48° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-70-free-s-h
@@ -63,6 +66,3 @@
 1. **[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |**  
    价格：€1,058（≈¥7,573），别家最低 €1,999，便宜 47% · 商家：STATERA · 热度：2755° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650
-
----
-无法访问的来源：Preisjäger 热门（TimeoutError: The read operation timed out）
