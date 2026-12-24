@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 09:59
+# 捡漏雷达（最近 12 小时） · 2026-12-24 11:55
 
-扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 1 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,15 +12,15 @@
 1. **[CB] LG OLED65G57LW 65 OLED evo AI G5 4K Smart TV | + 2% Paypal**  
    价格：€1,351.02（≈¥9,670），别家最低 €1,699，便宜 20% · 商家：LG · 热度：494° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/cb-lg-oled65g57lw-65-oled-evo-ai-g5-4k-smart-tv-2-paypal-2897747
+1. **MSI MAG 342CQRDE E2 Curved Gaming-Monitor (34″ Ultrawide, UWQHD 3440 × 1440, 180Hz, 1ms MPRT, VA, HDR10, FreeSync Premium, höhenverstellbar)**  
+   价格：€199（≈¥1,424），别家最低 €249.90，便宜 20% · 商家：MediaMarkt · 热度：363° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/msi-mag-342cqrde-e2-curved-gaming-monitor-34-ultrawide-uwqhd-3440-1440-180hz-1ms-mprt-va-hdr10-freesync-premium-hohenverstellbar-2892222
 1. **Legion 5a Laptop: 15.3" OLED, Ryzen 7 250, RTX 5060, 16GB DDR5, 512GB SSD $1300 + Free S&H**  
    价格：$1,300（≈¥8,714） · 商家：antonline via Best Buy · 热度：333° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20461107-lenovo-legion-5a-gaming-laptop-ryzen-7-250-15-3-oled-16gb-ddr5-rtx-5060-1299
 1. **Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware**  
    价格：€119（≈¥852） · 商家：Hardware Online Shop · 热度：330° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047
-1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
-   价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
 1. **Hässliches MacBook Pro (2021,M1 series) mit Sticker-Spuren**  
    价格：€818.50（≈¥5,858） · 商家：Back Market · 热度：245° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hassliches-macbook-pro-2021m1-series-mit-sticker-spuren-2900995
@@ -38,21 +38,27 @@
    https://www.preisjaeger.at/deals/sony-playstation-vr2-bei-mediamarkt-zum-black-friday-preis-374855
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **9 Nächte Honolulu (Hawaii) im 4-Sterne-Hotel am Waikiki Beach inkl. Flug & Gepäck - 2 Personen**  
-   价格：€2,535.55（≈¥18,148） · 商家：Urlaubspiraten · 热度：342° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/9-nachte-honolulu-im-4-sterne-hotel-am-waikiki-beach-inkl-flug-gepack-2-personen-2889508
+1. **(Last Minute Weihnachtsgeschenk) Travelcircus: 100€ Gutschein um nur 50€**  
+   价格：€50（≈¥358），别家最低 €100，便宜 50% · 商家：Travelcircus Österreich · 热度：338° · AT · Preisjäger 热门 · 3 小时前   
+   https://www.preisjaeger.at/deals/last-minute-weihnachtsgeschenk-travelcircus-100eur-gutschein-um-nur-50eur-374830
 1. **Reit im Winkl (Chiemgauer Alpen): 3 Nächte im SOHO Mountain Resort | inkl. Apartment, Pool & Sauna | 4 Pers. für 299,98€ | Gutschein**  
    价格：€299.98（≈¥2,147） · 商家：Urlaubspiraten · 热度：305° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943
 1. **Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574**  
    价格：€574（≈¥4,108） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/
+1. **Etihad Airways flights from Prague to New Delhi & Mumbai, India from €442**  
+   价格：€442（≈¥3,164） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-prague-to-india-e442/
 1. **Caribbean calling! 🏝️ Flights from Brussels to the Dominican Republic for €545**  
    价格：€545（≈¥3,901） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/
 1. **PEAK SEASON 😎  Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571**  
    价格：€571（≈¥4,087） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/
+1. **AER LINGUS SALE 🤩 Cheap flights from many European cities to major US destinations from €306**  
+   价格：€306（≈¥2,190） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/
 
 ## 🍔 餐饮离谱低价
 1. **[KFC Colonel Club] 2 Menus Colonel Original ou Tower**  
@@ -61,6 +67,9 @@
 1. **Melissa & Doug Top & Bake Pizza Counter Play Set $14.70 + Free S&H**  
    价格：$14.70（≈¥99） · 商家：vipoutlet via eBay · 热度：48° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-70-free-s-h
+1. **Melissa & Doug Wooden Pizza Food Truck Activity Center $58.50 + Free S&H**  
+   价格：$58.50（≈¥392） · 商家：Amazon · 热度：45° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20581851-melissa-doug-wooden-pizza-food-truck-activity-center-58-50-free-s-h
 
 ## 🔥 其他全站爆款
 1. **[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |**  
