@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:01:46.447018+00:00",
+ "generated_at": "2026-12-24T05:59:25.382881+00:00",
  "fx_to_cny": {
   "EUR": 7.1575,
   "CNY": 1.0,
@@ -7,5 +7,54 @@
   "GBP": 8.554440062148918
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "Mydealz 热门",
+   "region": "DE",
+   "title": "[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |",
+   "link": "https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650",
+   "guid": "https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650",
+   "published": "2026-12-24T06:19:55+01:00",
+   "currency": "EUR",
+   "price": 1058.0,
+   "original": 1999.0,
+   "heat": 2755,
+   "merchant": "STATERA",
+   "category": "Sport & Outdoor",
+   "summary": "1.058€ - STATERA Servus zusammen! (highfive) Update: 24.12 Nochmal 111€ günstiger und somit wieder ein Bestpreis für das Bike. Mit Elektronischer Schaltun...",
+   "kind": "pepper",
+   "next_best": 1999.0,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "general",
+   "score": 3220.708704709722,
+   "tags": [],
+   "discount": 47
+  },
+  {
+   "source": "Mydealz 热门",
+   "region": "DE",
+   "title": "Reit im Winkl (Chiemgauer Alpen): 3 Nächte im SOHO Mountain Resort | inkl. Apartment, Pool & Sauna | 4 Pers. für 299,98€ | Gutschein",
+   "link": "https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943",
+   "guid": "https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943",
+   "published": "2026-12-24T06:27:55+01:00",
+   "currency": "EUR",
+   "price": 299.98,
+   "original": null,
+   "heat": 305,
+   "merchant": "Urlaubspiraten",
+   "category": "Urlaub & Reisen",
+   "summary": "299,98€ - Urlaubspiraten 3 Nächte im SOHO Mountain Resort in Reit im Winkl (Chiemgauer Alpen) im Apartment mit Küchenzeile inklusive Wellnessbereich mit Pool und Sauna, Parkplatz und...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": 303.37537142083335,
+   "tags": [],
+   "discount": null
+  }
+ ]
 }

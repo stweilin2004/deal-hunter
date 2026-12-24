@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 04:01
+# 捡漏雷达（最近 12 小时） · 2026-12-24 05:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 10/10 个来源，301 条 → 新的值得看 23 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -15,9 +15,6 @@
 1. **Legion 5a Laptop: 15.3" OLED, Ryzen 7 250, RTX 5060, 16GB DDR5, 512GB SSD $1300 + Free S&H**  
    价格：$1,300（≈¥8,714） · 商家：antonline via Best Buy · 热度：333° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20461107-lenovo-legion-5a-gaming-laptop-ryzen-7-250-15-3-oled-16gb-ddr5-rtx-5060-1299
-1. **Carte graphique Carte Graphique Asus Radeon RX 9070 XT PRIME WHITE 16GB GDDR6 PCI Express 5.0**  
-   价格：€991.73（≈¥7,098） · 商家：PcComponentes · 热度：340° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/carte-graphique-carte-graphique-asus-radeon-rx-9070-xt-prime-white-16gb-gddr6-pci-express-50-3491962
 1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
    价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
@@ -41,51 +38,30 @@
 1. **9 Nächte Honolulu (Hawaii) im 4-Sterne-Hotel am Waikiki Beach inkl. Flug & Gepäck - 2 Personen**  
    价格：€2,535.55（≈¥18,148） · 商家：Urlaubspiraten · 热度：342° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/9-nachte-honolulu-im-4-sterne-hotel-am-waikiki-beach-inkl-flug-gepack-2-personen-2889508
+1. **Reit im Winkl (Chiemgauer Alpen): 3 Nächte im SOHO Mountain Resort | inkl. Apartment, Pool & Sauna | 4 Pers. für 299,98€ | Gutschein**  
+   价格：€299.98（≈¥2,147） · 商家：Urlaubspiraten · 热度：305° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943
 1. **United: San Francisco – Miami (and vice versa).  $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$299（≈¥2,004） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/
-1. **United: Los Angeles – Chicago (and vice versa). $197 (Basic Economy) / $317 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$197（≈¥1,320） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/23/united-los-angeles-chicago-and-vice-versa-197-basic-economy-317-regular-economy-roundtrip-including-all-taxes/
-1. **jetBlue: Dallas – Fort Lauderdale (and vice versa). $117 (Basic Economy) / $177 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$117（≈¥784） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/23/jetblue-dallas-fort-lauderdale-and-vice-versa-117-basic-economy-177-regular-economy-roundtrip-including-all-taxes/
-1. **Korean Air: Chicago – Angeles, Philippines. $751. Roundtrip, including all Taxes**  
-   价格：$751（≈¥5,034） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/23/korean-air-chicago-angeles-philippines-751-roundtrip-including-all-taxes/
 1. **Scandinavian Air: Los Angeles – Trondheim, Norway. $590 (Basic Economy) / $690 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$590（≈¥3,955） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/23/scandinavian-air-los-angeles-trondheim-norway-590-basic-economy-690-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Portland – Aalborg, Denmark. $596 (Basic Economy) / $856 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$596（≈¥3,995） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/delta-portland-aalborg-denmark-596-basic-economy-856-regular-economy-roundtrip-including-all-taxes/
-1. **jetBlue: Fort Lauderdale – San Juan, Puerto Rico. $195 (Basic Economy) / $235 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$195（≈¥1,307） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/jetblue-fort-lauderdale-san-juan-puerto-rico-195-basic-economy-235-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Phoenix – Stockholm, Sweden. $721 (Basic Economy) / $981 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$721（≈¥4,833） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/delta-phoenix-stockholm-sweden-721-basic-economy-981-regular-economy-roundtrip-including-all-taxes/
-1. **jetBlue: New York – Montego Bay, Jamaica. $289 (Basic Economy) / $339 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$289（≈¥1,937） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/jetblue-new-york-montego-bay-jamaica-289-basic-economy-339-regular-economy-roundtrip-including-all-taxes/
 1. **British Airways direct flights from London to Buenos Aires for £696**  
    价格：€696（≈¥4,982） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
-1. **Korean Air: Boston – Chiang Mai, Thailand. $919. Roundtrip, including all Taxes**  
-   价格：$919（≈¥6,160） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/korean-air-boston-chiang-mai-thailand-919-roundtrip-including-all-taxes/
 1. **Prices down 💥 Cheap flights from many European cities to Mexico’s Pacific Coast 🌊 🌵 from €385**  
    价格：€385（≈¥2,756） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e385/
-1. **City break in Austria 💕 🇦🇹  Well-rated 4* Rainers Hotel Vienna for €54/double**  
-   价格：€54（≈¥387） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e54-5/
 1. **Korean Air: New York – Macao. $896. Roundtrip, including all Taxes**  
    价格：$896（≈¥6,006） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/23/korean-air-new-york-macao-896-roundtrip-including-all-taxes/
-1. **Qatar Airways: Washington D.C. – Muscat, Oman. $773. Roundtrip, including all Taxes**  
-   价格：$773（≈¥5,181） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/qatar-airways-washington-d-c-muscat-oman-773-roundtrip-including-all-taxes/
 1. **Singapore Air: San Francisco – Manila, Philippines. $733. Roundtrip, including all Taxes**  
    价格：$733（≈¥4,913） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/23/singapore-air-san-francisco-manila-philippines-733-roundtrip-including-all-taxes-2/
@@ -101,12 +77,11 @@
 1. **British Airways direct flights from London to exotic Saint Lucia & Antigua and Barbuda 🏝️ from £449**  
    价格：€449（≈¥3,214） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/british-airways-direct-flights-from-london-to-saint-lucia-antigua-and-barbuda-p449/
-1. **Cheap non-stop flights from Prague to Egypt’s Red Sea Coast 🐠 and Dubai 🏙️ from €178**  
-   价格：€178（≈¥1,274） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hurghada-dubai-e178/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
 
 ## 🔥 其他全站爆款
-今天没有新的值得推的。
+1. **[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |**  
+   价格：€1,058（≈¥7,573），别家最低 €1,999，便宜 47% · 商家：STATERA · 热度：2755° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650
