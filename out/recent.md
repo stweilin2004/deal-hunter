@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 19:52
+# 捡漏雷达（最近 12 小时） · 2026-12-24 21:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -14,12 +14,9 @@
 1. **MSI MAG 342CQRDE E2 Curved Gaming-Monitor (34″ Ultrawide, UWQHD 3440 × 1440, 180Hz, 1ms MPRT, VA, HDR10, FreeSync Premium, höhenverstellbar)**  
    价格：€199（≈¥1,424），别家最低 €249.90，便宜 20% · 商家：MediaMarkt · 热度：363° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/msi-mag-342cqrde-e2-curved-gaming-monitor-34-ultrawide-uwqhd-3440-1440-180hz-1ms-mprt-va-hdr10-freesync-premium-hohenverstellbar-2892222
-1. **Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware**  
-   价格：€119（≈¥852） · 商家：Hardware Online Shop · 热度：330° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047
-1. **Hässliches MacBook Pro (2021,M1 series) mit Sticker-Spuren**  
-   价格：€818.50（≈¥5,858） · 商家：Back Market · 热度：245° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/hassliches-macbook-pro-2021m1-series-mit-sticker-spuren-2900995
+1. **Sapphire PURE AMD Radeon RX 9070 16GB OC Edition**  
+   价格：€855.61（≈¥6,112），别家最低 €1,174.32，便宜 27% · 商家：PC Componentes · 热度：346° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/sapphire-pure-amd-radeon-rx-9070-16gb-2901314
 1. **[electronic4you / Majdic] 100-Zoll-TV - Hisense 100E7S PRO (4K Hi-QLED, 144 Hz) – neuer Bestpreis**  
    价格：€1,111（≈¥7,952），别家最低 €1,469，便宜 24% · 商家：Electronic4you · 热度：231° · AT · Preisjäger 热门 · 2 小时前   
    https://www.preisjaeger.at/deals/electronic4you-majdic-100-zoll-tv-hisense-100e7s-pro-4k-hi-qled-144-hz-neuer-bestpreis-374868
@@ -49,9 +46,6 @@
 1. **Qatar Airways: Chicago – Almaty, Kazakhstan. $927. Roundtrip, including all Taxes**  
    价格：$927（≈¥6,192） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/24/qatar-airways-chicago-almaty-kazakhstan-927-roundtrip-including-all-taxes/
-1. **Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574**  
-   价格：€574（≈¥4,108） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/
 1. **Delta: Los Angeles – West Palm Beach, Florida (and vice versa). $240 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$240（≈¥1,603） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-los-angeles-west-palm-beach-florida-and-vice-versa-240-basic-economy-350-regular-economy-roundtrip-including-all-taxes/
@@ -91,9 +85,6 @@
 1. **HIGH SEASON 🌊 🌴 Cheap non-stop flights from the UK to the Dominican Republic from £404**  
    价格：€404（≈¥2,892） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-the-dominican-republic-p404/
-1. **PEAK SEASON 😎  Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571**  
-   价格：€571（≈¥4,087） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/
 1. **Delta / KLM Royal Dutch: San Francisco – Dubrovnik, Croatia. $740 (Basic Economy) / $1,000 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$740（≈¥4,943） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-klm-royal-dutch-san-francisco-dubrovnik-croatia-740-basic-economy-1000-regular-economy-roundtrip-including-all-taxes/
@@ -112,6 +103,9 @@
 1. **AER LINGUS SALE 🤩 Cheap flights from many European cities to major US destinations from €306**  
    价格：€306（≈¥2,190） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/
+1. **Korean Air: San Francisco – Angeles, Philippines. $816. Roundtrip, including all Taxes**  
+   价格：$816（≈¥5,450） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/
 1. **HIGH SEASON ☀️ Well-rated 5* Oakwood Studios Sukhumvit Bangkok for €56/double**  
    价格：€56（≈¥401） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-bangkok-e56-5/
@@ -120,9 +114,6 @@
 1. **[KFC Colonel Club] 2 Menus Colonel Original ou Tower**  
    价格：€10（≈¥72） · 商家：KFC · 热度：496° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/2-menus-colonel-original-ou-tower-3492213
-1. **Melissa & Doug Top & Bake Pizza Counter Play Set $14.70 + Free S&H**  
-   价格：$14.70（≈¥99） · 商家：vipoutlet via eBay · 热度：48° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-70-free-s-h
 1. **Melissa & Doug Wooden Pizza Food Truck Activity Center $58.50 + Free S&H**  
    价格：$58.50（≈¥392） · 商家：Amazon · 热度：45° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20581851-melissa-doug-wooden-pizza-food-truck-activity-center-58-50-free-s-h
