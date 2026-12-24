@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 05:59
+# 捡漏雷达（最近 12 小时） · 2026-12-24 08:23
 
-扫描 10/10 个来源，301 条 → 新的值得看 23 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
+扫描 9/10 个来源，271 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.16，1$≈¥6.70，1£≈¥8.55）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -15,21 +15,21 @@
 1. **Legion 5a Laptop: 15.3" OLED, Ryzen 7 250, RTX 5060, 16GB DDR5, 512GB SSD $1300 + Free S&H**  
    价格：$1,300（≈¥8,714） · 商家：antonline via Best Buy · 热度：333° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20461107-lenovo-legion-5a-gaming-laptop-ryzen-7-250-15-3-oled-16gb-ddr5-rtx-5060-1299
+1. **Fujitsu Q958 Mini PC ab 99€ - Intel i3 9100T, 8GB / 16GB RAM, 128GB/ 512GB SSD, Win 11 Pro - refurbished Office-PC / Homeserver - A/B-Ware**  
+   价格：€119（≈¥852） · 商家：Hardware Online Shop · 热度：330° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/fujitsu-q958-mini-pc-ab-99eur-intel-i3-9100t-8gb-16gb-ram-128gb-512gb-ssd-win-11-pro-refurbished-office-pc-homeserver-ab-ware-2901047
 1. **Unitree Go2 Pro Roboterhund – Hochleistungs-Vierbeiner mit KI, 4,7 m/s & 90 Min. Akku**  
    价格：€2,726（≈¥19,511），别家最低 €3,577.99，便宜 24% · 商家：Joybuy · 热度：306° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/unitree-go2-pro-roboterhund-hochleistungs-vierbeiner-mit-ki-47-ms-90-min-akku-2874122
 1. **Pack Console Nintendo Switch 2 Noir + Jeu Nintendo Switch Sports Resort (Via 30€ sur le compte, Sélection de magasins)**  
    价格：€389.57（≈¥2,788） · 商家：Auchan · 热度：254° · FR · Dealabs 热门 · 0 小时前   
    https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-noir-jeu-nintendo-switch-sports-resort-via-30eur-sur-le-compte-selection-de-magasins-3492119
+1. **Hässliches MacBook Pro (2021,M1 series) mit Sticker-Spuren**  
+   价格：€818.50（≈¥5,858） · 商家：Back Market · 热度：245° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/hassliches-macbook-pro-2021m1-series-mit-sticker-spuren-2900995
 1. **LG TV Bundle: 75" MRGB95 Micro RGB evo 4K 120Hz + 42" C6 OLED evo 120Hz $2000 + Free S&H**  
    价格：$2,000（≈¥13,406） · 商家：Best Buy · 热度：234° · US · Slickdeals 首页 · 0 小时前   
    https://slickdeals.net/f/20552955-75-lg-mrgb95-micro-rgb-evo-ai-4k-smart-webos-tv-42-lg-c6-oled-evo-ai-4k-smart-webos-tv-1999-99-best-buy
-1. **Vidéoprojecteur Ultra Courte Focale 4K Hisense PT1 - Triple Laser Trichroma, LPU Tech, IMAX Enhanced, Dolby Vision, Dolby Vision, HDR10+**  
-   价格：€1,110.05（≈¥7,945），别家最低 €1,508，便宜 26% · 商家：Amazon.es · 热度：232° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/videoprojecteur-ultra-courte-focale-4k-hisense-pt1-triple-laser-trichroma-lpu-tech-imax-enhanced-dolby-vision-dolby-vision-hdr10-3491979
-1. **LG OLED77C69LB OLED TV (77 Zoll (195 cm), 4K UHD, HDR, Smart TV | TANDEM OLED| 15,97% MwSt Abzug | Expert Klein Filialen bei Abholung LOKAL**  
-   价格：€1,679.76（≈¥12,023），别家最低 €2,199，便宜 24% · 商家：expert · 热度：221° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/lg-oled77c69lb-oled-tv-77-zoll-195-cm-4k-uhd-hdr-smart-tv-tandem-oled-1597-mwst-abzug-expert-klein-filialen-bei-abholung-lokal-2900894
 1. **SONY PlayStation VR2 bei Mediamarkt zum Black-Friday-Preis**  
    价格：€349.99（≈¥2,505），别家最低 €445，便宜 21% · 商家：MediaMarkt · 热度：204° · AT · Preisjäger 热门 · 8 小时前   
    https://www.preisjaeger.at/deals/sony-playstation-vr2-bei-mediamarkt-zum-black-friday-preis-374855
@@ -41,47 +41,28 @@
 1. **Reit im Winkl (Chiemgauer Alpen): 3 Nächte im SOHO Mountain Resort | inkl. Apartment, Pool & Sauna | 4 Pers. für 299,98€ | Gutschein**  
    价格：€299.98（≈¥2,147） · 商家：Urlaubspiraten · 热度：305° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943
-1. **United: San Francisco – Miami (and vice versa).  $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$299（≈¥2,004） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/
-1. **Scandinavian Air: Los Angeles – Trondheim, Norway. $590 (Basic Economy) / $690 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$590（≈¥3,955） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/23/scandinavian-air-los-angeles-trondheim-norway-590-basic-economy-690-regular-economy-roundtrip-including-all-taxes/
-1. **Delta: Portland – Aalborg, Denmark. $596 (Basic Economy) / $856 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$596（≈¥3,995） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/delta-portland-aalborg-denmark-596-basic-economy-856-regular-economy-roundtrip-including-all-taxes/
-1. **Delta: Phoenix – Stockholm, Sweden. $721 (Basic Economy) / $981 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$721（≈¥4,833） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/delta-phoenix-stockholm-sweden-721-basic-economy-981-regular-economy-roundtrip-including-all-taxes/
+1. **Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574**  
+   价格：€574（≈¥4,108） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/
 1. **British Airways direct flights from London to Buenos Aires for £696**  
    价格：€696（≈¥4,982） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
-1. **Prices down 💥 Cheap flights from many European cities to Mexico’s Pacific Coast 🌊 🌵 from €385**  
-   价格：€385（≈¥2,756） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e385/
-1. **Korean Air: New York – Macao. $896. Roundtrip, including all Taxes**  
-   价格：$896（≈¥6,006） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/23/korean-air-new-york-macao-896-roundtrip-including-all-taxes/
-1. **Singapore Air: San Francisco – Manila, Philippines. $733. Roundtrip, including all Taxes**  
-   价格：$733（≈¥4,913） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/23/singapore-air-san-francisco-manila-philippines-733-roundtrip-including-all-taxes-2/
-1. **Alaska Air: Philadelphia – Fairbanks, Alaska (and vice versa). $494 (Basic Economy) / $604 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$494（≈¥3,311） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/23/alaska-air-philadelphia-fairbanks-alaska-and-vice-versa-494-basic-economy-604-regular-economy-roundtrip-including-all-taxes-2/
+1. **PEAK SEASON 😎  Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571**  
+   价格：€571（≈¥4,087） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/
 1. **Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €335**  
    价格：€335（≈¥2,398） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/
-1. **Singapore Air: Seattle – Singapore. $721. Roundtrip, including all Taxes**  
-   价格：$721（≈¥4,833） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/23/singapore-air-seattle-singapore-721-roundtrip-including-all-taxes/
-1. **British Airways direct flights from London to exotic Saint Lucia & Antigua and Barbuda 🏝️ from £449**  
-   价格：€449（≈¥3,214） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/british-airways-direct-flights-from-london-to-saint-lucia-antigua-and-barbuda-p449/
 
 ## 🍔 餐饮离谱低价
-今天没有新的值得推的。
+1. **Melissa & Doug Top & Bake Pizza Counter Play Set $14.70 + Free S&H**  
+   价格：$14.70（≈¥99） · 商家：vipoutlet via eBay · 热度：48° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-70-free-s-h
 
 ## 🔥 其他全站爆款
 1. **[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |**  
    价格：€1,058（≈¥7,573），别家最低 €1,999，便宜 47% · 商家：STATERA · 热度：2755° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650
+
+---
+无法访问的来源：Preisjäger 热门（TimeoutError: The read operation timed out）
