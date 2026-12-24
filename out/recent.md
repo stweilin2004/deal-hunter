@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-24 17:51
+# 捡漏雷达（最近 12 小时） · 2026-12-24 19:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -29,6 +29,9 @@
 1. **Google Pixel 11 256GB | +3M Amazon Music | blau / Lavendel / frost [Amazon.it]**  
    价格：€613.97（≈¥4,394），别家最低 €718.96，便宜 15% · 商家：Amazon · 热度：214° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/google-pixel-11-256gb-3m-amazon-music-blau-lavendel-frost-amazonit-2901240
+1. **Apple iPhone Duo (2TB) ab 2900 € auf Willhaben - neu & OVP + persönliche Empfehlung**  
+   价格：€2,900（≈¥20,716），别家最低 €3,742.62，便宜 23% · 商家：Willhaben · 热度：210° · AT · Preisjäger 热门 · 6 小时前   
+   https://www.preisjaeger.at/deals/apple-iphone-duo-2tb-ab-2900-eur-auf-willhaben-neu-ovp-374891
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **(Last Minute Weihnachtsgeschenk) Travelcircus: 100€ Gutschein um nur 50€**  
@@ -37,9 +40,6 @@
 1. **Familienurlaub: 3 Nächte im Center Parcs an der Ostsee | 2 Erwachsene + 2 Kinder | Als, Dänemark | Jan-Feb**  
    价格：€357（≈¥2,550） · 商家：Center Parcs · 热度：749° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/familienurlaub-3-nachte-im-center-parcs-an-der-ostsee-2-erwachsene-2-kinder-als-danemark-jan-feb-2881565
-1. **Reit im Winkl (Chiemgauer Alpen): 3 Nächte im SOHO Mountain Resort | inkl. Apartment, Pool & Sauna | 4 Pers. für 299,98€ | Gutschein**  
-   价格：€299.98（≈¥2,147） · 商家：Urlaubspiraten · 热度：305° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/reit-im-winkl-chiemgauer-alpen-3-nachte-im-soho-mountain-resort-inkl-apartment-pool-sauna-4-pers-fur-29998eur-gutschein-2889943
 1. **Cathay Pacific: Dallas – Phnom Penh, Cambodia. $876. Roundtrip, including all Taxes**  
    价格：$876（≈¥5,851） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/24/cathay-pacific-dallas-phnom-penh-cambodia-876-roundtrip-including-all-taxes/
@@ -52,9 +52,18 @@
 1. **Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574**  
    价格：€574（≈¥4,108） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/
+1. **Delta: Los Angeles – West Palm Beach, Florida (and vice versa). $240 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$240（≈¥1,603） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-los-angeles-west-palm-beach-florida-and-vice-versa-240-basic-economy-350-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Miami – Seoul, South Korea. $956 (Basic Economy) / $1,256 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$956（≈¥6,385） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-miami-seoul-south-korea-956-basic-economy-1256-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Portland – Gothenburg, Sweden. $671 (Basic Economy) / $931 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$671（≈¥4,482） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-portland-gothenburg-sweden-671-basic-economy-931-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Phoenix – Gothenburg, Sweden. $725 (Basic Economy) / $985 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$725（≈¥4,842） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-phoenix-gothenburg-sweden-725-basic-economy-985-regular-economy-roundtrip-including-all-taxes/
 1. **Korean Air: New York – Jakarta, Indonesia. $879. Roundtrip, including all Taxes**  
    价格：$879（≈¥5,871） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/24/korean-air-new-york-jakarta-indonesia-879-roundtrip-including-all-taxes/
@@ -76,15 +85,30 @@
 1. **Caribbean calling! 🏝️ Flights from Brussels to the Dominican Republic for €545**  
    价格：€545（≈¥3,901） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/
+1. **Delta: New York – Mumbai, India. $817 (Basic Economy) / $967 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$817（≈¥5,457） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-new-york-mumbai-india-817-basic-economy-967-regular-economy-roundtrip-including-all-taxes/
 1. **HIGH SEASON 🌊 🌴 Cheap non-stop flights from the UK to the Dominican Republic from £404**  
    价格：€404（≈¥2,892） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-the-dominican-republic-p404/
 1. **PEAK SEASON 😎  Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571**  
    价格：€571（≈¥4,087） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/
+1. **Delta / KLM Royal Dutch: San Francisco – Dubrovnik, Croatia. $740 (Basic Economy) / $1,000 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$740（≈¥4,943） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-klm-royal-dutch-san-francisco-dubrovnik-croatia-740-basic-economy-1000-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Philadelphia – Seoul, South Korea. $956 (Basic Economy) / $1,236 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$956（≈¥6,385） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/24/delta-philadelphia-seoul-south-korea-956-basic-economy-1236-regular-economy-roundtrip-including-all-taxes/
+1. **Singapore Air: Seattle – Bali, Indonesia. $737. Roundtrip, including all Taxes**  
+   价格：$737（≈¥4,922） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/24/singapore-air-seattle-bali-indonesia-737-roundtrip-including-all-taxes/
 1. **Non-stop flights from Paris & Munich to Toronto, Canada 🍁 from €404**  
    价格：€404（≈¥2,886） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-munich-to-toronto-e404/
+1. **Turkish Airlines flights from Budapest, Brussels & Berlin to South Korea from €586**  
+   价格：€586（≈¥4,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-budapest-brussels-berlin-to-south-korea-e586/
 1. **AER LINGUS SALE 🤩 Cheap flights from many European cities to major US destinations from €306**  
    价格：€306（≈¥2,190） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/
@@ -104,6 +128,4 @@
    https://slickdeals.net/f/20581851-melissa-doug-wooden-pizza-food-truck-activity-center-58-50-free-s-h
 
 ## 🔥 其他全站爆款
-1. **[Statera - Flash Sale] z.B Focus ATLAS 6 APEX LTD | Gravelbike - SRAM Apex 1x12 | Alle Größen | max. 135kg |**  
-   价格：€1,058（≈¥7,573），别家最低 €1,999，便宜 47% · 商家：STATERA · 热度：2755° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/statera-flash-sale-zb-focus-atlas-6-apex-ltd-gravelbike-sram-apex-2-farben-2853650
+今天没有新的值得推的。
