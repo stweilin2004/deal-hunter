@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:13:20.846416+00:00",
+ "generated_at": "2026-12-24T04:01:46.446111+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1575,
@@ -43,41 +43,6 @@
     "link": "https://www.mydealz.de/deals/cb-lg-oled65g57lw-65-oled-evo-ai-g5-4k-smart-tv-2-paypal-2897747"
    },
    "first_seen": "2026-12-24T02:13:20.846416+00:00"
-  },
-  {
-   "source": "Slickdeals 首页",
-   "region": "US",
-   "title": "Select Google Play Members (Gold+): Pixel 11 / 11 Pro Phones via Google Store up to $225 off (Eligibility May Vary)",
-   "link": "https://slickdeals.net/f/20569122-ymmv-200-or-225-off-pixel-11-pro-through-play-offer-stacks-with-350-off-and-trade-in-89",
-   "guid": "thread-20569122",
-   "published": "2026-12-23T15:33:06+00:00",
-   "currency": "USD",
-   "price": 225.0,
-   "original": null,
-   "heat": 414,
-   "merchant": "",
-   "category": "Frontpage Deals",
-   "summary": "A few weeks ago several of us got offers similar to this but they quickly disappeared. Today I saw it back in my account and jumped on it immediately. The offer in the Play Store account is $200 off...",
-   "kind": "slickdeals",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 411.88381606527776,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Select Google Play Members (Gold+): Pixel 11 / 11 Pro Phones via Google Store up to $225 off (Eligibility May Vary)",
-    "price": "$225（≈¥1,508）",
-    "merchant": "-",
-    "heat": "414°",
-    "where": "US · Slickdeals 首页",
-    "age": "0 小时前",
-    "tags": "",
-    "link": "https://slickdeals.net/f/20569122-ymmv-200-or-225-off-pixel-11-pro-through-play-offer-stacks-with-350-off-and-trade-in-89"
-   },
-   "first_seen": "2026-12-23T15:58:29.658836+00:00"
   },
   {
    "source": "Slickdeals 首页",
@@ -848,41 +813,6 @@
     "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e54-5/"
    },
    "first_seen": "2026-12-23T17:55:08.244611+00:00"
-  },
-  {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "Well-rated 4* hotel in Costa Brava, Spain ☀️ 🏖️ for €50/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/",
-   "guid": "https://www.fly4free.com/?p=787087",
-   "published": "2026-12-23T15:00:09+00:00",
-   "currency": "EUR",
-   "price": 50.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "Head to sun-kissed Spain! Book a double room at the well-rated 4* hotel with a swimming pool for just €50 per night.",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -4.862018434722223,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Well-rated 4* hotel in Costa Brava, Spain ☀️ 🏖️ for €50/double",
-    "price": "€50（≈¥358）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "1 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/"
-   },
-   "first_seen": "2026-12-23T15:58:29.658836+00:00"
   },
   {
    "source": "The Flight Deal",
