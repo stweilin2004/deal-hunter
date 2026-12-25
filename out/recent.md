@@ -1,12 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 11:50
+# 捡漏雷达（最近 12 小时） · 2026-12-25 13:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 11 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-今天没有新的值得推的。
+1. **The North Face Lhotse LT Insulated Jacke Herren in Khaki (Gr. XS–2XL, wattiert, WindWall) für 69,99 € inkl. Versand [ASOS]**  
+   价格：€69.99（≈¥500），别家最低 €111.89，便宜 37% · 商家：ASOS · 热度：34° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
+   https://www.mydealz.de/deals/the-north-face-lhotse-lt-insulated-jacke-herren-in-khaki-gr-xs-2xl-wattiert-windwall-fur-6999-eur-inkl-versand-asos-2901597
 
 ## 💻 高价值电子产品（社区高热度）
 1. **Dell Optiplex 7000 Micro, Mini PC - Intel i5 12500T, 16GB DDR4 RAM, 2x M.2 SSD Slot, USB-C - refurbished Office-PC, DiY Proxmox Server**  
@@ -15,9 +17,18 @@
 1. **VidéoProjecteur Epson EF-62B - 4K PRO-UHD, 3LCD, Google TV, son Bose (via ODR de 100 €)**  
    价格：€499（≈¥3,565），别家最低 €734.05，便宜 32% · 商家：Boulanger · 热度：235° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/videoprojecteur-epson-ef-62b-4k-pro-uhd-3lcd-google-tv-son-bose-via-odr-de-100-eur-3492677
+1. **100 000 crédits offert pour les Abonnés Mac, Windows & CLI (Dématérialisé)**  
+   价格：€1,000（≈¥7,143） · 商家：Perplexity · 热度：298° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/100000-credits-gratuits-pour-les-abonnes-mac-windows-et-cli-jusquau-2-janvier-3492809
 1. **Apple Mac Mini M6, 16 GB RAM, 1000 GB SSD, 10 Gigabit Ethernet**  
    价格：€1,299（≈¥9,279），别家最低 €1,588.99，便宜 18% · 商家：notebooksbilliger · 热度：287° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-1000-gb-ssd-10-gigabit-ethernet-2901483
+1. **Carte graphique XFX Radeon RX 9070 XT Swift - 16 Go**  
+   价格：€979（≈¥6,993） · 商家：Alternate · 热度：270° · FR · Dealabs 热门 · 3 小时前   
+   https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759
+1. **CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU $945 + Free Ship to Store**  
+   价格：$945（≈¥6,312） · 商家：- · 热度：213° · US · Slickdeals 首页 · 5 小时前   
+   https://slickdeals.net/f/20586399-cyberpowerpc-gaming-desktop-ryzen-7-8700f-16gb-ddr5-1tb-ssd-rx-7700-16gb-gpu-945-free-ship-to-store
 1. **Machine à Café Expresso Broyeur Delonghi FEB4435.BG Rivelia**  
    价格：€441.29（≈¥3,152） · 商家：De'Longhi · 热度：205° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/rivelia-sand-3492649
@@ -38,6 +49,9 @@
 1. **HIGH SEASON ☀️ 🌊 Cheap full-service flights from Frankfurt to Bali, Indonesia for €502**  
    价格：€502（≈¥3,586） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/
+1. **🐪🏝️ Pyramids & tropical paradise in one trip! Egypt & Maldives with LOT and Emirates from Warsaw for €591**  
+   价格：€591（≈¥4,222） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/egypt-maldives-from-warsaw/
 1. **Cheap direct flights from Vienna to Toronto, Canada 🍁 for €487**  
    价格：€487（≈¥3,479） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/
