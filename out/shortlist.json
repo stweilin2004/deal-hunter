@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:47:59.401426+00:00",
+ "generated_at": "2026-12-25T02:13:06.014145+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -7,5 +7,30 @@
   "GBP": 8.532573640077402
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Machine à Café Expresso Broyeur Delonghi FEB4435.BG Rivelia",
+   "link": "https://www.dealabs.com/bons-plans/rivelia-sand-3492649",
+   "guid": "https://www.dealabs.com/bons-plans/rivelia-sand-3492649",
+   "published": "2026-12-24T23:56:32+01:00",
+   "currency": "EUR",
+   "price": 441.29,
+   "original": null,
+   "heat": 205,
+   "merchant": "De'Longhi",
+   "category": "High-Tech",
+   "summary": "441,29€ - De'Longhi One Touch, 9 boissons - Beige - FEB4435.BG Maîtrisez l'art du café noir avec Rivelia. Changez facilement de grains de café grâce au Bean Switch System et n...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 189.62031525,
+   "tags": [],
+   "discount": null
+  }
+ ]
 }
