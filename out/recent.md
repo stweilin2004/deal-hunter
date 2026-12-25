@@ -1,9 +1,11 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 21:47
+# 捡漏雷达（最近 12 小时） · 2026-12-25 23:43
 
-扫描 10/10 个来源，301 条 → 新的值得看 40 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
-今天没有新的值得推的。
+1. **Preisfehler Aral Leipziger Straße Ultimate zum Preis E5**  
+   价格：? · 商家：- · 热度：87° · DE · Mydealz 最新 · 0 小时前 疑似价格错误  
+   https://www.mydealz.de/deals/preisfehler-aral-leipziger-strasse-ultimate-zum-preis-e5-2901810
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 1. **The North Face Lhotse LT Insulated Jacke Herren in Khaki (Gr. XS–2XL, wattiert, WindWall) für 69,99 € inkl. Versand [ASOS]**  
@@ -11,15 +13,9 @@
    https://www.mydealz.de/deals/the-north-face-lhotse-lt-insulated-jacke-herren-in-khaki-gr-xs-2xl-wattiert-windwall-fur-6999-eur-inkl-versand-asos-2901597
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Dell Optiplex 7000 Micro, Mini PC - Intel i5 12500T, 16GB DDR4 RAM, 2x M.2 SSD Slot, USB-C - refurbished Office-PC, DiY Proxmox Server**  
-   价格：€379（≈¥2,707） · 商家：- · 热度：904° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/dell-optiplex-7000-micro-mini-pc-intel-i5-12500t-16gb-ddr4-ram-2x-m2-ssd-slot-usb-c-refurbished-office-pc-diy-proxmox-server-2875384
 1. **PC Portable 14" Samsung Galaxy Book 6 - Intel Core 5 315, RAM 8 Go, SSD 256 Go, LDC, Windows 11 (Via 100€ d'ODR)**  
    价格：€414.99（≈¥2,964），别家最低 €849.99，便宜 51% · 商家：Boulanger · 热度：311° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/ordinateur-portable-samsung-galaxy-book-6-14-intel-core-5-315-8-go-ram-ssd-256-go-via-odr-3492860
-1. **VidéoProjecteur Epson EF-62B - 4K PRO-UHD, 3LCD, Google TV, son Bose (via ODR de 100 €)**  
-   价格：€499（≈¥3,565），别家最低 €734.05，便宜 32% · 商家：Boulanger · 热度：235° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/videoprojecteur-epson-ef-62b-4k-pro-uhd-3lcd-google-tv-son-bose-via-odr-de-100-eur-3492677
 1. **48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H**  
    价格：$195（≈¥1,302） · 商家：Amazon [amazon.com] · 热度：402° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20567823-amazfit-t-rex-3-48mm-rugged-smartwatch-w-dual-band-gps-amoled-display-onyx-black-194-93-free-shipping
@@ -32,15 +28,15 @@
 1. **100 000 crédits offert pour les Abonnés Mac, Windows & CLI (Dématérialisé)**  
    价格：€1,000（≈¥7,143） · 商家：Perplexity · 热度：298° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/100000-credits-gratuits-pour-les-abonnes-mac-windows-et-cli-jusquau-2-janvier-3492809
-1. **Apple Mac Mini M6, 16 GB RAM, 1000 GB SSD, 10 Gigabit Ethernet**  
-   价格：€1,299（≈¥9,279），别家最低 €1,588.99，便宜 18% · 商家：notebooksbilliger · 热度：287° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/apple-mac-mini-m6-16-gb-ram-1000-gb-ssd-10-gigabit-ethernet-2901483
 1. **Carte graphique XFX Radeon RX 9070 XT Swift - 16 Go**  
    价格：€979（≈¥6,993） · 商家：Alternate · 热度：270° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759
 1. **Opel Frontera Hybrid GS|145PS|Automatik|7 Sitzer|verschiedene Farben|Rückfahrkamera|Winterpaket|Navi|Klimaautomatik|dt. Fahrzeuge(05/26)**  
    价格：€21,490（≈¥153,510） · 商家：Automobile Koch · 热度：261° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/opel-frontera-hybrid-gs145psautomatik7-sitzerverschiedene-farbenruckfahrkamerawinterpaketnaviklimaautomatikdt-fahrzeuge0526-2901658
+1. **ELAC Carina BS 243.4 Regallautsprecher [Stück] (Jet Hochtöner + 1x133mm, 30-150 Watt, 46Hz-30kHz, 6.70kg)**  
+   价格：€333（≈¥2,379），别家最低 €469，便宜 29% · 商家：Sound Brothers · 热度：252° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/elac-carina-bs-2434-regallautsprecher-stuck-jet-hochtoner-1x133mm-30-150-watt-46hz-30khz-670kg-2901753
 1. **MediaMarkt online/offline: Google Pixel 11 & Pixel Buds 2a & Trade In Bonus für 649€**  
    价格：€649（≈¥4,636），别家最低 €808.88，便宜 20% · 商家：MediaMarkt · 热度：235° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/mediamarkt-onlineoffline-google-pixel-11-pixel-buds-2a-trade-in-bonus-fur-649eur-2901681
@@ -94,9 +90,6 @@
 1. **Delta: Washington D.C. – Nairobi, Kenya. $885. Roundtrip, including all Taxes**  
    价格：$885（≈¥5,911） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/delta-washington-d-c-nairobi-kenya-885-roundtrip-including-all-taxes/
-1. **Holiday in Gran Canaria for €427 p.p. 🌞 Direct flights from Bucharest + 7-night stay at sea view aparthotel**  
-   价格：€427（≈¥3,050） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/
 1. **American: New York – Monterey, California (and vice versa). $294 (Basic Economy) / $424 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$294（≈¥1,964） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/american-new-york-monterey-california-and-vice-versa-294-basic-economy-424-regular-economy-roundtrip-including-all-taxes/
