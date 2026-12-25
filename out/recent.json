@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:57:24.690183+00:00",
+ "generated_at": "2026-12-25T11:50:36.934302+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1433,
@@ -150,6 +150,41 @@
    "first_seen": "2026-12-25T02:13:05.947067+00:00"
   },
   {
+   "source": "Mydealz 热门",
+   "region": "DE",
+   "title": "7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom",
+   "link": "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
+   "guid": "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381",
+   "published": "2026-12-25T11:38:42+01:00",
+   "currency": "EUR",
+   "price": 674.0,
+   "original": null,
+   "heat": 433,
+   "merchant": "Seereisedienst",
+   "category": "Urlaub & Reisen",
+   "summary": "674€ - Seereisedienst Moin, über Seereisedien...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": 428.00779775694446,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom",
+    "price": "€674（≈¥4,815）",
+    "merchant": "Seereisedienst",
+    "heat": "433°",
+    "where": "DE · Mydealz 热门",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381"
+   },
+   "first_seen": "2026-12-25T11:50:36.934302+00:00"
+  },
+  {
    "source": "Fly4free",
    "region": "EU",
    "title": "It’s Argentina time 😍 🇦🇷 Flights from London to Buenos Aires for £598",
@@ -183,6 +218,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/"
    },
    "first_seen": "2026-12-25T08:19:26.569858+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "☀️🍹 Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
+   "guid": "https://www.fly4free.com/?p=787350",
+   "published": "2026-12-25T11:00:13+00:00",
+   "currency": "EUR",
+   "price": 593.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Swap the European winter for Brazilian sunshine! LATAM is offering non-stop return flights from Madrid to São Paulo from just €593, making it a great opportunity to discover a side of Brazil that goes far beyond its famous cities.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.199149304166666,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "☀️🍹 Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return",
+    "price": "€593（≈¥4,236）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/"
+   },
+   "first_seen": "2026-12-25T11:50:36.934302+00:00"
   },
   {
    "source": "Fly4free",
@@ -253,6 +323,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/"
    },
    "first_seen": "2026-12-25T08:19:26.569858+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Cheap direct flights from Vienna to Toronto, Canada 🍁 for €487",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/",
+   "guid": "https://www.fly4free.com/?p=787393",
+   "published": "2026-12-25T10:00:09+00:00",
+   "currency": "EUR",
+   "price": 487.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Explore the charm of Canada’s coolest city — stroll through vibrant neighborhoods and marvel at Niagara Falls! Book discounted flights from Austria starting at only €487 for a round trip.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.2047049,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Cheap direct flights from Vienna to Toronto, Canada 🍁 for €487",
+    "price": "€487（≈¥3,479）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/"
+   },
+   "first_seen": "2026-12-25T11:50:36.934302+00:00"
   },
   {
    "source": "Fly4free",
