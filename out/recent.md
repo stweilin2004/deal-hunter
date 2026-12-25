@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 19:50
+# 捡漏雷达（最近 12 小时） · 2026-12-25 21:47
 
 扫描 10/10 个来源，301 条 → 新的值得看 40 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
@@ -61,9 +61,6 @@
 1. **Scandinavian Airlines: Chicago – Oslo, Norway. $548 (Basic Economy) / $648 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$548（≈¥3,660） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/25/scandinavian-airlines-chicago-oslo-norway-548-basic-economy-648-regular-economy-roundtrip-including-all-taxes/
-1. **It’s Argentina time 😍 🇦🇷 Flights from London to Buenos Aires for £598**  
-   价格：€598（≈¥4,272） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/
 1. **Korean Air: Los Angeles – Xi’an, China. $830. Roundtrip, including all Taxes**  
    价格：$830（≈¥5,544） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/25/korean-air-los-angeles-xian-china-830-roundtrip-including-all-taxes/
@@ -85,6 +82,9 @@
 1. **Qatar Airways: Boston – Kilimanjaro, Tanzania. $955. Roundtrip, including all Taxes**  
    价格：$955（≈¥6,379） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/qatar-airways-boston-kilimanjaro-tanzania-955-roundtrip-including-all-taxes/
+1. **✨ Five-star luxury in Dubai! Upscale stay at a prestigious Mövenpick hotel with a rooftop bar & pool for €66/double**  
+   价格：€66（≈¥471） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/
 1. **PRICE DROP ❤️‍🔥 Full-service flights from Madrid & Zurich to exotic Seychelles 🏝️ from €486**  
    价格：€486（≈¥3,472） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/
@@ -100,9 +100,6 @@
 1. **American: New York – Monterey, California (and vice versa). $294 (Basic Economy) / $424 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$294（≈¥1,964） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/american-new-york-monterey-california-and-vice-versa-294-basic-economy-424-regular-economy-roundtrip-including-all-taxes/
-1. **HIGH SEASON ☀️ 🌊 Cheap full-service flights from Frankfurt to Bali, Indonesia for €502**  
-   价格：€502（≈¥3,586） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/
 1. **🇸🇬 Discover Asia’s spectacular garden city! Finnair flights from Riga & Vilnius to Singapore from €575**  
    价格：€575（≈¥4,107） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/finnair-flights-from-riga-and-vilnius-to-singapore-e575/
@@ -115,6 +112,9 @@
 1. **Air Canada: Philadelphia – Seoul, South Korea. $913. Roundtrip, including all Taxes**  
    价格：$913（≈¥6,098） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/25/air-canada-philadelphia-seoul-south-korea-913-roundtrip-including-all-taxes/
+1. **🏝️🦁 From tropical paradise to African safaris! Seychelles + South Africa in one unforgettable trip from Milan from €810 with Etihad**  
+   价格：€810（≈¥5,786） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/seychelles-and-africa-in-one-trip/
 1. **Scandinavian Airlines: Seattle – Stockholm, Sweden. $530 (Basic Economy) / $630 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$530（≈¥3,540） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/25/scandinavian-airlines-seattle-stockholm-sweden-530-basic-economy-630-regular-economy-roundtrip-including-all-taxes/
@@ -124,12 +124,12 @@
 1. **Caribbean sunshine awaits! 🇧🇧 Non-stop flights from several UK cities to beautiful Barbados from £410 return**  
    价格：€410（≈¥2,929） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p410/
+1. **American: San Francisco – Key West, Florida (and vice versa). $360 (Basic Economy) / $490 (Regular Economy). Roundtrip, including all Taxes.**  
+   价格：$360（≈¥2,404） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/25/american-san-francisco-key-west-florida-and-vice-versa-360-basic-economy-490-regular-economy-roundtrip-including-all-taxes/
 1. **American: Los Angeles – Miami (and vice versa). $247 (Basic Economy) / $377 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$247（≈¥1,650） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/25/american-los-angeles-miami-and-vice-versa-247-basic-economy-377-regular-economy-roundtrip-including-all-taxes/
-1. **British Airways direct flights from London to Buenos Aires, Argentina for £696**  
-   价格：€696（≈¥4,972） · 商家：- · 热度：- · EU · Fly4free · 35 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
