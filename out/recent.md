@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 17:48
+# 捡漏雷达（最近 12 小时） · 2026-12-25 19:50
 
-扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 40 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -20,6 +20,9 @@
 1. **VidéoProjecteur Epson EF-62B - 4K PRO-UHD, 3LCD, Google TV, son Bose (via ODR de 100 €)**  
    价格：€499（≈¥3,565），别家最低 €734.05，便宜 32% · 商家：Boulanger · 热度：235° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/videoprojecteur-epson-ef-62b-4k-pro-uhd-3lcd-google-tv-son-bose-via-odr-de-100-eur-3492677
+1. **48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H**  
+   价格：$195（≈¥1,302） · 商家：Amazon [amazon.com] · 热度：402° · US · Slickdeals 首页 · 2 小时前   
+   https://slickdeals.net/f/20567823-amazfit-t-rex-3-48mm-rugged-smartwatch-w-dual-band-gps-amoled-display-onyx-black-194-93-free-shipping
 1. **Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H**  
    价格：$650（≈¥4,341） · 商家：- · 热度：363° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey
@@ -38,11 +41,17 @@
 1. **Opel Frontera Hybrid GS|145PS|Automatik|7 Sitzer|verschiedene Farben|Rückfahrkamera|Winterpaket|Navi|Klimaautomatik|dt. Fahrzeuge(05/26)**  
    价格：€21,490（≈¥153,510） · 商家：Automobile Koch · 热度：261° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/opel-frontera-hybrid-gs145psautomatik7-sitzerverschiedene-farbenruckfahrkamerawinterpaketnaviklimaautomatikdt-fahrzeuge0526-2901658
+1. **MediaMarkt online/offline: Google Pixel 11 & Pixel Buds 2a & Trade In Bonus für 649€**  
+   价格：€649（≈¥4,636），别家最低 €808.88，便宜 20% · 商家：MediaMarkt · 热度：235° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/mediamarkt-onlineoffline-google-pixel-11-pixel-buds-2a-trade-in-bonus-fur-649eur-2901681
 1. **CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU $945 + Free Ship to Store**  
    价格：$945（≈¥6,312） · 商家：- · 热度：213° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20586399-cyberpowerpc-gaming-desktop-ryzen-7-8700f-16gb-ddr5-1tb-ssd-rx-7700-16gb-gpu-945-free-ship-to-store
 
 ## ✈️ 机票 / 酒店 / 出行
+1. **Prag: 5* Hilton Hotel Atrium (inkl. Frühstück, Wellness, Pool & SPA) für 2 Personen ab 67€ ( 33,50€ pro Person) / z.B im Januar**  
+   价格：€66（≈¥471） · 商家：Trivago · 热度：472° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/prag-5-hilton-hotel-atrium-inkl-fruhstuck-wellness-pool-spa-fur-2-personen-ab-67eur-3350eur-pro-person-zb-im-januar-2897588
 1. **7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom**  
    价格：€674（≈¥4,815） · 商家：Seereisedienst · 热度：433° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381
@@ -55,12 +64,21 @@
 1. **It’s Argentina time 😍 🇦🇷 Flights from London to Buenos Aires for £598**  
    价格：€598（≈¥4,272） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/
+1. **Korean Air: Los Angeles – Xi’an, China. $830. Roundtrip, including all Taxes**  
+   价格：$830（≈¥5,544） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/25/korean-air-los-angeles-xian-china-830-roundtrip-including-all-taxes/
 1. **✨ Stylish 4-star Eurostars stay in Munich with an indoor pool & sauna from €80/double**  
    价格：€80（≈¥571） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e80/
 1. **Air Canada: Miami – Seoul, South Korea. $913. Roundtrip, including all Taxes**  
    价格：$913（≈¥6,098） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/25/air-canada-miami-seoul-south-korea-913-roundtrip-including-all-taxes/
+1. **Icelandair: Portland – Zurich, Switzerland. $580 (Basic Economy) / $720 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$580（≈¥3,874） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/25/icelandair-portland-zurich-switzerland-580-basic-economy-720-regular-economy-roundtrip-including-all-taxes/
+1. **United: Phoenix – Manila, Philippines. $787 (Basic Economy) / $1,027 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$787（≈¥5,256） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/united-phoenix-manila-philippines-787-basic-economy-1027-regular-economy-roundtrip-including-all-taxes/
 1. **American: Newark – Santa Ana (Orange County), California (and vice versa). $160 (Basic Economy) / $290 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$160（≈¥1,069） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/american-newark-santa-ana-orange-county-california-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes-2/
@@ -79,18 +97,36 @@
 1. **Holiday in Gran Canaria for €427 p.p. 🌞 Direct flights from Bucharest + 7-night stay at sea view aparthotel**  
    价格：€427（≈¥3,050） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/
+1. **American: New York – Monterey, California (and vice versa). $294 (Basic Economy) / $424 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$294（≈¥1,964） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/american-new-york-monterey-california-and-vice-versa-294-basic-economy-424-regular-economy-roundtrip-including-all-taxes/
 1. **HIGH SEASON ☀️ 🌊 Cheap full-service flights from Frankfurt to Bali, Indonesia for €502**  
    价格：€502（≈¥3,586） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/
+1. **🇸🇬 Discover Asia’s spectacular garden city! Finnair flights from Riga & Vilnius to Singapore from €575**  
+   价格：€575（≈¥4,107） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/finnair-flights-from-riga-and-vilnius-to-singapore-e575/
+1. **Air Canada: San Francisco – Shanghai, China. $785 (Basic Economy) / $845 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$785（≈¥5,243） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/air-canada-san-francisco-shanghai-china-785-basic-economy-845-regular-economy-roundtrip-including-all-taxes/
 1. **🐪🏝️ Pyramids & tropical paradise in one trip! Egypt & Maldives with LOT and Emirates from Warsaw for €591**  
    价格：€591（≈¥4,222） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/egypt-maldives-from-warsaw/
+1. **Air Canada: Philadelphia – Seoul, South Korea. $913. Roundtrip, including all Taxes**  
+   价格：$913（≈¥6,098） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/25/air-canada-philadelphia-seoul-south-korea-913-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: Seattle – Stockholm, Sweden. $530 (Basic Economy) / $630 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$530（≈¥3,540） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/25/scandinavian-airlines-seattle-stockholm-sweden-530-basic-economy-630-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap direct flights from Vienna to Toronto, Canada 🍁 for €487**  
    价格：€487（≈¥3,479） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/
 1. **Caribbean sunshine awaits! 🇧🇧 Non-stop flights from several UK cities to beautiful Barbados from £410 return**  
    价格：€410（≈¥2,929） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p410/
+1. **American: Los Angeles – Miami (and vice versa). $247 (Basic Economy) / $377 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$247（≈¥1,650） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/25/american-los-angeles-miami-and-vice-versa-247-basic-economy-377-regular-economy-roundtrip-including-all-taxes/
 1. **British Airways direct flights from London to Buenos Aires, Argentina for £696**  
    价格：€696（≈¥4,972） · 商家：- · 热度：- · EU · Fly4free · 35 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/
