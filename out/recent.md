@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 02:13
+# 捡漏雷达（最近 12 小时） · 2026-12-25 04:03
 
-扫描 10/10 个来源，301 条 → 新的值得看 22 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -20,9 +20,6 @@
    https://www.preisjaeger.at/deals/apple-iphone-duo-2tb-ab-2900-eur-auf-willhaben-neu-ovp-374891
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Familienurlaub: 3 Nächte im Center Parcs an der Ostsee | 2 Erwachsene + 2 Kinder | Als, Dänemark | Jan-Feb**  
-   价格：€357（≈¥2,550） · 商家：Center Parcs · 热度：749° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/familienurlaub-3-nachte-im-center-parcs-an-der-ostsee-2-erwachsene-2-kinder-als-danemark-jan-feb-2881565
 1. **Cathay Pacific: Dallas – Phnom Penh, Cambodia. $876. Roundtrip, including all Taxes**  
    价格：$876（≈¥5,851） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/24/cathay-pacific-dallas-phnom-penh-cambodia-876-roundtrip-including-all-taxes/
@@ -50,9 +47,6 @@
 1. **Full-service flights from Budapest to Bali, Indonesia 🌸 for €587**  
    价格：€587（≈¥4,193） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-bali-e587/
-1. **Well-rated 4✨ XO Hotels Couture in Amsterdam for €69/double**  
-   价格：€69（≈¥493） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e69/
 1. **Delta: Washington D.C. – Hyderabad, India.  $881 (Basic Economy) / $1,031 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$881（≈¥5,884） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/24/delta-washington-d-c-hyderabad-india-881-basic-economy-1031-regular-economy-roundtrip-including-all-taxes/
