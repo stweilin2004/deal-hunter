@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 15:53
+# 捡漏雷达（最近 12 小时） · 2026-12-25 17:48
 
-扫描 10/10 个来源，301 条 → 新的值得看 18 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -20,6 +20,12 @@
 1. **VidéoProjecteur Epson EF-62B - 4K PRO-UHD, 3LCD, Google TV, son Bose (via ODR de 100 €)**  
    价格：€499（≈¥3,565），别家最低 €734.05，便宜 32% · 商家：Boulanger · 热度：235° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/videoprojecteur-epson-ef-62b-4k-pro-uhd-3lcd-google-tv-son-bose-via-odr-de-100-eur-3492677
+1. **Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H**  
+   价格：$650（≈¥4,341） · 商家：- · 热度：363° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey
+1. **OPPO Find X10 256 GB Titanium**  
+   价格：€899.25（≈¥6,424），别家最低 €1,119，便宜 20% · 商家：MediaMarkt · 热度：312° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/oppo-find-x10-256-gb-titanium-2865610
 1. **100 000 crédits offert pour les Abonnés Mac, Windows & CLI (Dématérialisé)**  
    价格：€1,000（≈¥7,143） · 商家：Perplexity · 热度：298° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/100000-credits-gratuits-pour-les-abonnes-mac-windows-et-cli-jusquau-2-janvier-3492809
@@ -29,6 +35,9 @@
 1. **Carte graphique XFX Radeon RX 9070 XT Swift - 16 Go**  
    价格：€979（≈¥6,993） · 商家：Alternate · 热度：270° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759
+1. **Opel Frontera Hybrid GS|145PS|Automatik|7 Sitzer|verschiedene Farben|Rückfahrkamera|Winterpaket|Navi|Klimaautomatik|dt. Fahrzeuge(05/26)**  
+   价格：€21,490（≈¥153,510） · 商家：Automobile Koch · 热度：261° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/opel-frontera-hybrid-gs145psautomatik7-sitzerverschiedene-farbenruckfahrkamerawinterpaketnaviklimaautomatikdt-fahrzeuge0526-2901658
 1. **CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU $945 + Free Ship to Store**  
    价格：$945（≈¥6,312） · 商家：- · 热度：213° · US · Slickdeals 首页 · 5 小时前   
    https://slickdeals.net/f/20586399-cyberpowerpc-gaming-desktop-ryzen-7-8700f-16gb-ddr5-1tb-ssd-rx-7700-16gb-gpu-945-free-ship-to-store
@@ -37,15 +46,36 @@
 1. **7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom**  
    价格：€674（≈¥4,815） · 商家：Seereisedienst · 热度：433° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381
+1. **American: Dallas – Seoul, South Korea. $941 (Basic Economy) / $1,161 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$941（≈¥6,285） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/25/american-dallas-seoul-south-korea-941-basic-economy-1161-regular-economy-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: Chicago – Oslo, Norway. $548 (Basic Economy) / $648 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$548（≈¥3,660） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/25/scandinavian-airlines-chicago-oslo-norway-548-basic-economy-648-regular-economy-roundtrip-including-all-taxes/
 1. **It’s Argentina time 😍 🇦🇷 Flights from London to Buenos Aires for £598**  
    价格：€598（≈¥4,272） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/
 1. **✨ Stylish 4-star Eurostars stay in Munich with an indoor pool & sauna from €80/double**  
    价格：€80（≈¥571） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e80/
+1. **Air Canada: Miami – Seoul, South Korea. $913. Roundtrip, including all Taxes**  
+   价格：$913（≈¥6,098） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/25/air-canada-miami-seoul-south-korea-913-roundtrip-including-all-taxes/
+1. **American: Newark – Santa Ana (Orange County), California (and vice versa). $160 (Basic Economy) / $290 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$160（≈¥1,069） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/american-newark-santa-ana-orange-county-california-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes-2/
+1. **Qatar Airways: Boston – Kilimanjaro, Tanzania. $955. Roundtrip, including all Taxes**  
+   价格：$955（≈¥6,379） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/qatar-airways-boston-kilimanjaro-tanzania-955-roundtrip-including-all-taxes/
+1. **PRICE DROP ❤️‍🔥 Full-service flights from Madrid & Zurich to exotic Seychelles 🏝️ from €486**  
+   价格：€486（≈¥3,472） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/
 1. **☀️🍹 Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return**  
    价格：€593（≈¥4,236） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/
+1. **Delta: Washington D.C. – Nairobi, Kenya. $885. Roundtrip, including all Taxes**  
+   价格：$885（≈¥5,911） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/25/delta-washington-d-c-nairobi-kenya-885-roundtrip-including-all-taxes/
 1. **Holiday in Gran Canaria for €427 p.p. 🌞 Direct flights from Bucharest + 7-night stay at sea view aparthotel**  
    价格：€427（≈¥3,050） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/
