@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-26 15:45
+# 捡漏雷达（最近 12 小时） · 2026-12-26 17:43
 
-扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 27 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 1. **M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect**  
@@ -25,9 +25,9 @@
 1. **Minisforum MS-01 Mini-PC Barebone ab 289€ - Intel i5-12600H bis i9-13900H, 2x 10G SFP+, 2x 2,5G, PCIe 4.0, 3x M.2 - refurbished Home-Server**  
    价格：€289（≈¥2,064） · 商家：Minisforum EU · 热度：299° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087
-1. **iBUYPOWER Slate Desktop: Ryzen 9 9900X3D, RX 9070 GRE, 32GB DDR5, 1TB SSD $2000 + Free S&H**  
-   价格：$2,000（≈¥13,358） · 商家：- · 热度：234° · US · Slickdeals 首页 · 0 小时前   
-   https://slickdeals.net/f/20586429-ibuypower-slate-gaming-desktop-pc-ryzen-9-9900x3d-rx-9070-gre-12gb-32gb-ddr5-1tb-ssd-1999-99
+1. **Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 48GB RAM, 1TB SSD $2800 + Free Pickup**  
+   价格：$2,800（≈¥18,701） · 商家：- · 热度：273° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20590635-select-micro-center-stores-apple-mac-studio-desktop-m5-max-48gb-ram-1tb-ssd-2800-free-pickup
 1. **Moto KTM 390 Duke 2025 ABS - 373cm³, 44ch, Écran TFT, ABS Supermoto**  
    价格：€5,019.20（≈¥35,854） · 商家：Compte-Tours Motos · 热度：213° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/moto-ktm-390-duke-2025-abs-373cm3-44ch-ecran-tft-abs-supermoto-3493191
@@ -42,9 +42,24 @@
 1. **8 Tage Türkei entdecken : Pamukkale, Antalya, Alanya, Myra & Kemer inkl. Flüge, Transfers und Halbpension ab 278€ p.P.**  
    价格：€556（≈¥3,972） · 商家：ALDI Reisen · 热度：352° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/8-tage-turkei-entdecken-pamukkale-antalya-alanya-myra-kemer-inkl-fluge-transfers-und-halbpension-ab-289eur-pp-2898632
+1. **Scandinavian Airlines: Chicago – Trondheim, Norway. $518 (Basic Economy) / $618 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$518（≈¥3,460） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-chicago-trondheim-norway-518-basic-economy-618-regular-economy-roundtrip-including-all-taxes/
 1. **Ryanair Mega Sale 2027 💥20 millions seats to many destinations for €15 one-way**  
    价格：€15（≈¥107） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/
+1. **Delta: Miami – Dubai, United Arab Emirates. $749. Roundtrip, including all Taxes**  
+   价格：$749（≈¥5,003） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/26/delta-miami-dubai-united-arab-emirates-749-roundtrip-including-all-taxes/
+1. **American: Newark – Las Vegas (and vice versa). $160 (Basic Economy) / $290 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$160（≈¥1,069） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/26/american-newark-las-vegas-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes-2/
+1. **Scandinavian Airlines: Boston – Gothenburg, Sweden. $409 (Basic Economy) / $509 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$409（≈¥2,732） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-boston-gothenburg-sweden-409-basic-economy-509-regular-economy-roundtrip-including-all-taxes/
+1. **Modern and central 4🌟 Garner Hotel Berlin – Checkpoint Charlie for €54/double**  
+   价格：€54（≈¥386） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e54-3/
 1. **THAILAND’S HIGH SEASON ☀️ 🌴  Full-service flights from many European cities to Bangkok from €538**  
    价格：€538（≈¥3,843） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/
@@ -54,9 +69,15 @@
 1. **Discover Vietnam 🤩 🇻🇳  Flights from Prague to Hanoi for €559**  
    价格：€559（≈¥3,993） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/
+1. **Qatar Airways: Washington D.C. – Salalah, Oman. $783. Roundtrip, including all Taxes**  
+   价格：$783（≈¥5,230） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/26/qatar-airways-washington-d-c-salalah-oman-783-roundtrip-including-all-taxes/
 1. **South Africa’s Summer 🦒 Non-stop flights from Madrid to Johannesburg for €528**  
    价格：€528（≈¥3,772） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-south-africa-e528/
+1. **Holiday in Fuerteventura for €335 p.p. 🌵 🌊 Direct flights from Poland + 7-night stay at well-rated aparthotel**  
+   价格：€335（≈¥2,393） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-katowice-e335/
 1. **Non-stop flights from Amsterdam to Nova Scotia, Canada for €436**  
    价格：€436（≈¥3,114） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423-2/
