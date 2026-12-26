@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:05:05.974012+00:00",
+ "generated_at": "2026-12-26T03:56:58.212529+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -9,54 +9,28 @@
  "errors": [],
  "deals": [
   {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "[iBOOD] 007 First Light Legacy Edition inkl. Golden-Gun-Nachbildung (Xbox Series X / PC, Englisch) für 104,95 € inkl. Versand",
-   "link": "https://www.mydealz.de/deals/ibood-007-first-light-legacy-edition-inkl-golden-gun-nachbildung-xbox-series-x-pc-englisch-fur-10495-eur-inkl-versand-2901802",
-   "guid": "https://www.mydealz.de/deals/ibood-007-first-light-legacy-edition-inkl-golden-gun-nachbildung-xbox-series-x-pc-englisch-fur-10495-eur-inkl-versand-2901802",
-   "published": "2026-12-26T00:47:45+01:00",
-   "currency": "EUR",
-   "price": 104.95,
-   "original": 249.99,
-   "heat": 219,
-   "merchant": "iBOOD",
-   "category": "Gaming",
-   "summary": "104,95€ - iBOOD Nur heute (26.12.) gibt es bei iBOOD die 007 First Light Legacy Edition für 99,00 € zzgl. 5,95 € Versand = 104,95 € Gesamtpreis. Preisvergleich:<br /...",
-   "kind": "pepper",
-   "next_best": 249.99,
+   "source": "Slickdeals 首页",
+   "region": "US",
+   "title": "iBUYPOWER Slate Desktop: Ryzen 9 9900X3D, RX 9070 GRE, 32GB DDR5, 1TB SSD $2000 + Free S&H",
+   "link": "https://slickdeals.net/f/20586429-ibuypower-slate-gaming-desktop-pc-ryzen-9-9900x3d-rx-9070-gre-12gb-32gb-ddr5-1tb-ssd-1999-99",
+   "guid": "thread-20586429",
+   "published": "2026-12-26T03:34:19+00:00",
+   "currency": "USD",
+   "price": 2000.0,
+   "original": null,
+   "heat": 234,
+   "merchant": "",
+   "category": "Frontpage Deals",
+   "summary": "Available at: * Best Buy [bestbuy.com] * Best Buy via eBay [ebay.com] https://www.bestbuy.com/product/i...J3R75JYQ6W",
+   "kind": "slickdeals",
+   "next_best": null,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
    "section": "electronics",
-   "score": 787.5548533555556,
+   "score": 232.1122812972222,
    "tags": [],
-   "discount": 58
-  },
-  {
-   "source": "Mydealz 最新",
-   "region": "DE",
-   "title": "The North Face Range Daunenjacke Herren Khaki für 103,60 € inkl. Versand – S, M, XL, fast ausverkauft",
-   "link": "https://www.mydealz.de/deals/the-north-face-range-daunenjacke-herren-khaki-fur-10360-eur-inkl-versand-s-m-xl-fast-ausverkauft-2901822",
-   "guid": "https://www.mydealz.de/deals/the-north-face-range-daunenjacke-herren-khaki-fur-10360-eur-inkl-versand-s-m-xl-fast-ausverkauft-2901822",
-   "published": "2026-12-26T01:05:24+01:00",
-   "currency": "EUR",
-   "price": 103.6,
-   "original": 329.95,
-   "heat": 15,
-   "merchant": "ABOUT YOU",
-   "category": "Sport & Outdoor",
-   "summary": "103,60€ - ABOUT YOU Bei ABOUT YOU gibt es die **Range Daunenjacke von The North Face für Herren in Khaki** aktuell für **103,60 € inklusive Versand**. Es handelt sich um eine wintertaugliche Outdoor- bzw. Daunenjacke, Modell NF0A8D2B2-1L1, verkauft über den ABOUT-YOU-Marketplace-Händler OUTLET. Zum Vergleich: Das nächstbeste seriöse Angebot für dasselbe Modell liegt laut idealo bei 43einhalb bei *",
-   "kind": "pepper",
-   "next_best": 329.95,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "watch",
-   "score": 680.0256824555555,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": 69
+   "discount": null
   }
  ]
 }
