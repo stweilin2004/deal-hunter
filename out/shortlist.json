@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:51:32.275810+00:00",
+ "generated_at": "2026-12-26T08:02:20.512272+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -7,5 +7,30 @@
   "GBP": 8.532573640077402
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "[Via app] Smartphone 6.99\" Redmi Note 17 5G - 6/256 Go, 120Hz, Batterie 7700mAh, Charge 45W + REDMI Buds 6 Play Blanc (Via 50€ d'ODR)",
+   "link": "https://www.dealabs.com/bons-plans/via-app-smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-redmi-buds-6-play-blanc-via-50eur-dodr-3493046",
+   "guid": "https://www.dealabs.com/bons-plans/via-app-smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-redmi-buds-6-play-blanc-via-50eur-dodr-3493046",
+   "published": "2026-12-26T00:48:49+01:00",
+   "currency": "EUR",
+   "price": 219.0,
+   "original": null,
+   "heat": 227,
+   "merchant": "Xiaomi",
+   "category": "High-Tech",
+   "summary": "219€ - Xiaomi Lien ODR https://offre-xiaomi.com/platform/rn17/fr-FR À propos de ce...",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 186.87386225972222,
+   "tags": [],
+   "discount": null
+  }
+ ]
 }
