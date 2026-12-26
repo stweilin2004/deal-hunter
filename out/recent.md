@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-26 19:45
+# 捡漏雷达（最近 12 小时） · 2026-12-26 21:45
 
-扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 40 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 1. **M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect**  
@@ -19,6 +19,9 @@
    https://www.dealabs.com/bons-plans/40-de-reduction-sur-une-selection-de-vetements-et-accessoires-the-north-face-plus-de-200-references-3493289
 
 ## 💻 高价值电子产品（社区高热度）
+1. **[Amazon] 27"-Gaming-Monitor - KOORUI G2741L – Dual-Mode 4K 160 Hz / FHD 320 Hz, Fast IPS, HDR400**  
+   价格：€174.15（≈¥1,244），别家最低 €392.79，便宜 56% · 商家：Amazon · 热度：206° · AT · Preisjäger 热门 · 11 小时前   
+   https://www.preisjaeger.at/deals/amazon-27-gaming-monitor-koorui-g2741l-dual-mode-4k-160-hz-fhd-320-hz-fast-ips-hdr400-374935
 1. **Minisforum UM880 Plus Mini PC 229€ - AMD Ryzen 7 8845HS, Barebone (2x DDR5, 2x M.2), Radeon 780M, OCuLink, USB4, 2,5G LAN - refurbished**  
    价格：€229（≈¥1,636） · 商家：Minisforum EU · 热度：384° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/minisforum-um880-plus-mini-pc-229eur-amd-ryzen-7-8845hs-barebone-2x-ddr5-2x-m2-radeon-780m-oculink-usb4-25g-lan-refurbished-2902052
@@ -34,9 +37,6 @@
 1. **[Via App] Smartphone 6.83" Redmi Note 17 Pro 5G - 8/512 Go + Xiaomi Power Bank 10000mah (Câble intégré) (Via 70€ d'ODR)**  
    价格：€294（≈¥2,100） · 商家：Xiaomi · 热度：203° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/via-app-smartphone-683-redmi-note-17-pro-5g-8512-go-xiaomi-power-bank-10000mah-225w-lite-via-70eur-dodr-3493049
-1. **[Via app] Smartphone 6.99" Redmi Note 17 5G - 6/256 Go, 120Hz, Batterie 7700mAh, Charge 45W + REDMI Buds 6 Play Blanc (Via 50€ d'ODR)**  
-   价格：€219（≈¥1,564） · 商家：Xiaomi · 热度：227° · FR · Dealabs 热门 · 8 小时前   
-   https://www.dealabs.com/bons-plans/via-app-smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-redmi-buds-6-play-blanc-via-50eur-dodr-3493046
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **8 Tage Türkei entdecken : Pamukkale, Antalya, Alanya, Myra & Kemer inkl. Flüge, Transfers und Halbpension ab 278€ p.P.**  
@@ -72,6 +72,9 @@
 1. **THAILAND’S HIGH SEASON ☀️ 🌴  Full-service flights from many European cities to Bangkok from €538**  
    价格：€538（≈¥3,843） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/
+1. **HIGH SEASON 🏝️ 🐠 Cheap British Airways flights from London to mega exotic St. Kitts and Nevis for £449**  
+   价格：€449（≈¥3,207） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-st-kitts-and-nevis-p449/
 1. **GREAT DEAL 🤩 Cheap full-service flights from London to New Zealand from £521**  
    价格：€521（≈¥3,722） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-new-zealand-p521/
@@ -105,6 +108,9 @@
 1. **Non-stop flights from Amsterdam to Nova Scotia, Canada for €436**  
    价格：€436（≈¥3,114） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423-2/
+1. **PRICE DROP 💥 Cheap High Season flights from Brussels & Munich to Cancun, Mexico 🌊 for €486**  
+   价格：€486（≈¥3,472） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-munich-to-cancun-e486/
 1. **HIGH SEASON 😎  Full-service flights from Budapest to South East Asia from €586**  
    价格：€586（≈¥4,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e586/
@@ -114,15 +120,15 @@
 1. **Cheap full-service flights from Vienna to Bangkok, Thailand from €478**  
    价格：€478（≈¥3,414） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/
+1. **Delta: San Francisco – Cozumel, Mexico. $380 (Basic Economy) / $500 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$380（≈¥2,538） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/26/delta-san-francisco-cozumel-mexico-380-basic-economy-500-regular-economy-roundtrip-including-all-taxes/
 1. **🥐 Parisian Getaway  🇫🇷 Well-rated Hôtel Du Mont Dore for €69/double**  
    价格：€69（≈¥493） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-paris-e69/
 1. **Scandinavian Airlines: Los Angeles – Vilnius, Lithuania. $670 (Basic Economy) / $770 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$670（≈¥4,475） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-los-angeles-vilnius-lithuania-670-basic-economy-770-regular-economy-roundtrip-including-all-taxes/
-1. **Korean Air: Dallas – Beijing, China. $907. Roundtrip, including all Taxes**  
-   价格：$907（≈¥6,058） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/26/korean-air-dallas-beijing-china-907-roundtrip-including-all-taxes-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
