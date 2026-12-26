@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-25 23:43
+# 捡漏雷达（最近 12 小时） · 2026-12-26 02:05
 
-扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 32 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 1. **Preisfehler Aral Leipziger Straße Ultimate zum Preis E5**  
@@ -8,14 +8,17 @@
    https://www.mydealz.de/deals/preisfehler-aral-leipziger-strasse-ultimate-zum-preis-e5-2901810
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **The North Face Lhotse LT Insulated Jacke Herren in Khaki (Gr. XS–2XL, wattiert, WindWall) für 69,99 € inkl. Versand [ASOS]**  
-   价格：€69.99（≈¥500），别家最低 €111.89，便宜 37% · 商家：ASOS · 热度：34° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/the-north-face-lhotse-lt-insulated-jacke-herren-in-khaki-gr-xs-2xl-wattiert-windwall-fur-6999-eur-inkl-versand-asos-2901597
+1. **The North Face Range Daunenjacke Herren Khaki für 103,60 € inkl. Versand – S, M, XL, fast ausverkauft**  
+   价格：€103.60（≈¥740），别家最低 €329.95，便宜 69% · 商家：ABOUT YOU · 热度：15° · DE · Mydealz 最新 · 2 小时前 The North Face 羽绒  
+   https://www.mydealz.de/deals/the-north-face-range-daunenjacke-herren-khaki-fur-10360-eur-inkl-versand-s-m-xl-fast-ausverkauft-2901822
 
 ## 💻 高价值电子产品（社区高热度）
 1. **PC Portable 14" Samsung Galaxy Book 6 - Intel Core 5 315, RAM 8 Go, SSD 256 Go, LDC, Windows 11 (Via 100€ d'ODR)**  
    价格：€414.99（≈¥2,964），别家最低 €849.99，便宜 51% · 商家：Boulanger · 热度：311° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/ordinateur-portable-samsung-galaxy-book-6-14-intel-core-5-315-8-go-ram-ssd-256-go-via-odr-3492860
+1. **[iBOOD] 007 First Light Legacy Edition inkl. Golden-Gun-Nachbildung (Xbox Series X / PC, Englisch) für 104,95 € inkl. Versand**  
+   价格：€104.95（≈¥750），别家最低 €249.99，便宜 58% · 商家：iBOOD · 热度：219° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/ibood-007-first-light-legacy-edition-inkl-golden-gun-nachbildung-xbox-series-x-pc-englisch-fur-10495-eur-inkl-versand-2901802
 1. **48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H**  
    价格：$195（≈¥1,302） · 商家：Amazon [amazon.com] · 热度：402° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20567823-amazfit-t-rex-3-48mm-rugged-smartwatch-w-dual-band-gps-amoled-display-onyx-black-194-93-free-shipping
@@ -25,12 +28,6 @@
 1. **OPPO Find X10 256 GB Titanium**  
    价格：€899.25（≈¥6,424），别家最低 €1,119，便宜 20% · 商家：MediaMarkt · 热度：312° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/oppo-find-x10-256-gb-titanium-2865610
-1. **100 000 crédits offert pour les Abonnés Mac, Windows & CLI (Dématérialisé)**  
-   价格：€1,000（≈¥7,143） · 商家：Perplexity · 热度：298° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/100000-credits-gratuits-pour-les-abonnes-mac-windows-et-cli-jusquau-2-janvier-3492809
-1. **Carte graphique XFX Radeon RX 9070 XT Swift - 16 Go**  
-   价格：€979（≈¥6,993） · 商家：Alternate · 热度：270° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/xfx-radeon-rx-9070-xt-swift-carte-graphique-16go-3492759
 1. **Opel Frontera Hybrid GS|145PS|Automatik|7 Sitzer|verschiedene Farben|Rückfahrkamera|Winterpaket|Navi|Klimaautomatik|dt. Fahrzeuge(05/26)**  
    价格：€21,490（≈¥153,510） · 商家：Automobile Koch · 热度：261° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/opel-frontera-hybrid-gs145psautomatik7-sitzerverschiedene-farbenruckfahrkamerawinterpaketnaviklimaautomatikdt-fahrzeuge0526-2901658
@@ -40,17 +37,11 @@
 1. **MediaMarkt online/offline: Google Pixel 11 & Pixel Buds 2a & Trade In Bonus für 649€**  
    价格：€649（≈¥4,636），别家最低 €808.88，便宜 20% · 商家：MediaMarkt · 热度：235° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/mediamarkt-onlineoffline-google-pixel-11-pixel-buds-2a-trade-in-bonus-fur-649eur-2901681
-1. **CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU $945 + Free Ship to Store**  
-   价格：$945（≈¥6,312） · 商家：- · 热度：213° · US · Slickdeals 首页 · 5 小时前   
-   https://slickdeals.net/f/20586399-cyberpowerpc-gaming-desktop-ryzen-7-8700f-16gb-ddr5-1tb-ssd-rx-7700-16gb-gpu-945-free-ship-to-store
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Prag: 5* Hilton Hotel Atrium (inkl. Frühstück, Wellness, Pool & SPA) für 2 Personen ab 67€ ( 33,50€ pro Person) / z.B im Januar**  
    价格：€66（≈¥471） · 商家：Trivago · 热度：472° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/prag-5-hilton-hotel-atrium-inkl-fruhstuck-wellness-pool-spa-fur-2-personen-ab-67eur-3350eur-pro-person-zb-im-januar-2897588
-1. **7 Tage Mittelmeer Kreuzfahrt inkl. VP. ab 337€ p.P. – Barcelona bis Valencia, u.a. Marseille, Florenz & Rom**  
-   价格：€674（≈¥4,815） · 商家：Seereisedienst · 热度：433° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/7-tage-mittelmeer-kreuzfahrt-inkl-vp-ab-337eur-pp-barcelona-bis-valencia-ua-marseille-florenz-rom-2894381
 1. **American: Dallas – Seoul, South Korea. $941 (Basic Economy) / $1,161 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$941（≈¥6,285） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/25/american-dallas-seoul-south-korea-941-basic-economy-1161-regular-economy-roundtrip-including-all-taxes/
@@ -84,9 +75,6 @@
 1. **PRICE DROP ❤️‍🔥 Full-service flights from Madrid & Zurich to exotic Seychelles 🏝️ from €486**  
    价格：€486（≈¥3,472） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seychelles-e486/
-1. **☀️🍹 Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return**  
-   价格：€593（≈¥4,236） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/
 1. **Delta: Washington D.C. – Nairobi, Kenya. $885. Roundtrip, including all Taxes**  
    价格：$885（≈¥5,911） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/delta-washington-d-c-nairobi-kenya-885-roundtrip-including-all-taxes/
@@ -99,9 +87,6 @@
 1. **Air Canada: San Francisco – Shanghai, China. $785 (Basic Economy) / $845 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$785（≈¥5,243） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/25/air-canada-san-francisco-shanghai-china-785-basic-economy-845-regular-economy-roundtrip-including-all-taxes/
-1. **🐪🏝️ Pyramids & tropical paradise in one trip! Egypt & Maldives with LOT and Emirates from Warsaw for €591**  
-   价格：€591（≈¥4,222） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/egypt-maldives-from-warsaw/
 1. **Air Canada: Philadelphia – Seoul, South Korea. $913. Roundtrip, including all Taxes**  
    价格：$913（≈¥6,098） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/25/air-canada-philadelphia-seoul-south-korea-913-roundtrip-including-all-taxes/
@@ -111,9 +96,6 @@
 1. **Scandinavian Airlines: Seattle – Stockholm, Sweden. $530 (Basic Economy) / $630 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$530（≈¥3,540） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/25/scandinavian-airlines-seattle-stockholm-sweden-530-basic-economy-630-regular-economy-roundtrip-including-all-taxes/
-1. **Cheap direct flights from Vienna to Toronto, Canada 🍁 for €487**  
-   价格：€487（≈¥3,479） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/
 1. **Caribbean sunshine awaits! 🇧🇧 Non-stop flights from several UK cities to beautiful Barbados from £410 return**  
    价格：€410（≈¥2,929） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p410/
