@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-26 21:45
+# 捡漏雷达（最近 12 小时） · 2026-12-26 23:42
 
-扫描 10/10 个来源，301 条 → 新的值得看 40 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 1. **M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect**  
@@ -42,15 +42,15 @@
 1. **8 Tage Türkei entdecken : Pamukkale, Antalya, Alanya, Myra & Kemer inkl. Flüge, Transfers und Halbpension ab 278€ p.P.**  
    价格：€556（≈¥3,972） · 商家：ALDI Reisen · 热度：352° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/8-tage-turkei-entdecken-pamukkale-antalya-alanya-myra-kemer-inkl-fluge-transfers-und-halbpension-ab-289eur-pp-2898632
+1. **Sélection de Vols Ryanair dès 14,99€ vers Dublin, Londres, Porto, Marrakech… pour un voyage entre le 01/01/27 et le 31/12/27**  
+   价格：€14.99（≈¥107） · 商家：Ryanair · 热度：352° · FR · Dealabs 热门 · 3 小时前   
+   https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416
 1. **Scandinavian Airlines: Chicago – Trondheim, Norway. $518 (Basic Economy) / $618 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$518（≈¥3,460） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-chicago-trondheim-norway-518-basic-economy-618-regular-economy-roundtrip-including-all-taxes/
 1. **Scandinavian Airlines: Los Angeles – Riga, Latvia. $670 (Basic Economy) / $770 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$670（≈¥4,475） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-los-angeles-riga-latvia-670-basic-economy-770-regular-economy-roundtrip-including-all-taxes/
-1. **Ryanair Mega Sale 2027 💥20 millions seats to many destinations for €15 one-way**  
-   价格：€15（≈¥107） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/
 1. **Delta: Miami – Dubai, United Arab Emirates. $749. Roundtrip, including all Taxes**  
    价格：$749（≈¥5,003） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/26/delta-miami-dubai-united-arab-emirates-749-roundtrip-including-all-taxes/
@@ -81,9 +81,6 @@
 1. **Bali’s best season 😎 🌴 B&B stay at beautiful and upscale 4* hotel in Ubud for €30/double**  
    价格：€30（≈¥214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-ubud-bali-e30/
-1. **Discover Vietnam 🤩 🇻🇳  Flights from Prague to Hanoi for €559**  
-   价格：€559（≈¥3,993） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/
 1. **Qatar Airways: Washington D.C. – Salalah, Oman. $783. Roundtrip, including all Taxes**  
    价格：$783（≈¥5,230） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/26/qatar-airways-washington-d-c-salalah-oman-783-roundtrip-including-all-taxes/
@@ -117,9 +114,6 @@
 1. **High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496**  
    价格：€496（≈¥3,543） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/
-1. **Cheap full-service flights from Vienna to Bangkok, Thailand from €478**  
-   价格：€478（≈¥3,414） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/
 1. **Delta: San Francisco – Cozumel, Mexico. $380 (Basic Economy) / $500 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$380（≈¥2,538） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/26/delta-san-francisco-cozumel-mexico-380-basic-economy-500-regular-economy-roundtrip-including-all-taxes/
@@ -129,6 +123,9 @@
 1. **Scandinavian Airlines: Los Angeles – Vilnius, Lithuania. $670 (Basic Economy) / $770 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$670（≈¥4,475） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/26/scandinavian-airlines-los-angeles-vilnius-lithuania-670-basic-economy-770-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: Dallas – Beijing, China. $907. Roundtrip, including all Taxes**  
+   价格：$907（≈¥6,058） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/26/korean-air-dallas-beijing-china-907-roundtrip-including-all-taxes-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
