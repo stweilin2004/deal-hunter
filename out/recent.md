@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-26 08:02
+# 捡漏雷达（最近 12 小时） · 2026-12-26 09:49
 
 扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
@@ -27,15 +27,15 @@
    https://www.dealabs.com/bons-plans/via-app-smartphone-699-redmi-note-17-5g-6256-go-120hz-batterie-7700mah-charge-45w-redmi-buds-6-play-blanc-via-50eur-dodr-3493046
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **✨ Five-star luxury in Dubai! Upscale stay at a prestigious Mövenpick hotel with a rooftop bar & pool for €66/double**  
-   价格：€66（≈¥471） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/
-1. **🏝️🦁 From tropical paradise to African safaris! Seychelles + South Africa in one unforgettable trip from Milan from €810 with Etihad**  
-   价格：€810（≈¥5,786） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/seychelles-and-africa-in-one-trip/
-1. **American: San Francisco – Key West, Florida (and vice versa). $360 (Basic Economy) / $490 (Regular Economy). Roundtrip, including all Taxes.**  
-   价格：$360（≈¥2,404） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
-   https://www.theflightdeal.com/2026/12/25/american-san-francisco-key-west-florida-and-vice-versa-360-basic-economy-490-regular-economy-roundtrip-including-all-taxes/
+1. **Ryanair Mega Sale 2027 💥20 millions seats to many destinations for €15 one-way**  
+   价格：€15（≈¥107） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/
+1. **Discover Vietnam 🤩 🇻🇳  Flights from Prague to Hanoi for €559**  
+   价格：€559（≈¥3,993） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/
+1. **Cheap full-service flights from Vienna to Bangkok, Thailand from €478**  
+   价格：€478（≈¥3,414） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
