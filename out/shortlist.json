@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:56:58.212529+00:00",
+ "generated_at": "2026-12-26T05:51:32.275810+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -7,30 +7,5 @@
   "GBP": 8.532573640077402
  },
  "errors": [],
- "deals": [
-  {
-   "source": "Slickdeals 首页",
-   "region": "US",
-   "title": "iBUYPOWER Slate Desktop: Ryzen 9 9900X3D, RX 9070 GRE, 32GB DDR5, 1TB SSD $2000 + Free S&H",
-   "link": "https://slickdeals.net/f/20586429-ibuypower-slate-gaming-desktop-pc-ryzen-9-9900x3d-rx-9070-gre-12gb-32gb-ddr5-1tb-ssd-1999-99",
-   "guid": "thread-20586429",
-   "published": "2026-12-26T03:34:19+00:00",
-   "currency": "USD",
-   "price": 2000.0,
-   "original": null,
-   "heat": 234,
-   "merchant": "",
-   "category": "Frontpage Deals",
-   "summary": "Available at: * Best Buy [bestbuy.com] * Best Buy via eBay [ebay.com] https://www.bestbuy.com/product/i...J3R75JYQ6W",
-   "kind": "slickdeals",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 232.1122812972222,
-   "tags": [],
-   "discount": null
-  }
- ]
+ "deals": []
 }
