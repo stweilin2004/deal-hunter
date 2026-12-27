@@ -1,4 +1,4 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 19:47
+# 捡漏雷达（最近 12 小时） · 2026-12-27 21:44
 
 扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 2 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
@@ -9,17 +9,14 @@
 1. **25% Extra (Carhartt WIP, Birkenstock, Arc'teryx um.) - z.B. Adidas Adizero F50 • Asics Gel-SD-Lyte • BW Army Decon • Salomon XA Pro 3D**  
    价格：€60.21（≈¥430），别家最低 €122.50，便宜 51% · 商家：HHV · 热度：84° · DE · Mydealz 最新 · 1 小时前 始祖鸟 Arc'teryx  
    https://www.mydealz.de/deals/25-extra-carhartt-wip-birkenstock-arcteryx-um-zb-adidas-adizero-f50-asics-gel-sd-lyte-bw-army-decon-salomon-xa-pro-3d-2902573
-1. **[Membres] Sélection de vêtements et accessoires The North Face en promotion**  
-   价格：€49.99（≈¥357） · 商家：BlackStore · 热度：13° · FR · Dealabs 最新 · 1 小时前 The North Face 羽绒  
-   https://www.dealabs.com/bons-plans/selection-de-vetements-et-accessoires-the-north-face-en-promotion-3493569
-1. **Doudoune de randonnée homme The North Face Erebus Down - Pacific Teal/Tnf Black, Taille L**  
-   价格：€139.99（≈¥1,000） · 商家：Intersport · 热度：5° · FR · Dealabs 最新 · 2 小时前 The North Face 羽绒  
-   https://www.dealabs.com/bons-plans/doudoune-de-randonnee-homme-the-north-face-erebus-down-pacific-tealtnf-black-taille-l-3493586
 
 ## 💻 高价值电子产品（社区高热度）
 1. **Arcade1Up Outrun Supreme Home Arcade Machine - Instore Oldham**  
    价格：£239.96（≈¥2,047） · 商家：Costco · 热度：277° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/outrun-supreme-costco-instore-oldham-5075348
+1. **HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H**  
+   价格：$1,100（≈¥7,347） · 商家：- · 热度：234° · US · Slickdeals 首页 · 0 小时前   
+   https://slickdeals.net/f/20594691-hp-omnibook-x-flip-laptop-ryzen-ai-7-445-14-1200p-oled-120hz-24gb-ddr5-1tb-ssd-1100-free-s-h
 1. **Échiquier Électronique SenseRobot Mini - 19 niveaux d'IA, de 200 à 1700 Elo**  
    价格：€399（≈¥2,850） · 商家：JoyBuy · 热度：231° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/echiquier-electronique-senserobot-mini-19-niveaux-dia-de-200-a-1700-elo-3493585
@@ -58,6 +55,9 @@
 1. **Bavaria city break 🥨 🍻 Modern 4* Holiday Inn Munich – Leuchtenbergring by IHG for €65/double**  
    价格：€65（≈¥464） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e65-4/
+1. **BEST SEASON ☀️ 🌴 British Airways direct flights from London to exotic Mauritius for £570**  
+   价格：€570（≈¥4,072） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-mauritius-p570/
 1. **B&B stay at highly rated and sea view 4* hotel on the island Lombok, Indonesia 🌴 🌊 for €30/double**  
    价格：€30（≈¥214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e30/
@@ -91,6 +91,9 @@
 1. **Scandinavian Airlines: Seattle – Trondheim, Norway. $569 (Basic Economy) / $669 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$569（≈¥3,800） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-seattle-trondheim-norway-569-basic-economy-669-regular-economy-roundtrip-including-all-taxes/
+1. **Holiday in Phuket, Thailand for €652 p.p. 😎 ☀️ Flights from Vienna + 10-night stay at well-rated 4* hotel**  
+   价格：€652（≈¥4,657） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-vienna-e749/
 1. **Cheap full-service flights from Milan & London to Shanghai, China 🏮 from €446**  
    价格：€446（≈¥3,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-milan-london-to-shanghai-e446/
@@ -100,6 +103,9 @@
 1. **2-in-1 trip from Bucharest to Istanbul and Beijing, China for €506**  
    价格：€506（≈¥3,615） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/
+1. **Scandinavian Airlines: San Francisco – Warsaw, Poland. $720 (Basic Economy) / $820 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$720（≈¥4,809） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-san-francisco-warsaw-poland-720-basic-economy-820-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367**  
    价格：€367（≈¥2,622） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/
@@ -112,12 +118,6 @@
 1. **Cathay Pacific: Dallas – Hanoi, Vietnam. $901. Roundtrip, including all Taxes**  
    价格：$901（≈¥6,018） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/27/cathay-pacific-dallas-hanoi-vietnam-901-roundtrip-including-all-taxes/
-1. **Exotic escape 🏝️ Flights from many European cities to Zanzibar from €541**  
-   价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
-1. **GREAT DEAL 🤩 Cheap flights from Czechia & Spain to New York 🗽 from €335**  
-   价格：€335（≈¥2,393） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
