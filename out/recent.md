@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 17:42
+# 捡漏雷达（最近 12 小时） · 2026-12-27 19:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 2 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,9 +9,6 @@
 1. **25% Extra (Carhartt WIP, Birkenstock, Arc'teryx um.) - z.B. Adidas Adizero F50 • Asics Gel-SD-Lyte • BW Army Decon • Salomon XA Pro 3D**  
    价格：€60.21（≈¥430），别家最低 €122.50，便宜 51% · 商家：HHV · 热度：84° · DE · Mydealz 最新 · 1 小时前 始祖鸟 Arc'teryx  
    https://www.mydealz.de/deals/25-extra-carhartt-wip-birkenstock-arcteryx-um-zb-adidas-adizero-f50-asics-gel-sd-lyte-bw-army-decon-salomon-xa-pro-3d-2902573
-1. **Veste d'hiver homme The North Face Nuketo Synth Jacket stone slab/cumulus cloud (tailles XS au XXL)**  
-   价格：€82.95（≈¥593），别家最低 €149.95，便宜 45% · 商家：Zalando · 热度：12° · FR · Dealabs 最新 · 0 小时前 The North Face 羽绒  
-   https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-nuketo-synth-jacket-stone-slabcumulus-cloud-tailles-xs-au-xxl-3493578
 1. **[Membres] Sélection de vêtements et accessoires The North Face en promotion**  
    价格：€49.99（≈¥357） · 商家：BlackStore · 热度：13° · FR · Dealabs 最新 · 1 小时前 The North Face 羽绒  
    https://www.dealabs.com/bons-plans/selection-de-vetements-et-accessoires-the-north-face-en-promotion-3493569
@@ -23,12 +20,15 @@
 1. **Arcade1Up Outrun Supreme Home Arcade Machine - Instore Oldham**  
    价格：£239.96（≈¥2,047） · 商家：Costco · 热度：277° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/outrun-supreme-costco-instore-oldham-5075348
+1. **Échiquier Électronique SenseRobot Mini - 19 niveaux d'IA, de 200 à 1700 Elo**  
+   价格：€399（≈¥2,850） · 商家：JoyBuy · 热度：231° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/echiquier-electronique-senserobot-mini-19-niveaux-dia-de-200-a-1700-elo-3493585
 1. **Nintendo Switch 2 Console 2026 Update Model (Battery Replaceable)**  
    价格：£389.99（≈¥3,328） · 商家：Amazon · 热度：223° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/nintendo-switch-2-console-battery-replaceable-5075022
-1. **Reconditionné Casque Bose QuietComfort**  
-   价格：€134.95（≈¥964） · 商家：Bose · 热度：202° · FR · Dealabs 热门 · 8 小时前   
-   https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134
+1. **50% en bon d'achat sur le rayon jeux vidéos - Bapeaume (76)**  
+   价格：€90（≈¥643） · 商家：E.Leclerc · 热度：214° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/codes-promo/50-en-bon-dachat-sur-les-jeux-videos-3493812
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Flüge nach Australien (Sydney) ab 404€ Oneway & 675€ mit Rückflug | inkl 2x 23kg Gepäck | China Southern | Frankfurt | Mär, Mai, Jun**  
@@ -37,9 +37,18 @@
 1. **Rhodos: 7 Tage im 4* Kresten Palace Hotel inkl. Flug & Frühstück | DZ | 319€ p.P. Berlin | Apr**  
    价格：€638（≈¥4,557） · 商家：weloveholidays · 热度：382° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/rhodos-7-tage-im-4-kresten-palace-hotel-inkl-flug-fruhstuck-dz-319eur-pp-berlin-apr-2876478
+1. **Scandinavian Airlines: Los Angeles – Warsaw, Poland. $680 (Basic Economy) / $780 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$680（≈¥4,542） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-los-angeles-warsaw-poland-680-basic-economy-780-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: Fort Lauderdale – Guayaquil, Ecuador. $306 (Basic Economy) / $398 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$306（≈¥2,044） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/27/jetblue-fort-lauderdale-guayaquil-ecuador-306-basic-economy-398-regular-economy-roundtrip-including-all-taxes/
+1. **United: Portland – Palma de Mallorca, Spain. $734 (Basic Economy) / $974 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$734（≈¥4,902） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/27/united-portland-palma-de-mallorca-spain-734-basic-economy-974-regular-economy-roundtrip-including-all-taxes/
+1. **United: Phoenix – Palma de Mallorca, Spain. $734 (Basic Economy) / $974 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$734（≈¥4,902） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/27/united-phoenix-palma-de-mallorca-spain-734-basic-economy-974-regular-economy-roundtrip-including-all-taxes/
 1. **Korean Air: New York – Kuala Lumpur, Malaysia. $868. Roundtrip, including all Taxes**  
    价格：$868（≈¥5,797） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/27/korean-air-new-york-kuala-lumpur-malaysia-868-roundtrip-including-all-taxes/
@@ -52,6 +61,9 @@
 1. **B&B stay at highly rated and sea view 4* hotel on the island Lombok, Indonesia 🌴 🌊 for €30/double**  
    价格：€30（≈¥214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e30/
+1. **Excellent High Season deal! ☀️ 🌴 Cheap full-service flights from Brussels to Thailand & Malaysia  from €441**  
+   价格：€441（≈¥3,150） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-malaysia-e441/
 1. **Etihad Airways flights from Warsaw to the Philippines 🏝️ for €577**  
    价格：€577（≈¥4,122） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/
@@ -64,21 +76,42 @@
 1. **Exotic escape 🏝️ Cheap flights from many European cities to Zanzibar from €541**  
    价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
+1. **Scandinavian Airlines: New York – Brussels, Belgium. $557 (Basic Economy) / $657 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$557（≈¥3,720） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-new-york-brussels-belgium-557-basic-economy-657-regular-economy-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: San Francisco – Brussels, Belgium. $723 (Basic Economy) / $823 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$723（≈¥4,829） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-san-francisco-brussels-belgium-723-basic-economy-823-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Philadelphia – Salt Lake City, Utah (and vice versa). $250 (Basic Economy) / $420 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$250（≈¥1,670） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/27/delta-philadelphia-salt-lake-city-utah-and-vice-versa-250-basic-economy-420-regular-economy-roundtrip-including-all-taxes/
 1. **Fantastic deal to Australia! 🐨 🦘  Cheap full-service flights from London to Melbourne & Sydney from £499**  
    价格：€499（≈¥3,565） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p499/
+1. **Scandinavian Airlines: Seattle – Trondheim, Norway. $569 (Basic Economy) / $669 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$569（≈¥3,800） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-seattle-trondheim-norway-569-basic-economy-669-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap full-service flights from Milan & London to Shanghai, China 🏮 from €446**  
    价格：€446（≈¥3,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-milan-london-to-shanghai-e446/
+1. **HIGH SEASON ☀️ 🌊 Cheap direct flights from Dublin to Cancun, Mexico for €533**  
+   价格：€533（≈¥3,807） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533-2/
 1. **2-in-1 trip from Bucharest to Istanbul and Beijing, China for €506**  
    价格：€506（≈¥3,615） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/
 1. **Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367**  
    价格：€367（≈¥2,622） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/
+1. **jetBlue: Los Angeles – Cartagena, Colombia.  $432 (Basic Economy) / $493 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$432（≈¥2,885） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/27/jetblue-los-angeles-cartagena-colombia-432-basic-economy-493-regular-economy-roundtrip-including-all-taxes/
 1. **Athens city break 💕 Well-rated and central 4* Brown Acropol Hotel with spa facilities ♨️ for €62/double**  
    价格：€62（≈¥443） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-athens-e62-2/
+1. **Cathay Pacific: Dallas – Hanoi, Vietnam. $901. Roundtrip, including all Taxes**  
+   价格：$901（≈¥6,018） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/27/cathay-pacific-dallas-hanoi-vietnam-901-roundtrip-including-all-taxes/
 1. **Exotic escape 🏝️ Flights from many European cities to Zanzibar from €541**  
    价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
