@@ -1,11 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 15:44
+# 捡漏雷达（最近 12 小时） · 2026-12-27 17:42
 
-扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
+1. **25% Extra (Carhartt WIP, Birkenstock, Arc'teryx um.) - z.B. Adidas Adizero F50 • Asics Gel-SD-Lyte • BW Army Decon • Salomon XA Pro 3D**  
+   价格：€60.21（≈¥430），别家最低 €122.50，便宜 51% · 商家：HHV · 热度：84° · DE · Mydealz 最新 · 1 小时前 始祖鸟 Arc'teryx  
+   https://www.mydealz.de/deals/25-extra-carhartt-wip-birkenstock-arcteryx-um-zb-adidas-adizero-f50-asics-gel-sd-lyte-bw-army-decon-salomon-xa-pro-3d-2902573
 1. **Veste d'hiver homme The North Face Nuketo Synth Jacket stone slab/cumulus cloud (tailles XS au XXL)**  
    价格：€82.95（≈¥593），别家最低 €149.95，便宜 45% · 商家：Zalando · 热度：12° · FR · Dealabs 最新 · 0 小时前 The North Face 羽绒  
    https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-nuketo-synth-jacket-stone-slabcumulus-cloud-tailles-xs-au-xxl-3493578
@@ -15,9 +18,6 @@
 1. **Doudoune de randonnée homme The North Face Erebus Down - Pacific Teal/Tnf Black, Taille L**  
    价格：€139.99（≈¥1,000） · 商家：Intersport · 热度：5° · FR · Dealabs 最新 · 2 小时前 The North Face 羽绒  
    https://www.dealabs.com/bons-plans/doudoune-de-randonnee-homme-the-north-face-erebus-down-pacific-tealtnf-black-taille-l-3493586
-1. **Sélection Outlet - Vestes et parkas (The North Face)**  
-   价格：€162（≈¥1,157） · 商家：The North Face · 热度：4° · FR · Dealabs 最新 · 2 小时前 The North Face 羽绒  
-   https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562
 
 ## 💻 高价值电子产品（社区高热度）
 1. **Arcade1Up Outrun Supreme Home Arcade Machine - Instore Oldham**  
@@ -37,18 +37,36 @@
 1. **Rhodos: 7 Tage im 4* Kresten Palace Hotel inkl. Flug & Frühstück | DZ | 319€ p.P. Berlin | Apr**  
    价格：€638（≈¥4,557） · 商家：weloveholidays · 热度：382° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/rhodos-7-tage-im-4-kresten-palace-hotel-inkl-flug-fruhstuck-dz-319eur-pp-berlin-apr-2876478
+1. **jetBlue: Fort Lauderdale – Guayaquil, Ecuador. $306 (Basic Economy) / $398 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$306（≈¥2,044） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/27/jetblue-fort-lauderdale-guayaquil-ecuador-306-basic-economy-398-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: New York – Kuala Lumpur, Malaysia. $868. Roundtrip, including all Taxes**  
+   价格：$868（≈¥5,797） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/27/korean-air-new-york-kuala-lumpur-malaysia-868-roundtrip-including-all-taxes/
+1. **Delta: Boston – San Diego (and vice versa). $178 (Basic Economy) / $288 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$178（≈¥1,189） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/27/delta-boston-san-diego-and-vice-versa-178-basic-economy-288-regular-economy-roundtrip-including-all-taxes/
+1. **Bavaria city break 🥨 🍻 Modern 4* Holiday Inn Munich – Leuchtenbergring by IHG for €65/double**  
+   价格：€65（≈¥464） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e65-4/
 1. **B&B stay at highly rated and sea view 4* hotel on the island Lombok, Indonesia 🌴 🌊 for €30/double**  
    价格：€30（≈¥214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e30/
 1. **Etihad Airways flights from Warsaw to the Philippines 🏝️ for €577**  
    价格：€577（≈¥4,122） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/
+1. **Qatar Airways: Washington D.C. – Bengaluru, India. $901. Roundtrip, including all Taxes**  
+   价格：$901（≈¥6,018） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/27/qatar-airways-washington-d-c-bengaluru-india-901-roundtrip-including-all-taxes/
 1. **Cheap flights from Czechia & Spain to New York 🗽 from €363**  
    价格：€363（≈¥2,593） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/
 1. **Exotic escape 🏝️ Cheap flights from many European cities to Zanzibar from €541**  
    价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
+1. **Fantastic deal to Australia! 🐨 🦘  Cheap full-service flights from London to Melbourne & Sydney from £499**  
+   价格：€499（≈¥3,565） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p499/
 1. **Cheap full-service flights from Milan & London to Shanghai, China 🏮 from €446**  
    价格：€446（≈¥3,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-milan-london-to-shanghai-e446/
