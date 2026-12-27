@@ -1,16 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 02:05
+# 捡漏雷达（最近 12 小时） · 2026-12-27 04:00
 
-扫描 10/10 个来源，301 条 → 新的值得看 33 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
-1. **M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect**  
-   价格：£12（≈¥102），原价 £26，便宜 54% · 商家：Marks &amp; Spencer · 热度：37° · UK · HotUKDeals 最新 · 1 小时前 疑似价格错误 -54%  
-   https://www.hotukdeals.com/deals/ms-kids-leather-freshfeet-school-shoes-black-lace-up-with-side-zip-sizes-25-to-9-large-free-click-collect-5074770
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **The North Face Antora Jacket, Stone - Sizes S to XL - Free C&C**  
-   价格：£57（≈¥486） · 商家：John Lewis &amp; Partners · 热度：191° · UK · HotUKDeals 热门 · 2 小时前 The North Face 羽绒  
-   https://www.hotukdeals.com/deals/the-north-face-antora-jacket-stone-sizes-s-to-xl-free-cc-5074414
+1. **Sélection Outlet - Vestes et parkas (The North Face)**  
+   价格：€162（≈¥1,157） · 商家：The North Face · 热度：4° · FR · Dealabs 最新 · 2 小时前 The North Face 羽绒  
+   https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562
 
 ## 💻 高价值电子产品（社区高热度）
 1. **[Amazon] 27"-Gaming-Monitor - KOORUI G2741L – Dual-Mode 4K 160 Hz / FHD 320 Hz, Fast IPS, HDR400**  
@@ -19,18 +17,12 @@
 1. **Bissell SpotClean Pet Pro Plus Waschsauger**  
    价格：€100.83（≈¥720），别家最低 €171.46，便宜 41% · 商家：Enzinger · 热度：202° · AT · Preisjäger 热门 · 10 小时前   
    https://www.preisjaeger.at/deals/bissell-spotclean-pet-pro-plus-waschsauger-374944
-1. **Minisforum MS-01 Mini-PC Barebone ab 289€ - Intel i5-12600H bis i9-13900H, 2x 10G SFP+, 2x 2,5G, PCIe 4.0, 3x M.2 - refurbished Home-Server**  
-   价格：€289（≈¥2,064） · 商家：Minisforum EU · 热度：299° · DE · Mydealz 热门 · 2 小时前   
-   https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087
 1. **Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 48GB RAM, 1TB SSD $2800 + Free Pickup**  
    价格：$2,800（≈¥18,701） · 商家：- · 热度：273° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20590635-select-micro-center-stores-apple-mac-studio-desktop-m5-max-48gb-ram-1tb-ssd-2800-free-pickup
 1. **Lenovo IdeaPad Slim 3i Laptop: Intel N355, 15.6" FHD, 8GB DDR5, 128GB UFS $300 + Free S&H**  
    价格：$300（≈¥2,004） · 商家：Best Buy · 热度：216° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20590962-299-99-lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-processor-n355-8gb-ram-128gb-ssd-arctic-grey
-1. **[Via App] Smartphone 6.83" Redmi Note 17 Pro 5G - 8/512 Go + Xiaomi Power Bank 10000mah (Câble intégré) (Via 70€ d'ODR)**  
-   价格：€294（≈¥2,100） · 商家：Xiaomi · 热度：203° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/via-app-smartphone-683-redmi-note-17-pro-5g-8512-go-xiaomi-power-bank-10000mah-225w-lite-via-70eur-dodr-3493049
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Sélection de Vols Ryanair dès 14,99€ vers Dublin, Londres, Porto, Marrakech… pour un voyage entre le 01/01/27 et le 31/12/27**  
@@ -66,9 +58,6 @@
 1. **GREAT DEAL 🤩 Cheap full-service flights from London to New Zealand from £521**  
    价格：€521（≈¥3,722） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-new-zealand-p521/
-1. **Bali’s best season 😎 🌴 B&B stay at beautiful and upscale 4* hotel in Ubud for €30/double**  
-   价格：€30（≈¥214） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-ubud-bali-e30/
 1. **Qatar Airways: Washington D.C. – Salalah, Oman. $783. Roundtrip, including all Taxes**  
    价格：$783（≈¥5,230） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/26/qatar-airways-washington-d-c-salalah-oman-783-roundtrip-including-all-taxes/
@@ -93,9 +82,6 @@
 1. **HIGH SEASON 😎  Full-service flights from Budapest to South East Asia from €586**  
    价格：€586（≈¥4,186） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e586/
-1. **High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496**  
-   价格：€496（≈¥3,543） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/
 1. **Delta: San Francisco – Cozumel, Mexico. $380 (Basic Economy) / $500 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$380（≈¥2,538） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/26/delta-san-francisco-cozumel-mexico-380-basic-economy-500-regular-economy-roundtrip-including-all-taxes/

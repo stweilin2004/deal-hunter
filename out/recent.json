@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:05:28.571383+00:00",
+ "generated_at": "2026-12-27T03:59:59.966816+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1433,
@@ -9,44 +9,6 @@
  },
  "errors": [],
  "deals": [
-  {
-   "source": "HotUKDeals 最新",
-   "region": "UK",
-   "title": "M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect",
-   "link": "https://www.hotukdeals.com/deals/ms-kids-leather-freshfeet-school-shoes-black-lace-up-with-side-zip-sizes-25-to-9-large-free-click-collect-5074770",
-   "guid": "https://www.hotukdeals.com/deals/ms-kids-leather-freshfeet-school-shoes-black-lace-up-with-side-zip-sizes-25-to-9-large-free-click-collect-5074770",
-   "published": "2026-12-26T15:00:50+00:00",
-   "currency": "GBP",
-   "price": 12.0,
-   "original": 26.0,
-   "heat": 37,
-   "merchant": "Marks &amp; Spencer",
-   "category": "Fashion & Accessories",
-   "summary": "£12 - Marks & Spencer Was £26 Leather school shoes for £12, and they zip up at the side. No more shouting about laces at 8.15 in the morning! M&S: kids' leather school shoes with side zip → £12 (was £26) Clarks: Urban Solo Older, black leather → £15 (was £4 8) John Lewis: Start-Rite Glitch leather lace ups → £60 to £65 johnlewis The school run hall of shame How long does a pair of school shoes las",
-   "kind": "pepper",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "error",
-   "score": 1754.667361193576,
-   "tags": [
-    "疑似价格错误",
-    "-54%"
-   ],
-   "discount": 54,
-   "line": {
-    "title": "M&S Kids' Leather Freshfeet School Shoes, Black, Lace Up with Side Zip (Sizes 2.5 to 9 Large) - Free Click & Collect",
-    "price": "£12（≈¥102），原价 £26，便宜 54%",
-    "merchant": "Marks &amp; Spencer",
-    "heat": "37°",
-    "where": "UK · HotUKDeals 最新",
-    "age": "1 小时前",
-    "tags": "疑似价格错误 -54%",
-    "link": "https://www.hotukdeals.com/deals/ms-kids-leather-freshfeet-school-shoes-black-lace-up-with-side-zip-sizes-25-to-9-large-free-click-collect-5074770"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
-  },
   {
    "source": "Preisjäger 热门",
    "region": "AT",
@@ -118,41 +80,6 @@
    "first_seen": "2026-12-27T02:05:28.571383+00:00"
   },
   {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "Minisforum MS-01 Mini-PC Barebone ab 289€ - Intel i5-12600H bis i9-13900H, 2x 10G SFP+, 2x 2,5G, PCIe 4.0, 3x M.2 - refurbished Home-Server",
-   "link": "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087",
-   "guid": "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087",
-   "published": "2026-12-26T15:04:36+01:00",
-   "currency": "EUR",
-   "price": 289.0,
-   "original": null,
-   "heat": 299,
-   "merchant": "Minisforum EU",
-   "category": "Elektronik",
-   "summary": "289€ - Minisforum EU Im EU-Shop von Minisforum gibt es aktuell die refurbished MS-01 Mini-Workstation mit 2x 10G SFP+, 2x 2,5G LAN, PCIe-4.0-Slot und 3x M.2 NVMe...",
-   "kind": "pepper",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 291.6198434638889,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Minisforum MS-01 Mini-PC Barebone ab 289€ - Intel i5-12600H bis i9-13900H, 2x 10G SFP+, 2x 2,5G, PCIe 4.0, 3x M.2 - refurbished Home-Server",
-    "price": "€289（≈¥2,064）",
-    "merchant": "Minisforum EU",
-    "heat": "299°",
-    "where": "DE · Mydealz 热门",
-    "age": "2 小时前",
-    "tags": "",
-    "link": "https://www.mydealz.de/deals/minisforum-ms-01-workstation-ab-289eur-i5-12600h-i9-12900h-i9-13900h-barebone-2x-10g-sfp-2x-25g-pcie-40-3x-m2-refurbished-2902087"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
-  },
-  {
    "source": "Slickdeals 首页",
    "region": "US",
    "title": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 48GB RAM, 1TB SSD $2800 + Free Pickup",
@@ -221,41 +148,6 @@
     "link": "https://slickdeals.net/f/20590962-299-99-lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-processor-n355-8gb-ram-128gb-ssd-arctic-grey"
    },
    "first_seen": "2026-12-27T02:05:28.571383+00:00"
-  },
-  {
-   "source": "Dealabs 热门",
-   "region": "FR",
-   "title": "[Via App] Smartphone 6.83\" Redmi Note 17 Pro 5G - 8/512 Go + Xiaomi Power Bank 10000mah (Câble intégré) (Via 70€ d'ODR)",
-   "link": "https://www.dealabs.com/bons-plans/via-app-smartphone-683-redmi-note-17-pro-5g-8512-go-xiaomi-power-bank-10000mah-225w-lite-via-70eur-dodr-3493049",
-   "guid": "https://www.dealabs.com/bons-plans/via-app-smartphone-683-redmi-note-17-pro-5g-8512-go-xiaomi-power-bank-10000mah-225w-lite-via-70eur-dodr-3493049",
-   "published": "2026-12-26T13:51:38+01:00",
-   "currency": "EUR",
-   "price": 294.0,
-   "original": null,
-   "heat": 203,
-   "merchant": "Xiaomi",
-   "category": "High-Tech",
-   "summary": "294€ - Xiaomi Lien ODR https://offre-xiaomi.com/platform/rn17/fr-FR Détails du pro...",
-   "kind": "pepper",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 188.53929349999999,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "[Via App] Smartphone 6.83\" Redmi Note 17 Pro 5G - 8/512 Go + Xiaomi Power Bank 10000mah (Câble intégré) (Via 70€ d'ODR)",
-    "price": "€294（≈¥2,100）",
-    "merchant": "Xiaomi",
-    "heat": "203°",
-    "where": "FR · Dealabs 热门",
-    "age": "3 小时前",
-    "tags": "",
-    "link": "https://www.dealabs.com/bons-plans/via-app-smartphone-683-redmi-note-17-pro-5g-8512-go-xiaomi-power-bank-10000mah-225w-lite-via-70eur-dodr-3493049"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
   },
   {
    "source": "Dealabs 热门",
@@ -643,41 +535,6 @@
    "first_seen": "2026-12-26T19:45:25.423789+00:00"
   },
   {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "Bali’s best season 😎 🌴 B&B stay at beautiful and upscale 4* hotel in Ubud for €30/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-ubud-bali-e30/",
-   "guid": "https://www.fly4free.com/?p=787569",
-   "published": "2026-12-26T15:00:15+00:00",
-   "currency": "EUR",
-   "price": 30.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "This hotel is a good choice if you want Ubud for its greenery, calm atmosphere and cultural side rather than nightlife or beach clubs. It gives you a softer Bali rhythm: breakfast, pool time, spa treatments, temples, cafés, rice terraces and quiet evenings surrounded by tropical scenery.",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -3.7426546097222224,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Bali’s best season 😎 🌴 B&B stay at beautiful and upscale 4* hotel in Ubud for €30/double",
-    "price": "€30（≈¥214）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "1 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-ubud-bali-e30/"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
-  },
-  {
    "source": "The Flight Deal",
    "region": "US",
    "title": "Qatar Airways: Washington D.C. – Salalah, Oman. $783. Roundtrip, including all Taxes",
@@ -958,41 +815,6 @@
    "first_seen": "2026-12-26T19:45:25.423789+00:00"
   },
   {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/",
-   "guid": "https://www.fly4free.com/?p=787536",
-   "published": "2026-12-26T14:00:09+00:00",
-   "currency": "EUR",
-   "price": 496.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "Dreaming of sun-kissed beaches, vibrant street markets, and tropical adventures? Take advantage of this limited-time China Southern Airlines deal and fly to Denpasar, Jakarta, Surabaya, Bangkok, Kuala Lumpur, Manila, Hanoi, Ho Chi Minh, and Singapore starting at only €496 for a round trip.",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -8.750987969444445,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496",
-    "price": "€496（≈¥3,543）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "2 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
-  },
-  {
    "source": "The Flight Deal",
    "region": "US",
    "title": "Delta: San Francisco – Cozumel, Mexico. $380 (Basic Economy) / $500 (Regular Economy). Roundtrip, including all Taxes",
@@ -1098,43 +920,6 @@
    "first_seen": "2026-12-26T19:45:25.423789+00:00"
   },
   {
-   "source": "HotUKDeals 热门",
-   "region": "UK",
-   "title": "The North Face Antora Jacket, Stone - Sizes S to XL - Free C&C",
-   "link": "https://www.hotukdeals.com/deals/the-north-face-antora-jacket-stone-sizes-s-to-xl-free-cc-5074414",
-   "guid": "https://www.hotukdeals.com/deals/the-north-face-antora-jacket-stone-sizes-s-to-xl-free-cc-5074414",
-   "published": "2026-12-26T13:57:13+00:00",
-   "currency": "GBP",
-   "price": 57.0,
-   "original": null,
-   "heat": 191,
-   "merchant": "John Lewis &amp; Partners",
-   "category": "Fashion & Accessories",
-   "summary": "£57 - John Lewis & Partners Currently £115 at North Face. Whether hiking dirt trails or pacing over scree-covered rock, don't let the weather stop you. With a waterproof DryVent™ ...",
-   "kind": "pepper",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "watch",
-   "score": 182.00456782361113,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": null,
-   "line": {
-    "title": "The North Face Antora Jacket, Stone - Sizes S to XL - Free C&C",
-    "price": "£57（≈¥486）",
-    "merchant": "John Lewis &amp; Partners",
-    "heat": "191°",
-    "where": "UK · HotUKDeals 热门",
-    "age": "2 小时前",
-    "tags": "The North Face 羽绒",
-    "link": "https://www.hotukdeals.com/deals/the-north-face-antora-jacket-stone-sizes-s-to-xl-free-cc-5074414"
-   },
-   "first_seen": "2026-12-26T15:45:10.884942+00:00"
-  },
-  {
    "source": "Slickdeals 首页",
    "region": "US",
    "title": "PARGRILL 12\" Wood Pellet Outdoor Pizza Oven w/ Rotating Pizza Stone $86 + Free S&H",
@@ -1168,6 +953,43 @@
     "link": "https://slickdeals.net/f/20590836-85-98-pargrill-12-outdoor-wood-pellet-pizza-oven-with-360-rotating-pizza-stone-adjustable-chimney-at-walmart"
    },
    "first_seen": "2026-12-27T02:05:28.571383+00:00"
+  },
+  {
+   "source": "Dealabs 最新",
+   "region": "FR",
+   "title": "Sélection Outlet - Vestes et parkas (The North Face)",
+   "link": "https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562",
+   "guid": "https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562",
+   "published": "2026-12-27T03:24:51+01:00",
+   "currency": "EUR",
+   "price": 162.0,
+   "original": null,
+   "heat": 4,
+   "merchant": "The North Face",
+   "category": "Mode & Accessoires",
+   "summary": "162€ - The North Face The North Face ouvre son outlet, le thermomètre peut trembler • ❄️ Duvet Classic femme à 162 €, tailles XS à XXL, chaleur sérieuse sans plaisanter • ️ Parka City Triclimate femme à 246 €, tailles XS à XL, pluie et froid dans le même panier • Veste ThermoBall homme à 133 €, tailles XS à XXL, léger dehors, chaud dedans • Livraison gratuite dès 120 € Vous êtes plutôt duvet cocon",
+   "kind": "pepper",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "watch",
+   "score": -7.928243366666667,
+   "tags": [
+    "The North Face 羽绒"
+   ],
+   "discount": null,
+   "line": {
+    "title": "Sélection Outlet - Vestes et parkas (The North Face)",
+    "price": "€162（≈¥1,157）",
+    "merchant": "The North Face",
+    "heat": "4°",
+    "where": "FR · Dealabs 最新",
+    "age": "2 小时前",
+    "tags": "The North Face 羽绒",
+    "link": "https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562"
+   },
+   "first_seen": "2026-12-27T03:59:59.966816+00:00"
   }
  ]
 }
