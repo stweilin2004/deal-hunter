@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 21:44
+# 捡漏雷达（最近 12 小时） · 2026-12-27 23:43
 
-扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 2 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 37 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -23,6 +23,9 @@
 1. **Nintendo Switch 2 Console 2026 Update Model (Battery Replaceable)**  
    价格：£389.99（≈¥3,328） · 商家：Amazon · 热度：223° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/nintendo-switch-2-console-battery-replaceable-5075022
+1. **85" TCL Q6 Series 4K UHD 120Hz QLED Smart Google TV (2024 Model) $630 + Free S&H**  
+   价格：$630（≈¥4,208） · 商家：Best Buy · 热度：213° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20594637-629-99-fs-best-buy-tcl-85-class-q6-series-4k-uhd-hdr-qled-smart-google-tv-2024
 1. **50% en bon d'achat sur le rayon jeux vidéos - Bapeaume (76)**  
    价格：€90（≈¥643） · 商家：E.Leclerc · 热度：214° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/codes-promo/50-en-bon-dachat-sur-les-jeux-videos-3493812
@@ -70,9 +73,6 @@
 1. **Qatar Airways: Washington D.C. – Bengaluru, India. $901. Roundtrip, including all Taxes**  
    价格：$901（≈¥6,018） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/27/qatar-airways-washington-d-c-bengaluru-india-901-roundtrip-including-all-taxes/
-1. **Cheap flights from Czechia & Spain to New York 🗽 from €363**  
-   价格：€363（≈¥2,593） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/
 1. **Exotic escape 🏝️ Cheap flights from many European cities to Zanzibar from €541**  
    价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
@@ -106,9 +106,6 @@
 1. **Scandinavian Airlines: San Francisco – Warsaw, Poland. $720 (Basic Economy) / $820 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$720（≈¥4,809） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/27/scandinavian-airlines-san-francisco-warsaw-poland-720-basic-economy-820-regular-economy-roundtrip-including-all-taxes/
-1. **Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367**  
-   价格：€367（≈¥2,622） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/
 1. **jetBlue: Los Angeles – Cartagena, Colombia.  $432 (Basic Economy) / $493 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$432（≈¥2,885） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/27/jetblue-los-angeles-cartagena-colombia-432-basic-economy-493-regular-economy-roundtrip-including-all-taxes/
@@ -118,6 +115,12 @@
 1. **Cathay Pacific: Dallas – Hanoi, Vietnam. $901. Roundtrip, including all Taxes**  
    价格：$901（≈¥6,018） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/27/cathay-pacific-dallas-hanoi-vietnam-901-roundtrip-including-all-taxes/
+1. **Exotic escape 🏝️ Flights from many European cities to Zanzibar from €541**  
+   价格：€541（≈¥3,865） · 商家：- · 热度：- · EU · Fly4free · 3 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/
+1. **GREAT DEAL 🤩 Cheap flights from Czechia & Spain to New York 🗽 from €335**  
+   价格：€335（≈¥2,393） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
