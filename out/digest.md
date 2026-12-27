@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-27 05:53
+# 捡漏雷达 · 2026-12-27 08:02
 
 扫描 10/10 个来源，301 条 → 新的值得看 2 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
@@ -6,14 +6,15 @@
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **Veste d'hiver homme The North Face Nuketo Synth Jacket stone slab/cumulus cloud (tailles XS au XXL)**  
-   价格：€82.95（≈¥593），别家最低 €149.95，便宜 45% · 商家：Zalando · 热度：12° · FR · Dealabs 最新 · 0 小时前 The North Face 羽绒  
-   https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-nuketo-synth-jacket-stone-slabcumulus-cloud-tailles-xs-au-xxl-3493578
+1. **[Membres] Sélection de vêtements et accessoires The North Face en promotion**  
+   价格：€49.99（≈¥357） · 商家：BlackStore · 热度：13° · FR · Dealabs 最新 · 1 小时前 The North Face 羽绒  
+   https://www.dealabs.com/bons-plans/selection-de-vetements-et-accessoires-the-north-face-en-promotion-3493569
+1. **Doudoune de randonnée homme The North Face Erebus Down - Pacific Teal/Tnf Black, Taille L**  
+   价格：€139.99（≈¥1,000） · 商家：Intersport · 热度：5° · FR · Dealabs 最新 · 2 小时前 The North Face 羽绒  
+   https://www.dealabs.com/bons-plans/doudoune-de-randonnee-homme-the-north-face-erebus-down-pacific-tealtnf-black-taille-l-3493586
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Reconditionné Casque Bose QuietComfort**  
-   价格：€134.95（≈¥964） · 商家：Bose · 热度：202° · FR · Dealabs 热门 · 8 小时前   
-   https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134
+今天没有新的值得推的。
 
 ## ✈️ 机票 / 酒店 / 出行
 今天没有新的值得推的。
