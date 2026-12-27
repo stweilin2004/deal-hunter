@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-27 09:51
+# 捡漏雷达（最近 12 小时） · 2026-12-27 11:48
 
-扫描 10/10 个来源，301 条 → 新的值得看 11 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 13 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -31,12 +31,18 @@
    https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Sélection de Vols Ryanair dès 14,99€ vers Dublin, Londres, Porto, Marrakech… pour un voyage entre le 01/01/27 et le 31/12/27**  
-   价格：€14.99（≈¥107） · 商家：Ryanair · 热度：352° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/selection-de-vols-ryanair-des-1499eur-pour-dublin-londres-porto-marrakech-pour-un-voyage-entre-le-010127-et-le-311227-3493416
+1. **Rhodos: 7 Tage im 4* Kresten Palace Hotel inkl. Flug & Frühstück | DZ | 319€ p.P. Berlin | Apr**  
+   价格：€638（≈¥4,557） · 商家：weloveholidays · 热度：382° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/rhodos-7-tage-im-4-kresten-palace-hotel-inkl-flug-fruhstuck-dz-319eur-pp-berlin-apr-2876478
+1. **Etihad Airways flights from Warsaw to the Philippines 🏝️ for €577**  
+   价格：€577（≈¥4,122） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/
 1. **Cheap flights from Czechia & Spain to New York 🗽 from €363**  
    价格：€363（≈¥2,593） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/
+1. **2-in-1 trip from Bucharest to Istanbul and Beijing, China for €506**  
+   价格：€506（≈¥3,615） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/
 1. **Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367**  
    价格：€367（≈¥2,622） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/
