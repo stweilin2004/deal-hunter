@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:00:00.252575+00:00",
+ "generated_at": "2026-12-27T05:53:41.087854+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -11,27 +11,51 @@
   {
    "source": "Dealabs 最新",
    "region": "FR",
-   "title": "Sélection Outlet - Vestes et parkas (The North Face)",
-   "link": "https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562",
-   "guid": "https://www.dealabs.com/bons-plans/selection-outlet-vestes-et-parkas-the-north-face-3493562",
-   "published": "2026-12-27T03:24:51+01:00",
+   "title": "Veste d'hiver homme The North Face Nuketo Synth Jacket stone slab/cumulus cloud (tailles XS au XXL)",
+   "link": "https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-nuketo-synth-jacket-stone-slabcumulus-cloud-tailles-xs-au-xxl-3493578",
+   "guid": "https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-nuketo-synth-jacket-stone-slabcumulus-cloud-tailles-xs-au-xxl-3493578",
+   "published": "2026-12-27T06:33:30+01:00",
    "currency": "EUR",
-   "price": 162.0,
-   "original": null,
-   "heat": 4,
-   "merchant": "The North Face",
+   "price": 82.95,
+   "original": 149.95,
+   "heat": 12,
+   "merchant": "Zalando",
    "category": "Mode & Accessoires",
-   "summary": "162€ - The North Face The North Face ouvre son outlet, le thermomètre peut trembler • ❄️ Duvet Classic femme à 162 €, tailles XS à XXL, chaleur sérieuse sans plaisanter • ️ Parka City Triclimate femme à 246 €, tailles XS à XL, pluie et froid dans le même panier • Veste ThermoBall homme à 133 €, tailles XS à XXL, léger dehors, chaud dedans • Livraison gratuite dès 120 € Vous êtes plutôt duvet cocon",
+   "summary": "82,95€ - Zalando Veste d'hiver homme The North Face Nuketo Synth Jacket, coloris stone slab/cumulus cloud, à 82,95 € chez Zalando (prix médian affiché 149,95 €, soit -45 %). Tailles XS au XXL disponibles au moment de la vérification. Livraison standard gratuite affichée sur la fiche, retour gratuit sous 30 jours.",
+   "kind": "pepper",
+   "next_best": 149.95,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "watch",
+   "score": 448.3192737111111,
+   "tags": [
+    "The North Face 羽绒"
+   ],
+   "discount": 45
+  },
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Reconditionné Casque Bose QuietComfort",
+   "link": "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134",
+   "guid": "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-remis-a-neuf-3493134",
+   "published": "2026-12-26T22:58:29+01:00",
+   "currency": "EUR",
+   "price": 134.95,
+   "original": null,
+   "heat": 202,
+   "merchant": "Bose",
+   "category": "High-Tech",
+   "summary": "134,95€ - Bose Le casque QuietComfort assure une réduction du bruit légendaire et un son haute-fidélité dans un design intemporel et confortable, avec jusqu’à 24 heures d’auto...",
    "kind": "pepper",
    "next_best": null,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
-   "section": "watch",
-   "score": -7.928243366666667,
-   "tags": [
-    "The North Face 羽绒"
-   ],
+   "section": "electronics",
+   "score": 163.40121160277778,
+   "tags": [],
    "discount": null
   }
  ]
