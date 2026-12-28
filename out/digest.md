@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-28 14:20
+# 捡漏雷达 · 2026-12-28 15:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 2 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,12 +12,9 @@
 今天没有新的值得推的。
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Tropical escape to the Island of the Gods 🌺 Full-service Turkish Airlines flights from Helsinki to Bali for €648 return**  
-   价格：€648（≈¥4,629） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/turkish-flights-from-helsinki-to-bali/
-1. **🌎 Three continents in one spectacular voyage! 21-day transatlantic cruise from Buenos Aires to Barcelona from €1030 per person**  
-   价格：€1,030（≈¥7,358） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/
+1. **Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return**  
+   价格：€1,307（≈¥9,326） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
