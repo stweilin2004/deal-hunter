@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-28 15:58
+# 捡漏雷达（最近 12 小时） · 2026-12-28 17:55
 
-扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,11 +9,17 @@
 1. **Gore-tex Up to 62% Off - E.g. Dakine Gloves/ Berghaus hiking Boots £47.99/ Rab windstopper £50.99/ The North Face Denali Jacket £65.99**  
    价格：£24.99（≈¥213），原价 £62，便宜 60% · 商家：SportPursuit · 热度：12° · UK · HotUKDeals 最新 · 0 小时前 The North Face 羽绒 -60%  
    https://www.hotukdeals.com/deals/gore-tex-up-to-62-off-eg-dakine-gloves-ps2499-berghaus-hiking-boots-ps4799-rab-windstopper-ps5099-the-north-face-denali-jacket-ps6599-5076047
+1. **Coats & Jackets Winter Sale, The North Face, Barbour, Adidas, Berghaus & More eg Firetrap Gilet (XS) / SoulCal Puffer £35 / TNF Antora £92**  
+   价格：£3.50（≈¥30） · 商家：Frasers · 热度：137° · UK · HotUKDeals 热门 · 0 小时前 The North Face 羽绒  
+   https://www.hotukdeals.com/deals/coats-jackets-winter-sale-the-north-face-barbour-berghaus-more-eg-mens-firetrap-gilet-xs-soulcal-puffer-ps35-tnf-antora-ps92-5076091
 
 ## 💻 高价值电子产品（社区高热度）
 1. **HP EliteDesk 805 G8 Mini PC, Sammeldeal ab 369€ - AMD Ryzen 5 5650G, 16GB RAM, 256-512GB M.2 SSD, 2x M.2 Slots, 2.5" Caddy - refurbished**  
    价格：€369.99（≈¥2,643） · 商家：RAM-König · 热度：3092° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hp-elitedesk-805-g8-mini-pc-amd-ryzen-5-5650g-16gb-ram-512gb-ssd-wifi-bt-2x-m2-nvme-slots-usb-c-2x-dp-refurbished-multimedia-pc-2855949
+1. **Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie**  
+   价格：€767.12（≈¥5,474） · 商家：Back Market · 热度：1200° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/apple-iphone-air-wolkenweiss-lichtgold-1000-gb-esim-zustand-premium-12-monate-garantie-2866429
 1. **Enceinte Colonne Elipson Heritage XLS 15**  
    价格：€649（≈¥4,636），别家最低 €1,190，便宜 45% · 商家：Boulanger · 热度：228° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/enceinte-colonne-elipson-heritage-xls-15-noyer-a-lunite-3494013
@@ -35,29 +41,47 @@
 1. **Netac SATA SSD 2TB, Internal Solid State Drive SATAIII 6Gb/s 2.5 Inch SSD,3D NAND Solid State Drive - Sold by Netac Official Store / FBA**  
    价格：£116.61（≈¥995） · 商家：Amazon · 热度：233° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/netac-sata-ssd-2tb-internal-solid-state-drive-sataiii-6gbs-25-inch-ssd3d-nand-solid-state-drive-sold-by-netac-official-store-fba-5075949
-1. **Jouet Lego Icons 11377 - Le Seigneur des Anneaux : Minas Tirith , 8278 pièces 10 minifigurines**  
-   价格：€528.59（≈¥3,776），别家最低 €632.24，便宜 16% · 商家：Amazon.es · 热度：211° · FR · Dealabs 热门 · 6 小时前   
-   https://www.dealabs.com/bons-plans/lego-icons-11377-le-seigneur-des-anneaux-minas-tirith-8278-pieces-10-minifigurines-3493953
-1. **Appareil Photo Hybride Canon EOS R6 Mark II + Chiffon Microfibre - Noir**  
-   价格：€1,579.95（≈¥11,286），别家最低 €2,099，便宜 25% · 商家：Foto Erhardt · 热度：210° · FR · Dealabs 热门 · 6 小时前   
-   https://www.dealabs.com/bons-plans/appareil-photo-hybride-canon-eos-r6-mark-ii-chiffon-microfibre-noir-3493904
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **15 Tage (14ÜN) Türkei - Side inkl. Flüge, Transfer, Neueröffnung 5* Hotel + All Inclusive Ultra ab 850€ p.P. (April/Mai)**  
    价格：€1,700（≈¥12,144） · 商家：sonnenklar.TV · 热度：1849° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/15-tage-14un-turkei-side-inkl-fluge-transfer-neueroffnung-5-hotel-all-inclusive-ultra-ab-850eur-pp-aprilmai-2858829
+1. **Iberia: Los Angeles – Madrid, Spain. $572 (Basic Economy) / $812 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$572（≈¥3,823） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/28/iberia-los-angeles-madrid-spain-572-basic-economy-812-regular-economy-roundtrip-including-all-taxes/
+1. **American: Dallas – Madrid, Spain. $586 (Basic Economy) / $826 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$586（≈¥3,916） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/28/american-dallas-madrid-spain-586-basic-economy-826-regular-economy-roundtrip-including-all-taxes/
 1. **Tropical escape to the Island of the Gods 🌺 Full-service Turkish Airlines flights from Helsinki to Bali for €648 return**  
    价格：€648（≈¥4,629） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/turkish-flights-from-helsinki-to-bali/
+1. **Scandinavian Airlines: Chicago – Stockholm, Sweden. $511 (Basic Economy) / $611 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$511（≈¥3,415） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-chicago-stockholm-sweden-511-basic-economy-611-regular-economy-roundtrip-including-all-taxes/
 1. **Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return**  
    价格：€1,307（≈¥9,326） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/
+1. **Qatar Airways: Miami – Goa, India. $986. Roundtrip, including all Taxes**  
+   价格：$986（≈¥6,589） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/qatar-airways-miami-goa-india-986-roundtrip-including-all-taxes/
 1. **Holiday in Zanzibar from €775 p.p. 😎 🏝️  Flights from many European cities + car hire + 9-night B&B stay at beachfront hotel**  
    价格：€775（≈¥5,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/
+1. **Iberia: New York – Madrid, Spain. $479 (Basic Economy) / $719 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$479（≈¥3,201） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/iberia-new-york-madrid-spain-479-basic-economy-719-regular-economy-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: Boston – Stockholm, Sweden. $408 (Basic Economy) / $508 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$408（≈¥2,727） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-boston-stockholm-sweden-408-basic-economy-508-regular-economy-roundtrip-including-all-taxes/
+1. **🌍 Four countries, three continents, one incredible adventure! Explore Greece, Ethiopia, Singapore & Malaysia in one trip from several European cities from €729**  
+   价格：€729（≈¥5,202） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-in-1-trip-from-europe/
 1. **Super stylish 4* Radisson Red hotel in Oslo, Norway 🇳🇴 for €94/double**  
    价格：€94（≈¥671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-radisson-hotel-in-oslo/
+1. **American: Baltimore – Maui, Hawaii (and vice versa). $570 (Basic Economy) / $740 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$570（≈¥3,809） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/american-baltimore-maui-hawaii-and-vice-versa-570-basic-economy-740-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap non-stop flights from many UK cities to Enfidha – Hammamet, Tunisia 🏖️ from £41**  
    价格：€41（≈¥293） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/
