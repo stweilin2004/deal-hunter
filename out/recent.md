@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-28 17:55
+# 捡漏雷达（最近 12 小时） · 2026-12-28 19:56
 
-扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
+扫描 10/10 个来源，301 条 → 新的值得看 37 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -49,6 +49,9 @@
 1. **Iberia: Los Angeles – Madrid, Spain. $572 (Basic Economy) / $812 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$572（≈¥3,823） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/iberia-los-angeles-madrid-spain-572-basic-economy-812-regular-economy-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: San Francisco – Vienna, Austria. $707 (Basic Economy) / $807 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$707（≈¥4,725） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-san-francisco-vienna-austria-707-basic-economy-807-regular-economy-roundtrip-including-all-taxes/
 1. **American: Dallas – Madrid, Spain. $586 (Basic Economy) / $826 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$586（≈¥3,916） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/american-dallas-madrid-spain-586-basic-economy-826-regular-economy-roundtrip-including-all-taxes/
@@ -58,18 +61,30 @@
 1. **Scandinavian Airlines: Chicago – Stockholm, Sweden. $511 (Basic Economy) / $611 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$511（≈¥3,415） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-chicago-stockholm-sweden-511-basic-economy-611-regular-economy-roundtrip-including-all-taxes/
+1. **Singapore Air: Los Angeles – Bangkok, Thailand. $731. Roundtrip, including all Taxes**  
+   价格：$731（≈¥4,885） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/28/singapore-air-los-angeles-bangkok-thailand-731-roundtrip-including-all-taxes/
 1. **Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return**  
    价格：€1,307（≈¥9,326） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/
 1. **Qatar Airways: Miami – Goa, India. $986. Roundtrip, including all Taxes**  
    价格：$986（≈¥6,589） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/qatar-airways-miami-goa-india-986-roundtrip-including-all-taxes/
+1. **Delta: Portland – Warsaw, Poland. $737 (Basic Economy) / $997 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$737（≈¥4,925） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/delta-portland-warsaw-poland-737-basic-economy-997-regular-economy-roundtrip-including-all-taxes/
 1. **Holiday in Zanzibar from €775 p.p. 😎 🏝️  Flights from many European cities + car hire + 9-night B&B stay at beachfront hotel**  
    价格：€775（≈¥5,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/
+1. **Alaska Air: Phoenix – Kauai, Hawaii  (and vice versa). $395 (Basic Economy) / $505 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$395（≈¥2,640） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/alaska-air-phoenix-kauai-hawaii-and-vice-versa-395-basic-economy-505-regular-economy-roundtrip-including-all-taxes/
 1. **Iberia: New York – Madrid, Spain. $479 (Basic Economy) / $719 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$479（≈¥3,201） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/iberia-new-york-madrid-spain-479-basic-economy-719-regular-economy-roundtrip-including-all-taxes/
+1. **🇧🇴 Incredible trip through Bolivia and Peru for €1007 for the whole itinerary from Berlin!**  
+   价格：€1,007（≈¥7,185） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/trip-through-bolivia-and-peru-e1007/
 1. **Scandinavian Airlines: Boston – Stockholm, Sweden. $408 (Basic Economy) / $508 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$408（≈¥2,727） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-boston-stockholm-sweden-408-basic-economy-508-regular-economy-roundtrip-including-all-taxes/
@@ -82,15 +97,27 @@
 1. **American: Baltimore – Maui, Hawaii (and vice versa). $570 (Basic Economy) / $740 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$570（≈¥3,809） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/american-baltimore-maui-hawaii-and-vice-versa-570-basic-economy-740-regular-economy-roundtrip-including-all-taxes/
+1. **Scandinavian Airlines: New York – Mumbai, India.  $769 (Basic Economy) / $869 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$769（≈¥5,139） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-new-york-mumbai-india-769-basic-economy-869-regular-economy-roundtrip-including-all-taxes/
 1. **Cheap non-stop flights from many UK cities to Enfidha – Hammamet, Tunisia 🏖️ from £41**  
    价格：€41（≈¥293） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/
+1. **American: San Francisco – Montego Bay, Jamaica. $455 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$455（≈¥3,041） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/28/american-san-francisco-montego-bay-jamaica-455-basic-economy-585-regular-economy-roundtrip-including-all-taxes/
 1. **BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Brussels to Sao Paulo,  for €553**  
    价格：€553（≈¥3,950） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/
+1. **American: Philadelphia – Madrid, Spain. $593 (Basic Economy) / $833 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$593（≈¥3,963） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/28/american-philadelphia-madrid-spain-593-basic-economy-833-regular-economy-roundtrip-including-all-taxes/
 1. **🌎 Three continents in one spectacular voyage! 21-day transatlantic cruise from Buenos Aires to Barcelona from €1030 per person**  
    价格：€1,030（≈¥7,358） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/
+1. **Scandinavian Airlines: Seattle – Gothenburg, Sweden. $521 (Basic Economy) / $621 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$521（≈¥3,482） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-seattle-gothenburg-sweden-521-basic-economy-621-regular-economy-roundtrip-including-all-taxes/
 1. **GREAT SALE 🤩 Cheap full-service flights from many European cities to South East Asia from €455**  
    价格：€455（≈¥3,250） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/
