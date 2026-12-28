@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-28 11:57
+# 捡漏雷达（最近 12 小时） · 2026-12-28 14:20
 
-扫描 10/10 个来源，301 条 → 新的值得看 18 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -35,9 +35,6 @@
 1. **Netac SATA SSD 2TB, Internal Solid State Drive SATAIII 6Gb/s 2.5 Inch SSD,3D NAND Solid State Drive - Sold by Netac Official Store / FBA**  
    价格：£116.61（≈¥995） · 商家：Amazon · 热度：233° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/netac-sata-ssd-2tb-internal-solid-state-drive-sataiii-6gbs-25-inch-ssd3d-nand-solid-state-drive-sold-by-netac-official-store-fba-5075949
-1. **Écran PC Gaming 34" Acer Nitro - Incurvé, UWQHD, 240 Hz (via Retrait uniquement)**  
-   价格：€229.99（≈¥1,643），别家最低 €279.99，便宜 18% · 商家：Fnac · 热度：208° · FR · Dealabs 热门 · 4 小时前   
-   https://www.dealabs.com/bons-plans/ecran-pc-gaming-acer-nitro-34-incurve-uwqhd-240-hz-a-22999-eur-chez-fnac-18-3493909
 1. **Jouet Lego Icons 11377 - Le Seigneur des Anneaux : Minas Tirith , 8278 pièces 10 minifigurines**  
    价格：€528.59（≈¥3,776），别家最低 €632.24，便宜 16% · 商家：Amazon.es · 热度：211° · FR · Dealabs 热门 · 6 小时前   
    https://www.dealabs.com/bons-plans/lego-icons-11377-le-seigneur-des-anneaux-minas-tirith-8278-pieces-10-minifigurines-3493953
@@ -49,6 +46,9 @@
 1. **15 Tage (14ÜN) Türkei - Side inkl. Flüge, Transfer, Neueröffnung 5* Hotel + All Inclusive Ultra ab 850€ p.P. (April/Mai)**  
    价格：€1,700（≈¥12,144） · 商家：sonnenklar.TV · 热度：1849° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/15-tage-14un-turkei-side-inkl-fluge-transfer-neueroffnung-5-hotel-all-inclusive-ultra-ab-850eur-pp-aprilmai-2858829
+1. **Tropical escape to the Island of the Gods 🌺 Full-service Turkish Airlines flights from Helsinki to Bali for €648 return**  
+   价格：€648（≈¥4,629） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/turkish-flights-from-helsinki-to-bali/
 1. **Holiday in Zanzibar from €775 p.p. 😎 🏝️  Flights from many European cities + car hire + 9-night B&B stay at beachfront hotel**  
    价格：€775（≈¥5,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/
@@ -61,6 +61,9 @@
 1. **BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Brussels to Sao Paulo,  for €553**  
    价格：€553（≈¥3,950） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/
+1. **🌎 Three continents in one spectacular voyage! 21-day transatlantic cruise from Buenos Aires to Barcelona from €1030 per person**  
+   价格：€1,030（≈¥7,358） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/
 1. **GREAT SALE 🤩 Cheap full-service flights from many European cities to South East Asia from €455**  
    价格：€455（≈¥3,250） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/
