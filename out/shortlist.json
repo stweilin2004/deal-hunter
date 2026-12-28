@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:43:58.393221+00:00",
+ "generated_at": "2026-12-28T02:14:57.065875+00:00",
  "fx_to_cny": {
   "EUR": 7.1433,
   "CNY": 1.0,
@@ -9,28 +9,28 @@
  "errors": [],
  "deals": [
   {
-   "source": "Slickdeals 首页",
-   "region": "US",
-   "title": "85\" TCL Q6 Series 4K UHD 120Hz QLED Smart Google TV (2024 Model) $630 + Free S&H",
-   "link": "https://slickdeals.net/f/20594637-629-99-fs-best-buy-tcl-85-class-q6-series-4k-uhd-hdr-qled-smart-google-tv-2024",
-   "guid": "thread-20594637",
-   "published": "2026-12-27T22:47:52+00:00",
-   "currency": "USD",
-   "price": 630.0,
-   "original": null,
-   "heat": 213,
-   "merchant": "Best Buy",
-   "category": "Frontpage Deals",
-   "summary": "Best Buy has TCL - 85\" Class Q6-Series 4K UHD HDR QLED Smart Google TV (2024) for $629.99. Store pickup or shipping are free. https://www.bestbuy.com/product/t...J36QYTWHHH",
-   "kind": "slickdeals",
-   "next_best": null,
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Écran PC Gaming 34\" Acer Nitro - Incurvé, UWQHD, 240 Hz (via Retrait uniquement)",
+   "link": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-acer-nitro-34-incurve-uwqhd-240-hz-a-22999-eur-chez-fnac-18-3493909",
+   "guid": "https://www.dealabs.com/bons-plans/ecran-pc-gaming-acer-nitro-34-incurve-uwqhd-240-hz-a-22999-eur-chez-fnac-18-3493909",
+   "published": "2026-12-27T22:53:11+01:00",
+   "currency": "EUR",
+   "price": 229.99,
+   "original": 279.99,
+   "heat": 208,
+   "merchant": "Fnac",
+   "category": "High-Tech",
+   "summary": "229,99€ - Fnac Bon prix pour cet écran gaming ultrawide Acer Nitro de 34 pouces ! On retrouve une dalle incurvée au format 21:9 avec une résolution UWQHD de 3440 × 14...",
+   "kind": "pepper",
+   "next_best": 279.99,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
    "section": "electronics",
-   "score": 208.32447790694445,
+   "score": 187.18705818472222,
    "tags": [],
-   "discount": null
+   "discount": 18
   }
  ]
 }

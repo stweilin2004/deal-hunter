@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-27 23:43
+# 捡漏雷达 · 2026-12-28 02:14
 
 扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.53）
 
@@ -9,9 +9,9 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **85" TCL Q6 Series 4K UHD 120Hz QLED Smart Google TV (2024 Model) $630 + Free S&H**  
-   价格：$630（≈¥4,208） · 商家：Best Buy · 热度：213° · US · Slickdeals 首页 · 1 小时前   
-   https://slickdeals.net/f/20594637-629-99-fs-best-buy-tcl-85-class-q6-series-4k-uhd-hdr-qled-smart-google-tv-2024
+1. **Écran PC Gaming 34" Acer Nitro - Incurvé, UWQHD, 240 Hz (via Retrait uniquement)**  
+   价格：€229.99（≈¥1,643），别家最低 €279.99，便宜 18% · 商家：Fnac · 热度：208° · FR · Dealabs 热门 · 4 小时前   
+   https://www.dealabs.com/bons-plans/ecran-pc-gaming-acer-nitro-34-incurve-uwqhd-240-hz-a-22999-eur-chez-fnac-18-3493909
 
 ## ✈️ 机票 / 酒店 / 出行
 今天没有新的值得推的。
