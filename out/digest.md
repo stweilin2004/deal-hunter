@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-29 08:16
+# 捡漏雷达 · 2026-12-29 10:01
 
 扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
@@ -6,26 +6,25 @@
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-今天没有新的值得推的。
+1. **(Prime) The North Face Unisex Hike Packable Shell Softshelljacken - Größe S**  
+   价格：€54.98（≈¥392），别家最低 €72.12，便宜 24% · 商家：Amazon · 热度：58° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
+   https://www.mydealz.de/deals/prime-the-north-face-unisex-hike-packable-shell-softshelljacken-grosse-s-2903349
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Montre Connectée Apple Watch Series 10 - 42 mm GPS, Bracelet Sport Noir S/M (Via 209,5€ sur la Carte de Fidélité, Sélection de Magasins)**  
-   价格：€209.50（≈¥1,495），别家最低 €419，便宜 50% · 商家：Carrefour · 热度：241° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-series-10-42-mm-gps-bracelet-sport-noir-sm-via-2095eur-sur-la-carte-selection-de-magasins-3494722
-1. **iPhone 16 Pro Titan Wüstensand, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie**  
-   价格：€615.60（≈¥4,393） · 商家：Back Market · 热度：319° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/iphone-16-pro-titan-wustensand-128-gb-esim-zustand-hervorragend-12-monate-garantie-2898325
+1. **Appareil photo instantané hybride Fujifilm instax mini Evo Cinema 3 en 1**  
+   价格：€178（≈¥1,270），别家最低 €290，便宜 39% · 商家：Amazon · 热度：262° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/appareil-photo-instantane-hybride-fujifilm-instax-mini-evo-cinema-3-en-1-3494658
+1. **Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H**  
+   价格：$157.30（≈¥1,051） · 商家：Acer via eBay · 热度：210° · US · Slickdeals 首页 · 4 小时前   
+   https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship
+1. **Nintendo eShop 100 EUR Guthaben für knapp 80 EUR**  
+   价格：€80.73（≈¥576） · 商家：- · 热度：202° · AT · Preisjäger 热门 · 3 小时前   
+   https://www.preisjaeger.at/deals/nintendo-eshop-100-eur-guthaben-fur-knapp-80-eur-375026
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Wochenend-Flüge 5.–7.2. ab 29,95 € hin & retour, z.B. Barcelona, Rom, Mailand, Palermo, Malta, Palma, Zypern ab Wien & Bratislava**  
-   价格：€29.95（≈¥214） · 商家：Ryanair · 热度：303° · AT · Preisjäger 热门 · 17 小时前   
-   https://www.preisjaeger.at/deals/wochenend-fluge-5-72-ab-2995-eur-hin-retour-zb-barcelona-rom-mailand-palermo-malta-palma-zypern-ab-wien-bratislava-375008
-1. **SUMMER ☀️ Cheap flights from Germany to Seattle from €348**  
-   价格：€348（≈¥2,483） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/
-1. **😎 ✌️ Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516**  
-   价格：€516（≈¥3,682） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/
+1. **INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America from €440**  
+   价格：€440（≈¥3,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
