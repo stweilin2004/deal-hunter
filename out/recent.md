@@ -1,14 +1,11 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-28 23:51
+# 捡漏雷达（最近 12 小时） · 2026-12-29 03:09
 
-扫描 10/10 个来源，300 条 → 新的值得看 37 条（已剔除过期 1 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
+扫描 10/10 个来源，301 条 → 新的值得看 29 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **Gore-tex Up to 62% Off - E.g. Dakine Gloves/ Berghaus hiking Boots £47.99/ Rab windstopper £50.99/ The North Face Denali Jacket £65.99**  
-   价格：£24.99（≈¥213），原价 £62，便宜 60% · 商家：SportPursuit · 热度：12° · UK · HotUKDeals 最新 · 0 小时前 The North Face 羽绒 -60%  
-   https://www.hotukdeals.com/deals/gore-tex-up-to-62-off-eg-dakine-gloves-ps2499-berghaus-hiking-boots-ps4799-rab-windstopper-ps5099-the-north-face-denali-jacket-ps6599-5076047
 1. **Coats & Jackets Winter Sale, The North Face, Barbour, Adidas, Berghaus & More eg Firetrap Gilet (XS) / SoulCal Puffer £35 / TNF Antora £92**  
    价格：£3.50（≈¥30） · 商家：Frasers · 热度：137° · UK · HotUKDeals 热门 · 0 小时前 The North Face 羽绒  
    https://www.hotukdeals.com/deals/coats-jackets-winter-sale-the-north-face-barbour-berghaus-more-eg-mens-firetrap-gilet-xs-soulcal-puffer-ps35-tnf-antora-ps92-5076091
@@ -20,24 +17,15 @@
 1. **Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie**  
    价格：€767.12（≈¥5,474） · 商家：Back Market · 热度：1200° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/apple-iphone-air-wolkenweiss-lichtgold-1000-gb-esim-zustand-premium-12-monate-garantie-2866429
-1. **MG Cyberster XPower | 77kWh | 510PS | WLTP: 	443 km | AWD | ACC | Bose | 360° | SHZ | 20Z | Keyless | LED | dt. Neufahrzeug mit TZ**  
-   价格：€58,888（≈¥420,655） · 商家：Autohaus Tabor · 热度：585° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/mg-cyberster-xpower-77kwh-510ps-wltp-443-km-awd-acc-bose-360-shz-20z-keyless-led-dt-neufahrzeug-mit-tz-2895296
-1. **TCL 75P6K (2025) 75 Zoll 4K HDR Google TV bei Mediamarkt als "Knaller-Angebot"**  
-   价格：€499（≈¥3,565），别家最低 €799，便宜 38% · 商家：MediaMarkt · 热度：206° · AT · Preisjäger 热门 · 2 小时前   
-   https://www.preisjaeger.at/deals/tcl-75p6k-2025-75-zoll-4k-hdr-google-tv-bei-mediamarkt-als-knaller-angebot-374993
-1. **UGREEN 80Gbps M.2 NVMe SSD Gehäuse mit passivem Kühlsystem | kompatibel mit Thunderbolt 5 / 4 / USB4, bis 7000MB/s, inkl. 50cm Kabel (Prime)**  
-   价格：€147.88（≈¥1,056），别家最低 €183.71，便宜 20% · 商家：Amazon · 热度：570° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/ugreen-80gbps-m2-nvme-ssd-gehause-mit-passivem-kuhlsystem-kompatibel-mit-thunderbolt-5-4-usb4-bis-zu-7000mbs-inkl-50cm-kabel-2863333
+1. **2TB Apple 11" iPad Pro Tablet: M4, Tandem OLED 120Hz ProMotion w/ Nano-Texture $1549 + Free S&H**  
+   价格：$1,549（≈¥10,352） · 商家：- · 热度：366° · US · Slickdeals 首页 · 2 小时前   
+   https://slickdeals.net/f/20561406-apple-ipad-pro-11-inch-m4-ultra-retina-xdr-display-2tb-12mp-front-back-camera-lidar-scanner-wi-fi-6e-face-id-space-black-1549
 1. **Enceinte Sonos Era 100 SL - Wi-Fi/Bluetooth, AirPlay 2, multiroom Sonos, USB-C, stéréo élargie, blanc ou noir**  
    价格：€134.03（≈¥956），别家最低 €169，便宜 21% · 商家：Amazon.es · 热度：244° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/enceinte-sonos-era-100-sl-wi-fibluetooth-airplay-2-multiroom-sonos-usb-c-stereo-elargie-blanc-ou-noir-3494523
 1. **Open Box 13" Apple MacBook Air Laptop: M5 Chip, 16GB RAM, 512GB SSD $899 + Free S&H**  
    价格：$899（≈¥6,008） · 商家：- · 热度：237° · US · Slickdeals 首页 · 2 小时前   
    https://slickdeals.net/f/20599173-open-box-13-apple-macbook-air-laptop-m5-chip-16gb-ram-512gb-ssd-899-free-s-h
-1. **Netac SATA SSD 2TB, Internal Solid State Drive SATAIII 6Gb/s 2.5 Inch SSD,3D NAND Solid State Drive - Sold by Netac Official Store / FBA**  
-   价格：£116.61（≈¥995） · 商家：Amazon · 热度：233° · UK · HotUKDeals 热门 · 1 小时前   
-   https://www.hotukdeals.com/deals/netac-sata-ssd-2tb-internal-solid-state-drive-sataiii-6gbs-25-inch-ssd3d-nand-solid-state-drive-sold-by-netac-official-store-fba-5075949
 1. **Günstige Einsteiger-/Mittelklassehandys bei Yesss z.B. Samsung Galaxy A37**  
    价格：€256.99（≈¥1,834），别家最低 €319，便宜 19% · 商家：yesss! · 热度：207° · AT · Preisjäger 热门 · 2 小时前   
    https://www.preisjaeger.at/deals/gunstige-einsteiger-mittelklassehandys-bei-yesss-375022
@@ -46,9 +34,6 @@
    https://www.preisjaeger.at/deals/huawei-watch-gt-6-41mm-weiss-375000
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **15 Tage (14ÜN) Türkei - Side inkl. Flüge, Transfer, Neueröffnung 5* Hotel + All Inclusive Ultra ab 850€ p.P. (April/Mai)**  
-   价格：€1,700（≈¥12,144） · 商家：sonnenklar.TV · 热度：1849° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/15-tage-14un-turkei-side-inkl-fluge-transfer-neueroffnung-5-hotel-all-inclusive-ultra-ab-850eur-pp-aprilmai-2858829
 1. **Iberia: Los Angeles – Madrid, Spain. $572 (Basic Economy) / $812 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$572（≈¥3,823） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/iberia-los-angeles-madrid-spain-572-basic-economy-812-regular-economy-roundtrip-including-all-taxes/
@@ -58,9 +43,6 @@
 1. **American: Dallas – Madrid, Spain. $586 (Basic Economy) / $826 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$586（≈¥3,916） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/american-dallas-madrid-spain-586-basic-economy-826-regular-economy-roundtrip-including-all-taxes/
-1. **Tropical escape to the Island of the Gods 🌺 Full-service Turkish Airlines flights from Helsinki to Bali for €648 return**  
-   价格：€648（≈¥4,629） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/turkish-flights-from-helsinki-to-bali/
 1. **Scandinavian Airlines: Chicago – Stockholm, Sweden. $511 (Basic Economy) / $611 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$511（≈¥3,415） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-chicago-stockholm-sweden-511-basic-economy-611-regular-economy-roundtrip-including-all-taxes/
@@ -94,9 +76,6 @@
 1. **🌍 Four countries, three continents, one incredible adventure! Explore Greece, Ethiopia, Singapore & Malaysia in one trip from several European cities from €729**  
    价格：€729（≈¥5,202） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-in-1-trip-from-europe/
-1. **Super stylish 4* Radisson Red hotel in Oslo, Norway 🇳🇴 for €94/double**  
-   价格：€94（≈¥671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-radisson-hotel-in-oslo/
 1. **American: Baltimore – Maui, Hawaii (and vice versa). $570 (Basic Economy) / $740 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$570（≈¥3,809） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/american-baltimore-maui-hawaii-and-vice-versa-570-basic-economy-740-regular-economy-roundtrip-including-all-taxes/
@@ -109,21 +88,17 @@
 1. **American: Philadelphia – Madrid, Spain. $593 (Basic Economy) / $833 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$593（≈¥3,963） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/28/american-philadelphia-madrid-spain-593-basic-economy-833-regular-economy-roundtrip-including-all-taxes/
-1. **🌎 Three continents in one spectacular voyage! 21-day transatlantic cruise from Buenos Aires to Barcelona from €1030 per person**  
-   价格：€1,030（≈¥7,358） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/
 1. **🇮🇹 Roman elegance! Atmospheric 4-star hotel from €93/night with complimentary guided tours and cooking classes**  
    价格：€93（≈¥664） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-historic-hotel-rome/
 1. **Scandinavian Airlines: Seattle – Gothenburg, Sweden. $521 (Basic Economy) / $621 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$521（≈¥3,482） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/28/scandinavian-airlines-seattle-gothenburg-sweden-521-basic-economy-621-regular-economy-roundtrip-including-all-taxes/
-1. **GREAT SALE 🤩 Cheap full-service flights from many European cities to South East Asia from €455**  
-   价格：€455（≈¥3,250） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/
 
 ## 🍔 餐饮离谱低价
-今天没有新的值得推的。
+1. **KFC Crazy Tuesdays - 3 Hot Wings App**  
+   价格：£1（≈¥9） · 商家：KFC · 热度：517° · UK · HotUKDeals 热门 · 3 小时前   
+   https://www.hotukdeals.com/deals/kfc-crazy-tuesdays-3-hot-wings-app-5067874
 
 ## 🔥 其他全站爆款
 今天没有新的值得推的。
