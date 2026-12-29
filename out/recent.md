@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 15:59
+# 捡漏雷达（最近 12 小时） · 2026-12-29 17:55
 
-扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -26,6 +26,9 @@
 1. **iPhone 16 Pro Titan Wüstensand, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie**  
    价格：€615.60（≈¥4,393） · 商家：Back Market · 热度：319° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/iphone-16-pro-titan-wustensand-128-gb-esim-zustand-hervorragend-12-monate-garantie-2898325
+1. **HP OMEN Transcend 14 Laptop: 14" 120Hz 3K OLED, Ultra 9 285H, RTX 5070, 32GB RAM $1900 (1TB SSD) + Free S&H**  
+   价格：$1,900（≈¥12,678） · 商家：- · 热度：249° · US · Slickdeals 首页 · 1 小时前   
+   https://slickdeals.net/f/20593611-hp-omen-transcend-14-laptop-14-120hz-3k-oled-ultra-9-285h-rtx-5070-32gb-ram-1900-1tb-ssd-free-s-h
 1. **Oppo Find X10 5G Smartphone 12GB+512GB, Hasselblad Dual-200MP, Mist Grey, 7150mAh Akku & 3 Jahre Herstellergarantie,**  
    价格：€1,063.43（≈¥7,566），别家最低 €1,268，便宜 16% · 商家：Amazon · 热度：233° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/oppo-find-x10-5g-smartphone-12gb512gb-hasselblad-dual-200mp-mist-grey-7150mah-akku-3-jahre-herstellergarantie-375031
@@ -55,12 +58,33 @@
 1. **Wochenend-Flüge 5.–7.2. ab 29,95 € hin & retour, z.B. Barcelona, Rom, Mailand, Palermo, Malta, Palma, Zypern ab Wien & Bratislava**  
    价格：€29.95（≈¥214） · 商家：Ryanair · 热度：303° · AT · Preisjäger 热门 · 17 小时前   
    https://www.preisjaeger.at/deals/wochenend-fluge-5-72-ab-2995-eur-hin-retour-zb-barcelona-rom-mailand-palermo-malta-palma-zypern-ab-wien-bratislava-375008
+1. **Korean Air: Los Angeles – Da Nang, Vietnam, Vietnam. $805. Roundtrip, including all Taxes**  
+   价格：$805（≈¥5,371） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/29/korean-air-los-angeles-da-nang-vietnam-vietnam-805-roundtrip-including-all-taxes/
 1. **PRICE DROP 💥 Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €284**  
    价格：€284（≈¥2,026） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
+1. **Korean Air: Dallas – Da Nang, Vietnam, Vietnam. $837. Roundtrip, including all Taxes**  
+   价格：$837（≈¥5,585） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/29/korean-air-dallas-da-nang-vietnam-vietnam-837-roundtrip-including-all-taxes/
 1. **SUMMER ☀️ Cheap flights from Germany to Seattle from €348**  
    价格：€348（≈¥2,483） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/
+1. **Scandinavian Airlines: Chicago – Gothenburg, Sweden. $485 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$485（≈¥3,236） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-chicago-gothenburg-sweden-485-basic-economy-585-regular-economy-roundtrip-including-all-taxes/
+1. **Icelandair: Miami – Oslo, Norway. $568 (Basic Economy) / $688 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$568（≈¥3,790） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/icelandair-miami-oslo-norway-568-basic-economy-688-regular-economy-roundtrip-including-all-taxes/
+1. **jetBlue: New York – Punta Cana, Dominican Republic. $271 (Basic Economy) / $341 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$271（≈¥1,808） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/jetblue-new-york-punta-cana-dominican-republic-271-basic-economy-341-regular-economy-roundtrip-including-all-taxes/
+1. **Korean Air: Boston – Angeles, Philippines. $857. Roundtrip, including all Taxes**  
+   价格：$857（≈¥5,718） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/korean-air-boston-angeles-philippines-857-roundtrip-including-all-taxes/
+1. **Cheap full-service flights from many European cities to South Korea from €449**  
+   价格：€449（≈¥3,194） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/
 1. **PEAK SEASON🌴 🥥 Cheap direct flights from the UK to Jamaica from £433**  
    价格：€433（≈¥3,090） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/
@@ -70,12 +94,18 @@
 1. **INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America from €440**  
    价格：€440（≈¥3,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/
+1. **Scandinavian Airlines: Washington D.C. – Mumbai, India.  $721 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$721（≈¥4,811） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-washington-d-c-mumbai-india-721-basic-economy-821-regular-economy-roundtrip-including-all-taxes/
 1. **Sale to South East Asia 😎 🌴Cheap full-service flights from Budapest to many destinations from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/
 1. **😎 ✌️ Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516**  
    价格：€516（≈¥3,682） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/
+1. **Holiday in Mauritius from €817 p.p. 😎 🏝️  Cheap flights from Prague & Vienna + car hire + 7-night stay at well-rated hotel**  
+   价格：€817（≈¥5,812） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e817/
 1. **HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/
