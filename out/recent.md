@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 19:59
+# 捡漏雷达（最近 12 小时） · 2026-12-29 21:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -11,9 +11,6 @@
    https://www.mydealz.de/deals/prime-the-north-face-unisex-hike-packable-shell-softshelljacken-grosse-s-2903349
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Montre Connectée Apple Watch Series 10 - 42 mm GPS, Bracelet Sport Noir S/M (Via 209,5€ sur la Carte de Fidélité, Sélection de Magasins)**  
-   价格：€209.50（≈¥1,495），别家最低 €419，便宜 50% · 商家：Carrefour · 热度：241° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/montre-connectee-apple-watch-series-10-42-mm-gps-bracelet-sport-noir-sm-via-2095eur-sur-la-carte-selection-de-magasins-3494722
 1. **Appareil photo instantané hybride Fujifilm instax mini Evo Cinema 3 en 1**  
    价格：€178（≈¥1,270），别家最低 €290，便宜 39% · 商家：Amazon · 热度：262° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/appareil-photo-instantane-hybride-fujifilm-instax-mini-evo-cinema-3-en-1-3494658
@@ -23,9 +20,9 @@
 1. **Nintendo switch 2 + Mario Kart World - (93,80€ en bon d’achat) Hyper U La Montagne (44)**  
    价格：€375.20（≈¥2,677），别家最低 €450，便宜 17% · 商家：Magasins U · 热度：353° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/nintendo-switch-2-mario-kart-world-3494936
-1. **iPhone 16 Pro Titan Wüstensand, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie**  
-   价格：€615.60（≈¥4,393） · 商家：Back Market · 热度：319° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/iphone-16-pro-titan-wustensand-128-gb-esim-zustand-hervorragend-12-monate-garantie-2898325
+1. **Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD $680 + Free S&H**  
+   价格：$680（≈¥4,537） · 商家：- · 热度：255° · US · Slickdeals 首页 · 0 小时前   
+   https://slickdeals.net/f/20594115-acer-revo-box-ai-mini-pc-desktop-copilot-pc-amd-ryzen-ai-9-465-2026-16gb-ddr5-memory-512gb-storage-black-679-99
 1. **HP OMEN Transcend 14 Laptop: 14" 120Hz 3K OLED, Ultra 9 285H, RTX 5070, 32GB RAM $1900 (1TB SSD) + Free S&H**  
    价格：$1,900（≈¥12,678） · 商家：- · 热度：249° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20593611-hp-omen-transcend-14-laptop-14-120hz-3k-oled-ultra-9-285h-rtx-5070-32gb-ram-1900-1tb-ssd-free-s-h
@@ -58,9 +55,6 @@
 1. **Flüge nach New York City / USA - inkl. Rückflug von Frankfurt nonstop 337€, Prag 288€, München (Feb / Condor)**  
    价格：€288（≈¥2,049） · 商家：SkyExplorer · 热度：420° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/fluge-nach-new-york-city-usa-inkl-ruckflug-von-munchen-feb-condor-2890389
-1. **Wochenend-Flüge 5.–7.2. ab 29,95 € hin & retour, z.B. Barcelona, Rom, Mailand, Palermo, Malta, Palma, Zypern ab Wien & Bratislava**  
-   价格：€29.95（≈¥214） · 商家：Ryanair · 热度：303° · AT · Preisjäger 热门 · 17 小时前   
-   https://www.preisjaeger.at/deals/wochenend-fluge-5-72-ab-2995-eur-hin-retour-zb-barcelona-rom-mailand-palermo-malta-palma-zypern-ab-wien-bratislava-375008
 1. **Korean Air: Los Angeles – Da Nang, Vietnam, Vietnam. $805. Roundtrip, including all Taxes**  
    价格：$805（≈¥5,371） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-los-angeles-da-nang-vietnam-vietnam-805-roundtrip-including-all-taxes/
@@ -73,12 +67,12 @@
 1. **Korean Air: Dallas – Da Nang, Vietnam, Vietnam. $837. Roundtrip, including all Taxes**  
    价格：$837（≈¥5,585） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-dallas-da-nang-vietnam-vietnam-837-roundtrip-including-all-taxes/
-1. **SUMMER ☀️ Cheap flights from Germany to Seattle from €348**  
-   价格：€348（≈¥2,483） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/
 1. **Scandinavian Airlines: Chicago – Gothenburg, Sweden. $485 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$485（≈¥3,236） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-chicago-gothenburg-sweden-485-basic-economy-585-regular-economy-roundtrip-including-all-taxes/
+1. **Full-service direct flights from London to the tropical island of Hainan, China 🏝️ for £483**  
+   价格：€483（≈¥3,436） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/
 1. **Emirates deal 😏 🥂 Full-service flights from many European cities to many destinations in Asia and Africa from €547**  
    价格：€547（≈¥3,892） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-asia-e547/
@@ -121,12 +115,12 @@
 1. **Sale to South East Asia 😎 🌴Cheap full-service flights from Budapest to many destinations from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/
-1. **😎 ✌️ Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516**  
-   价格：€516（≈¥3,682） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/
 1. **Cheap! High-season full-service flights from Italy to Zanzibar 🌴 🥥  from €414**  
    价格：€414（≈¥2,945） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-to-zanzibar-5/
+1. **Off to South Korea 🍜  🇰🇷  SAS flights from several Polish cities to Seoul from €562**  
+   价格：€562（≈¥3,998） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-south-korea-e562-2/
 1. **Korean Air: San Francisco – Cebu, Philippines. $800. Roundtrip, including all Taxes**  
    价格：$800（≈¥5,338） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-san-francisco-cebu-philippines-800-roundtrip-including-all-taxes/
@@ -139,6 +133,9 @@
 1. **HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/
+1. **Korean Air: Seattle – Da Nang, Vietnam, Vietnam. $751. Roundtrip, including all Taxes**  
+   价格：$751（≈¥5,011） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/29/korean-air-seattle-da-nang-vietnam-vietnam-751-roundtrip-including-all-taxes/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
