@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 03:09
+# 捡漏雷达（最近 12 小时） · 2026-12-29 05:07
 
-扫描 10/10 个来源，301 条 → 新的值得看 29 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
+扫描 10/10 个来源，301 条 → 新的值得看 28 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -49,9 +49,6 @@
 1. **Singapore Air: Los Angeles – Bangkok, Thailand. $731. Roundtrip, including all Taxes**  
    价格：$731（≈¥4,885） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/28/singapore-air-los-angeles-bangkok-thailand-731-roundtrip-including-all-taxes/
-1. **Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return**  
-   价格：€1,307（≈¥9,326） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/
 1. **Qatar Airways: Miami – Goa, India. $986. Roundtrip, including all Taxes**  
    价格：$986（≈¥6,589） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/28/qatar-airways-miami-goa-india-986-roundtrip-including-all-taxes/

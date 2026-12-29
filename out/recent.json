@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:09:07.290000+00:00",
+ "generated_at": "2026-12-29T05:07:31.631575+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1355,
@@ -502,41 +502,6 @@
     "link": "https://www.theflightdeal.com/2026/12/28/singapore-air-los-angeles-bangkok-thailand-731-roundtrip-including-all-taxes/"
    },
    "first_seen": "2026-12-28T19:56:06.509001+00:00"
-  },
-  {
-   "source": "Fly4free",
-   "region": "EU",
-   "title": "Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return",
-   "link": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/",
-   "guid": "https://www.fly4free.com/?p=787890",
-   "published": "2026-12-28T15:30:34+00:00",
-   "currency": "EUR",
-   "price": 1307.0,
-   "original": null,
-   "heat": null,
-   "merchant": "",
-   "category": "Europe",
-   "summary": "An excellent opportunity to experience premium long-haul travel without the usual Business Class price tag! Gulf Air is offering discounted return flights from Athens to Shanghai via Bahrain from €1307. Availability extends from April to August 2027, including the summer holidays. The fare includes a generous baggage allowance, premium airport services and potentially complimentary hotel accommoda",
-   "kind": "travel",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "travel",
-   "score": -2.356335875,
-   "tags": [],
-   "discount": null,
-   "line": {
-    "title": "Business Class bargain! 🔥 Gulf Air flights from Athens to Shanghai with fully flat beds from €1,307 return",
-    "price": "€1,307（≈¥9,326）",
-    "merchant": "-",
-    "heat": "-",
-    "where": "EU · Fly4free",
-    "age": "0 小时前",
-    "tags": "",
-    "link": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-shanghai/"
-   },
-   "first_seen": "2026-12-28T15:58:50.569778+00:00"
   },
   {
    "source": "The Flight Deal",
