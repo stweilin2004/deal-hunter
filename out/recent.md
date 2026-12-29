@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 17:55
+# 捡漏雷达（最近 12 小时） · 2026-12-29 19:59
 
-扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -55,12 +55,18 @@
 1. **Vol A/R Paris (CDG) ⇄ Tokyo Narita (NRT), Japon | Du 3 au 18 juin 2027 via Xiamen | Bagage cabine et soute de 23 kg inclus**  
    价格：€573（≈¥4,076） · 商家：Skyscanner · 热度：494° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/vol-ar-paris-cdg-tokyo-narita-nrt-japon-du-3-au-18-juin-2027-via-xiamen-bagage-cabine-et-soute-de-23-kg-inclus-3495067
+1. **Flüge nach New York City / USA - inkl. Rückflug von Frankfurt nonstop 337€, Prag 288€, München (Feb / Condor)**  
+   价格：€288（≈¥2,049） · 商家：SkyExplorer · 热度：420° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/fluge-nach-new-york-city-usa-inkl-ruckflug-von-munchen-feb-condor-2890389
 1. **Wochenend-Flüge 5.–7.2. ab 29,95 € hin & retour, z.B. Barcelona, Rom, Mailand, Palermo, Malta, Palma, Zypern ab Wien & Bratislava**  
    价格：€29.95（≈¥214） · 商家：Ryanair · 热度：303° · AT · Preisjäger 热门 · 17 小时前   
    https://www.preisjaeger.at/deals/wochenend-fluge-5-72-ab-2995-eur-hin-retour-zb-barcelona-rom-mailand-palermo-malta-palma-zypern-ab-wien-bratislava-375008
 1. **Korean Air: Los Angeles – Da Nang, Vietnam, Vietnam. $805. Roundtrip, including all Taxes**  
    价格：$805（≈¥5,371） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-los-angeles-da-nang-vietnam-vietnam-805-roundtrip-including-all-taxes/
+1. **KLM Royal Dutch: San Francisco – Kigali, Rwanda. $938. Roundtrip, including all Taxes**  
+   价格：$938（≈¥6,259） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/29/klm-royal-dutch-san-francisco-kigali-rwanda-938-roundtrip-including-all-taxes/
 1. **PRICE DROP 💥 Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €284**  
    价格：€284（≈¥2,026） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
@@ -73,9 +79,21 @@
 1. **Scandinavian Airlines: Chicago – Gothenburg, Sweden. $485 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$485（≈¥3,236） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-chicago-gothenburg-sweden-485-basic-economy-585-regular-economy-roundtrip-including-all-taxes/
+1. **Emirates deal 😏 🥂 Full-service flights from many European cities to many destinations in Asia and Africa from €547**  
+   价格：€547（≈¥3,892） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-asia-e547/
+1. **Scandinavian Airlines: Los Angeles  – Gdansk, Poland. $672 (Basic Economy) / $772 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$672（≈¥4,484） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-los-angeles-gdansk-poland-672-basic-economy-772-regular-economy-roundtrip-including-all-taxes/
 1. **Icelandair: Miami – Oslo, Norway. $568 (Basic Economy) / $688 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$568（≈¥3,790） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/icelandair-miami-oslo-norway-568-basic-economy-688-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Portland – Krakow, Poland. $729 (Basic Economy) / $989 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$729（≈¥4,864） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/delta-portland-krakow-poland-729-basic-economy-989-regular-economy-roundtrip-including-all-taxes/
+1. **American: Phoenix – Madrid, Spain. $734 (Basic Economy) / $974 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$734（≈¥4,898） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/american-phoenix-madrid-spain-734-basic-economy-974-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – Punta Cana, Dominican Republic. $271 (Basic Economy) / $341 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$271（≈¥1,808） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/jetblue-new-york-punta-cana-dominican-republic-271-basic-economy-341-regular-economy-roundtrip-including-all-taxes/
@@ -97,24 +115,30 @@
 1. **Scandinavian Airlines: Washington D.C. – Mumbai, India.  $721 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$721（≈¥4,811） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-washington-d-c-mumbai-india-721-basic-economy-821-regular-economy-roundtrip-including-all-taxes/
+1. **jetBlue: New York – Montego Bay, Jamaica. $281 (Basic Economy) / $331 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$281（≈¥1,875） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/29/jetblue-new-york-montego-bay-jamaica-281-basic-economy-331-regular-economy-roundtrip-including-all-taxes/
 1. **Sale to South East Asia 😎 🌴Cheap full-service flights from Budapest to many destinations from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/
 1. **😎 ✌️ Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516**  
    价格：€516（≈¥3,682） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/
+1. **Cheap! High-season full-service flights from Italy to Zanzibar 🌴 🥥  from €414**  
+   价格：€414（≈¥2,945） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/cheap-flights-to-zanzibar-5/
+1. **Korean Air: San Francisco – Cebu, Philippines. $800. Roundtrip, including all Taxes**  
+   价格：$800（≈¥5,338） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/29/korean-air-san-francisco-cebu-philippines-800-roundtrip-including-all-taxes/
+1. **Qatar Airways: Philadelphia – New Delhi, India. $903. Roundtrip, including all Taxes**  
+   价格：$903（≈¥6,025） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/29/qatar-airways-philadelphia-new-delhi-india-903-roundtrip-including-all-taxes/
 1. **Holiday in Mauritius from €817 p.p. 😎 🏝️  Cheap flights from Prague & Vienna + car hire + 7-night stay at well-rated hotel**  
    价格：€817（≈¥5,812） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e817/
 1. **HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475**  
    价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/
-1. **PRICE DROP 💥 Cheap flights from many European cities to New York 🏙️ & Toronto 🍁 from €284**  
-   价格：€284（≈¥2,020） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
-1. **Venice escape! 💕 🥂 Well-rated and central Hotel Tiziano for €70/double**  
-   价格：€70（≈¥499） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
