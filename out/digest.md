@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-29 10:01
+# 捡漏雷达 · 2026-12-29 11:55
 
 扫描 10/10 个来源，301 条 → 新的值得看 5 条（已剔除过期 0 条）（汇率：1€≈¥7.14，1$≈¥6.68，1£≈¥8.54）
 
@@ -6,25 +6,26 @@
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **(Prime) The North Face Unisex Hike Packable Shell Softshelljacken - Größe S**  
-   价格：€54.98（≈¥392），别家最低 €72.12，便宜 24% · 商家：Amazon · 热度：58° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/prime-the-north-face-unisex-hike-packable-shell-softshelljacken-grosse-s-2903349
+今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Appareil photo instantané hybride Fujifilm instax mini Evo Cinema 3 en 1**  
-   价格：€178（≈¥1,270），别家最低 €290，便宜 39% · 商家：Amazon · 热度：262° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/appareil-photo-instantane-hybride-fujifilm-instax-mini-evo-cinema-3-en-1-3494658
-1. **Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H**  
-   价格：$157.30（≈¥1,051） · 商家：Acer via eBay · 热度：210° · US · Slickdeals 首页 · 4 小时前   
-   https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship
-1. **Nintendo eShop 100 EUR Guthaben für knapp 80 EUR**  
-   价格：€80.73（≈¥576） · 商家：- · 热度：202° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/nintendo-eshop-100-eur-guthaben-fur-knapp-80-eur-375026
+1. **Imprimante 3D Multicolore Anycubic x Joybuy Kobra S1 ACE 2 Pro Combo**  
+   价格：€429（≈¥3,061） · 商家：JoyBuy · 热度：227° · FR · Dealabs 热门 · 4 小时前   
+   https://www.dealabs.com/bons-plans/anycubicxjoybuy-kobra-s1-ace-2-pro-combo-imprimante-3d-multicolore-3494647
+1. **Carte PSN 100€ (Dématérialisé)**  
+   价格：€90.10（≈¥643） · 商家：ShopTo · 热度：209° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/carte-psn-100eur-3494940
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America from €440**  
-   价格：€440（≈¥3,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/
+1. **Prag: 4* Century Old Town MGallery in Kafkas altem Bürohaus | 1–10 Nächte inkl. Frühstück | ab 112 € für 2 [Jan.–Mai 2027]**  
+   价格：€112（≈¥799），别家最低 €162，便宜 31% · 商家：Voyage Privé · 热度：362° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/prag-4-century-old-town-mgallery-in-kafkas-altem-burohaus-1-10-nachte-inkl-fruhstuck-ab-112-eur-fur-2-jan-mai-2027-2900824
+1. **PEAK SEASON🌴 🥥 Cheap direct flights from the UK to Jamaica from £433**  
+   价格：€433（≈¥3,090） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/
+1. **HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475**  
+   价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
