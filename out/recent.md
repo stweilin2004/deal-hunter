@@ -1,19 +1,14 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 21:52
+# 捡漏雷达（最近 12 小时） · 2026-12-29 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **(Prime) The North Face Unisex Hike Packable Shell Softshelljacken - Größe S**  
-   价格：€54.98（≈¥392），别家最低 €72.12，便宜 24% · 商家：Amazon · 热度：58° · DE · Mydealz 最新 · 1 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/prime-the-north-face-unisex-hike-packable-shell-softshelljacken-grosse-s-2903349
+今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Appareil photo instantané hybride Fujifilm instax mini Evo Cinema 3 en 1**  
-   价格：€178（≈¥1,270），别家最低 €290，便宜 39% · 商家：Amazon · 热度：262° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/appareil-photo-instantane-hybride-fujifilm-instax-mini-evo-cinema-3-en-1-3494658
 1. **ACER Acer Aspire 16 AI (A16-11M-X64E) Notebook, 16 Zoll, WUXGA, Snapdragon X X1-26-100 Prozessor, 16 GB, 512 GB**  
    价格：€499（≈¥3,561），别家最低 €736.03，便宜 32% · 商家：MediaMarkt · 热度：246° · AT · Preisjäger 热门 · 4 小时前   
    https://www.preisjaeger.at/deals/acer-acer-aspire-16-ai-a16-11m-x64e-notebook-16-zoll-wuxga-snapdragon-x-x1-26-100-prozessor-16-gb-512-gb-375020
@@ -38,12 +33,9 @@
 1. **Carte PSN 100€ (Dématérialisé)**  
    价格：€90.10（≈¥643） · 商家：ShopTo · 热度：209° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/carte-psn-100eur-3494940
-1. **Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H**  
-   价格：$157.30（≈¥1,051） · 商家：Acer via eBay · 热度：210° · US · Slickdeals 首页 · 4 小时前   
-   https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship
-1. **Nintendo eShop 100 EUR Guthaben für knapp 80 EUR**  
-   价格：€80.73（≈¥576） · 商家：- · 热度：202° · AT · Preisjäger 热门 · 3 小时前   
-   https://www.preisjaeger.at/deals/nintendo-eshop-100-eur-guthaben-fur-knapp-80-eur-375026
+1. **VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.**  
+   价格：€28,490（≈¥202,686） · 商家：- · 热度：211° · DE · Mydealz 热门 · 2 小时前   
+   https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Prag: 4* Century Old Town MGallery in Kafkas altem Bürohaus | 1–10 Nächte inkl. Frühstück | ab 112 € für 2 [Jan.–Mai 2027]**  
@@ -103,9 +95,6 @@
 1. **B&B stay at well-rated 4* hotel in exotic Gili Islands, Indonesia 🌴 🥥 for €47/double**  
    价格：€47（≈¥334） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-air-e47-3/
-1. **INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America from €440**  
-   价格：€440（≈¥3,140） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/
 1. **Scandinavian Airlines: Washington D.C. – Mumbai, India.  $721 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$721（≈¥4,811） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-washington-d-c-mumbai-india-721-basic-economy-821-regular-economy-roundtrip-including-all-taxes/
@@ -136,6 +125,9 @@
 1. **Korean Air: Seattle – Da Nang, Vietnam, Vietnam. $751. Roundtrip, including all Taxes**  
    价格：$751（≈¥5,011） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-seattle-da-nang-vietnam-vietnam-751-roundtrip-including-all-taxes/
+1. **Top-rated 4🌟 Carlton Hotel Buda Castle in Budapest for €50/double**  
+   价格：€50（≈¥356） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e50-3/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
