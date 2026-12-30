@@ -1,8 +1,11 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 19:57
+# 捡漏雷达（最近 12 小时） · 2026-12-30 21:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
+1. **SUNLU AMS Heater for Bambu Lab AMS Gen 1 Upgrade, 4-Spool Print & Dry Simultaneously - With Applied Code (Possible Bundle Deal Available)**  
+   价格：£52.69（≈¥446） · 商家：Amazon · 热度：17° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
+   https://www.hotukdeals.com/deals/glitch-sunlu-ams-filament-dryer-and-10kg-of-matte-pla-offer-mixup-5078050
 1. **Microsoft 365 Family | 6 People | 2 TB Cloud Storage / Personal Sub = £59.49 - 1 Year Subscription, Annual auto-renewing Amazon Sub**  
    价格：£73.49（≈¥627） · 商家：Amazon · 热度：39° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
    https://www.hotukdeals.com/deals/microsoft-365-family-6-people-2-tb-cloud-storage-personal-sub-ps5949-1-year-subscription-annual-auto-renewing-amazon-sub-5077685
@@ -14,9 +17,6 @@
 1. **CUPRA Leon Sportstourer 2.0TSI DSG 4×4|204PS|Anhängerkupplung|Panorama|Sennheiser|Sitzheizung|ACC|Rückfahrkamera uvm.|EU TZ.**  
    价格：€31,790（≈¥226,164），原价 €57,260，便宜 44% · 商家：- · 热度：208° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/cupra-leon-sportstourer-20tsi-dsg-44204psanhangerkupplungpanoramasennheisersitzheizungaccruckfahrkamera-uvmeu-tz-2903996
-1. **[Joybuy] DJI Osmo Mobile 8 Smartphone-Gimbal inkl. Multifunktionsmodul, magnetischer Handyhalterung und Zubehör**  
-   价格：€80（≈¥569），别家最低 €125，便宜 36% · 商家：Joybuy · 热度：496° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/joybuy-dji-osmo-mobile-8-smartphone-gimbal-inkl-multifunktionsmodul-magnetischer-handyhalterung-und-zubehor-black-friday-deal-2876541
 1. **Imprimante 3D elegoo Mars 5 Ultra**  
    价格：€249（≈¥1,771），别家最低 €362，便宜 31% · 商家：Elegoo · 热度：236° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/imprimante-3d-elegoo-mars-5-ultra-3495353
@@ -58,9 +58,6 @@
    https://www.preisjaeger.at/deals/ugreen-dockingstation-3-monitore-fur-windows-25-gbe-ohne-netzteil-375041
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **80 Jahre Costa: 141 Tage Weltreise Kreuzfahrt ab/bis Rom inkl. Getränkepaket, 30 Landausflügen & 20.000 Extra-C|Club-Punkten ab 19.889€ p.P.**  
-   价格：€39,778（≈¥282,993） · 商家：E-Hoi · 热度：444° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/80-jahre-costa-141-tage-weltreise-kreuzfahrt-abbis-rom-inkl-getrankepaket-30-landausflugen-20000-extra-cclub-punkten-ab-19889eur-pp-2896198
 1. **United: San Francisco – Orlando, Florida (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/30/united-san-francisco-orlando-florida-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
@@ -88,6 +85,9 @@
 1. **Iberia: Boston – Madrid, Spain. $479 (Basic Economy) / $719 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$479（≈¥3,191） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/30/iberia-boston-madrid-spain-479-basic-economy-719-regular-economy-roundtrip-including-all-taxes/
+1. **Cheap 💫 Historic hotel in the heart of Genoa from €51/double ☀️**  
+   价格：€51（≈¥360） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/
 1. **Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double**  
    价格：€134（≈¥953） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/
@@ -103,9 +103,6 @@
 1. **jetBlue: New York – San Juan, Puerto Rico. $197 (Basic Economy) / $237 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$197（≈¥1,312） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/30/jetblue-new-york-san-juan-puerto-rico-197-basic-economy-237-regular-economy-roundtrip-including-all-taxes/
-1. **Bargain fares! 😎  Cheap non-stop flights from Paris to Montreal, Canada for €343**  
-   价格：€343（≈¥2,440） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/
 1. **🔥 INCREDIBLY LOW FARES 🌴 Flights from Poland to Colombo, Sri Lanka from €214**  
    价格：€214（≈¥1,511） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e269/
@@ -121,6 +118,9 @@
 1. **Winter escape in Florida 😎  🌊 Cheap direct flights from Manchester to Orlando for £372**  
    价格：€372（≈¥2,647） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/
+1. **🌏🌺 From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508**  
+   价格：€1,508（≈¥10,646） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/
 1. **Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360**  
    价格：€360（≈¥2,561） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/
