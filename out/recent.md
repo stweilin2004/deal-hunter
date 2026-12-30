@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 08:19
+# 捡漏雷达（最近 12 小时） · 2026-12-30 09:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 7 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,26 +12,32 @@
 1. **[Joybuy] DJI Osmo Mobile 8 Smartphone-Gimbal inkl. Multifunktionsmodul, magnetischer Handyhalterung und Zubehör**  
    价格：€80（≈¥569），别家最低 €125，便宜 36% · 商家：Joybuy · 热度：496° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/joybuy-dji-osmo-mobile-8-smartphone-gimbal-inkl-multifunktionsmodul-magnetischer-handyhalterung-und-zubehor-black-friday-deal-2876541
-1. **Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD $680 + Free S&H**  
-   价格：$680（≈¥4,537） · 商家：- · 热度：255° · US · Slickdeals 首页 · 0 小时前   
-   https://slickdeals.net/f/20594115-acer-revo-box-ai-mini-pc-desktop-copilot-pc-amd-ryzen-ai-9-465-2026-16gb-ddr5-memory-512gb-storage-black-679-99
+1. **Imprimante 3D elegoo Mars 5 Ultra**  
+   价格：€249（≈¥1,771），别家最低 €362，便宜 31% · 商家：Elegoo · 热度：236° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/imprimante-3d-elegoo-mars-5-ultra-3495353
+1. **Logitech MX Brio 4K-Webcam + K120 Tastatur + M196 Maus**  
+   价格：€115.47（≈¥821），别家最低 €193.77，便宜 40% · 商家：Logitech · 热度：201° · AT · Preisjäger 热门 · 15 小时前   
+   https://www.preisjaeger.at/deals/logitech-mx-brio-4k-webcam-k120-tastatur-m196-maus-375046
 1. **VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.**  
    价格：€28,490（≈¥202,686） · 商家：- · 热度：211° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709
+1. **UGREEN Dockingstation 3 Monitore für Windows, 2,5 GbE, ohne Netzteil**  
+   价格：€83.06（≈¥591），别家最低 €116.16，便宜 28% · 商家：Amazon · 热度：212° · AT · Preisjäger 热门 · 12 小时前   
+   https://www.preisjaeger.at/deals/ugreen-dockingstation-3-monitore-fur-windows-25-gbe-ohne-netzteil-375041
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **80 Jahre Costa: 141 Tage Weltreise Kreuzfahrt ab/bis Rom inkl. Getränkepaket, 30 Landausflügen & 20.000 Extra-C|Club-Punkten ab 19.889€ p.P.**  
    价格：€39,778（≈¥282,993） · 商家：E-Hoi · 热度：444° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/80-jahre-costa-141-tage-weltreise-kreuzfahrt-abbis-rom-inkl-getrankepaket-30-landausflugen-20000-extra-cclub-punkten-ab-19889eur-pp-2896198
-1. **Full-service direct flights from London to the tropical island of Hainan, China 🏝️ for £483**  
-   价格：€483（≈¥3,436） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/
+1. **HIGH SEASON 🌴 🥥 Cheap non-stop flights from Dusseldorf to Curaçao for €497**  
+   价格：€497（≈¥3,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/
 1. **Bargain fares! 😎  Cheap non-stop flights from Paris to Montreal, Canada for €343**  
    价格：€343（≈¥2,440） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/
-1. **Off to South Korea 🍜  🇰🇷  SAS flights from several Polish cities to Seoul from €562**  
-   价格：€562（≈¥3,998） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-south-korea-e562-2/
+1. **Winter escape in Florida 😎  🌊 Cheap direct flights from Manchester to Orlando for £372**  
+   价格：€372（≈¥2,647） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
