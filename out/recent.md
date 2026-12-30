@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 21:52
+# 捡漏雷达（最近 12 小时） · 2026-12-30 23:47
 
-扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 1. **SUNLU AMS Heater for Bambu Lab AMS Gen 1 Upgrade, 4-Spool Print & Dry Simultaneously - With Applied Code (Possible Bundle Deal Available)**  
@@ -14,15 +14,15 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
+1. **[1.993,17€ eff.] AMD Ryzen Threadripper PRO 7985WX Boxed (64C/128T, 3.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback**  
+   价格：€2,099（≈¥14,819），别家最低 €7,301，便宜 71% · 商家：Joybuy · 热度：641° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/443074eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-64c128t-320-530-ghz-sockel-str5-8x-channel-ddr5-fernwartung-6-cashback-2894768
 1. **CUPRA Leon Sportstourer 2.0TSI DSG 4×4|204PS|Anhängerkupplung|Panorama|Sennheiser|Sitzheizung|ACC|Rückfahrkamera uvm.|EU TZ.**  
    价格：€31,790（≈¥226,164），原价 €57,260，便宜 44% · 商家：- · 热度：208° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/cupra-leon-sportstourer-20tsi-dsg-44204psanhangerkupplungpanoramasennheisersitzheizungaccruckfahrkamera-uvmeu-tz-2903996
-1. **Imprimante 3D elegoo Mars 5 Ultra**  
-   价格：€249（≈¥1,771），别家最低 €362，便宜 31% · 商家：Elegoo · 热度：236° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/imprimante-3d-elegoo-mars-5-ultra-3495353
-1. **Logitech MX Brio 4K-Webcam + K120 Tastatur + M196 Maus**  
-   价格：€115.47（≈¥821），别家最低 €193.77，便宜 40% · 商家：Logitech · 热度：201° · AT · Preisjäger 热门 · 15 小时前   
-   https://www.preisjaeger.at/deals/logitech-mx-brio-4k-webcam-k120-tastatur-m196-maus-375046
+1. **[1.898,21€ eff.] AMD Ryzen Threadripper PRO 7975WX Boxed (32C/64T, 4.00-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback**  
+   价格：€1,999（≈¥14,113），别家最低 €3,947.37，便宜 49% · 商家：Joybuy · 热度：321° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/267971eur-eff-amd-ryzen-threadripper-pro-7985wx-boxed-32c64t-400-530-ghz-str5-8x-channel-ddr5-128x-pcie5-lanes-6-cashback-2897730
 1. **HP ProDesk 405 G6 Mini PC - AMD Ryzen 3 4300GE, 8GB RAM aufrüstbar, 256GB NVMe SSD, 2x DP + HDMI, Win 11 Pro - refurbished Office-PC**  
    价格：€170.95（≈¥1,207） · 商家：eBay · 热度：303° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161
@@ -53,9 +53,6 @@
 1. **Disque Dur Externe Portable WD My Passport - WD 6To My Passport**  
    价格：€194.99（≈¥1,377），别家最低 €244.26，便宜 20% · 商家：Amazon · 热度：216° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767
-1. **UGREEN Dockingstation 3 Monitore für Windows, 2,5 GbE, ohne Netzteil**  
-   价格：€83.06（≈¥591），别家最低 €116.16，便宜 28% · 商家：Amazon · 热度：212° · AT · Preisjäger 热门 · 12 小时前   
-   https://www.preisjaeger.at/deals/ugreen-dockingstation-3-monitore-fur-windows-25-gbe-ohne-netzteil-375041
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **United: San Francisco – Orlando, Florida (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
@@ -94,9 +91,6 @@
 1. **Fantastic Business Class bargain! 🔥 Gulf Air flights from Athens to Manila, the Philippines, with fully flat beds from €1,199 return**  
    价格：€1,199（≈¥8,465） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/
-1. **HIGH SEASON 🌴 🥥 Cheap non-stop flights from Dusseldorf to Curaçao for €497**  
-   价格：€497（≈¥3,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/
 1. **United: Washington D.C. – San Diego (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/30/united-washington-d-c-san-diego-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
@@ -115,9 +109,6 @@
 1. **United: Philadelphia – Portland, Oregon (and vice versa). $292 (Basic Economy) / $422 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$292（≈¥1,945） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/30/united-philadelphia-portland-oregon-and-vice-versa-292-basic-economy-422-regular-economy-roundtrip-including-all-taxes/
-1. **Winter escape in Florida 😎  🌊 Cheap direct flights from Manchester to Orlando for £372**  
-   价格：€372（≈¥2,647） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/
 1. **🌏🌺 From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508**  
    价格：€1,508（≈¥10,646） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/
