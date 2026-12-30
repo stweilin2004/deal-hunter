@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-29 23:47
+# 捡漏雷达（最近 12 小时） · 2026-12-30 02:10
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -27,20 +27,11 @@
 1. **Carte PSN d'une valeur de 150€ (Dématérialisé)**  
    价格：€133.40（≈¥949） · 商家：ShopTo · 热度：222° · FR · Dealabs 热门 · 3 小时前   
    https://www.dealabs.com/bons-plans/carte-psn-valeur-150eur-dematerialise-3494977
-1. **Imprimante 3D Multicolore Anycubic x Joybuy Kobra S1 ACE 2 Pro Combo**  
-   价格：€429（≈¥3,061） · 商家：JoyBuy · 热度：227° · FR · Dealabs 热门 · 4 小时前   
-   https://www.dealabs.com/bons-plans/anycubicxjoybuy-kobra-s1-ace-2-pro-combo-imprimante-3d-multicolore-3494647
-1. **Carte PSN 100€ (Dématérialisé)**  
-   价格：€90.10（≈¥643） · 商家：ShopTo · 热度：209° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/carte-psn-100eur-3494940
 1. **VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.**  
    价格：€28,490（≈¥202,686） · 商家：- · 热度：211° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Prag: 4* Century Old Town MGallery in Kafkas altem Bürohaus | 1–10 Nächte inkl. Frühstück | ab 112 € für 2 [Jan.–Mai 2027]**  
-   价格：€112（≈¥799），别家最低 €162，便宜 31% · 商家：Voyage Privé · 热度：362° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/prag-4-century-old-town-mgallery-in-kafkas-altem-burohaus-1-10-nachte-inkl-fruhstuck-ab-112-eur-fur-2-jan-mai-2027-2900824
 1. **Vol A/R Paris (CDG) ⇄ Tokyo Narita (NRT), Japon | Du 3 au 18 juin 2027 via Xiamen | Bagage cabine et soute de 23 kg inclus**  
    价格：€573（≈¥4,076） · 商家：Skyscanner · 热度：494° · FR · Dealabs 热门 · 2 小时前   
    https://www.dealabs.com/bons-plans/vol-ar-paris-cdg-tokyo-narita-nrt-japon-du-3-au-18-juin-2027-via-xiamen-bagage-cabine-et-soute-de-23-kg-inclus-3495067
@@ -89,9 +80,6 @@
 1. **Cheap full-service flights from many European cities to South Korea from €449**  
    价格：€449（≈¥3,194） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/
-1. **PEAK SEASON🌴 🥥 Cheap direct flights from the UK to Jamaica from £433**  
-   价格：€433（≈¥3,090） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/
 1. **B&B stay at well-rated 4* hotel in exotic Gili Islands, Indonesia 🌴 🥥 for €47/double**  
    价格：€47（≈¥334） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-air-e47-3/
@@ -119,15 +107,18 @@
 1. **Holiday in Mauritius from €817 p.p. 😎 🏝️  Cheap flights from Prague & Vienna + car hire + 7-night stay at well-rated hotel**  
    价格：€817（≈¥5,812） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-mauritius-from-prague-vienna-e817/
-1. **HIGH SEASON 😎  Cheap full-service flights from Budapest to Vietnam from €475**  
-   价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/
 1. **Korean Air: Seattle – Da Nang, Vietnam, Vietnam. $751. Roundtrip, including all Taxes**  
    价格：$751（≈¥5,011） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-seattle-da-nang-vietnam-vietnam-751-roundtrip-including-all-taxes/
 1. **Top-rated 4🌟 Carlton Hotel Buda Castle in Budapest for €50/double**  
    价格：€50（≈¥356） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e50-3/
+1. **PRICE DROP 💥 Cheap flights from many European cities to New York 🏙️ & Toronto 🍁 from €284**  
+   价格：€284（≈¥2,020） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
+1. **Venice escape! 💕 🥂 Well-rated and central Hotel Tiziano for €70/double**  
+   价格：€70（≈¥499） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

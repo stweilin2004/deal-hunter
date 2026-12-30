@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:47:34.769900+00:00",
+ "generated_at": "2026-12-30T02:10:36.675851+00:00",
  "fx_to_cny": {
   "EUR": 7.1143,
   "CNY": 1.0,
@@ -7,30 +7,5 @@
   "GBP": 8.528801774261225
  },
  "errors": [],
- "deals": [
-  {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.",
-   "link": "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709",
-   "guid": "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709",
-   "published": "2026-12-29T22:27:11+01:00",
-   "currency": "EUR",
-   "price": 28490.0,
-   "original": null,
-   "heat": 211,
-   "merchant": "",
-   "category": "Auto & Motorrad",
-   "summary": "28.490€ Bei der AZF Gruppe bekommt ihr nun den VW T-Roc R-Line in verschiedenen Farben mit bis zu 37% Rabatt als EU Neuwagen ab 28.490€. UVP beträgt hier ca...",
-   "kind": "pepper",
-   "next_best": null,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 199.30182412222223,
-   "tags": [],
-   "discount": null
-  }
- ]
+ "deals": []
 }
