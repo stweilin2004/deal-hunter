@@ -1,4 +1,4 @@
-# 捡漏雷达 · 2026-12-30 17:53
+# 捡漏雷达 · 2026-12-30 19:57
 
 扫描 10/10 个来源，301 条 → 新的值得看 11 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
@@ -9,41 +9,41 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **HP ProDesk 405 G6 Mini PC - AMD Ryzen 3 4300GE, 8GB RAM aufrüstbar, 256GB NVMe SSD, 2x DP + HDMI, Win 11 Pro - refurbished Office-PC**  
-   价格：€170.95（≈¥1,207） · 商家：eBay · 热度：303° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161
-1. **PC 14" Dell Pro 14 Essential - FHD+ IPS 16:10, AMD Ryzen 7 250, Radeon 780M, 16 Go DDR5, SSD 512 Go, Windows 11 Pro (avec chargeur)**  
-   价格：€629.99（≈¥4,448），别家最低 €850，便宜 26% · 商家：Darty · 热度：298° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/pc-portable-14-dell-pro-14-essential-fhd-ips-1610-amd-ryzen-7-250-radeon-780m-16-go-ddr5-ssd-512-go-windows-11-pro-avec-chargeur-3495866
-1. **Microsoft Xbox Elite Wireless Controller Series 2 für Xbox SX/Xbox One/PC**  
-   价格：€133.49（≈¥942），别家最低 €186.56，便宜 28% · 商家：Amazon · 热度：238° · AT · Preisjäger 热门 · 5 小时前   
-   https://www.preisjaeger.at/deals/microsoft-xbox-elite-wireless-controller-series-2-fur-xbox-sxxbox-onepc-375079
+1. **Corsair Vengeance RGB PRO SL 16GB Kit DDR4-3200 CL16 Arbeitsspeicher für 136,89 € inkl. Versand (idealo ab 186,83 €) – alza**  
+   价格：€136.89（≈¥966），别家最低 €186.83，便宜 27% · 商家：Alza · 热度：229° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/corsair-vengeance-rgb-pro-sl-16gb-kit-ddr4-3200-cl16-arbeitsspeicher-fur-13689-eur-inkl-versand-idealo-ab-18683-eur-alza-2904184
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **The Shorthaul – American: Dallas – San Diego (and vice versa). $177 (Basic Economy) / $287 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$177（≈¥1,179） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/30/the-shorthaul-american-dallas-san-diego-and-vice-versa-177-basic-economy-287-regular-economy-roundtrip-including-all-taxes/
-1. **United: Chicago – San Diego (and vice versa). $133 (Basic Economy) / $253 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$133（≈¥886） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/30/united-chicago-san-diego-and-vice-versa-133-basic-economy-253-regular-economy-roundtrip-including-all-taxes/
-1. **Delta: Miami – New Delhi, India. $864 (Basic Economy) / $1,014 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$864（≈¥5,756） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2026/12/30/delta-miami-new-delhi-india-864-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/
-1. **Alaska Air: Newark – Portland, Oregon (and vice versa). $213 (Basic Economy) / $323 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$213（≈¥1,419） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/30/alaska-air-newark-portland-oregon-and-vice-versa-213-basic-economy-323-regular-economy-roundtrip-including-all-taxes/
-1. **Iberia: Boston – Madrid, Spain. $479 (Basic Economy) / $719 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$479（≈¥3,191） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/30/iberia-boston-madrid-spain-479-basic-economy-719-regular-economy-roundtrip-including-all-taxes/
-1. **Fantastic Business Class bargain! 🔥 Gulf Air flights from Athens to Manila, the Philippines, with fully flat beds from €1,199 return**  
-   价格：€1,199（≈¥8,465） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/
-1. **United: Washington D.C. – San Diego (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2026/12/30/united-washington-d-c-san-diego-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
-1. **💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €427**  
-   价格：€427（≈¥3,015） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427-2/
+1. **United: San Francisco – Orlando, Florida (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-san-francisco-orlando-florida-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Los Angeles – Philadelphia (and vice versa). $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$299（≈¥1,992） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/30/delta-los-angeles-philadelphia-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/
+1. **American: Portland – Tampa, Florida (and vice versa). $158 (Basic Economy) / $288 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$158（≈¥1,053） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/american-portland-tampa-florida-and-vice-versa-158-basic-economy-288-regular-economy-roundtrip-including-all-taxes-2/
+1. **American: Phoenix – Honolulu, Hawaii (and vice versa). $344 (Basic Economy) / $615 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$344（≈¥2,292） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/american-phoenix-honolulu-hawaii-and-vice-versa-344-basic-economy-615-regular-economy-roundtrip-including-all-taxes/
+1. **jetBlue: New York – San Juan, Puerto Rico. $197 (Basic Economy) / $237 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$197（≈¥1,312） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/jetblue-new-york-san-juan-puerto-rico-197-basic-economy-237-regular-economy-roundtrip-including-all-taxes/
+1. **🔥 INCREDIBLY LOW FARES 🌴 Flights from Poland to Colombo, Sri Lanka from €214**  
+   价格：€214（≈¥1,511） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e269/
+1. **United: San Francisco – Maui, Hawaii (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-san-francisco-maui-hawaii-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
+1. **United: Philadelphia – Portland, Oregon (and vice versa). $292 (Basic Economy) / $422 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$292（≈¥1,945） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-philadelphia-portland-oregon-and-vice-versa-292-basic-economy-422-regular-economy-roundtrip-including-all-taxes/
+1. **American: Seattle – Charleston, South Carolina (and vice versa). $178 (Basic Economy) / $308 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$178（≈¥1,186） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/30/american-seattle-charleston-south-carolina-and-vice-versa-178-basic-economy-308-regular-economy-roundtrip-including-all-taxes/
+1. **United: Los Angeles – Honolulu, Hawaii (and vice versa). $294 (Basic Economy) / $424 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$294（≈¥1,959） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-los-angeles-honolulu-hawaii-and-vice-versa-294-basic-economy-424-regular-economy-roundtrip-including-all-taxes/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
