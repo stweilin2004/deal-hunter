@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:58:07.767666+00:00",
+ "generated_at": "2026-12-30T11:52:25.085383+00:00",
  "window_hours": 12,
  "fx_to_cny": {
   "EUR": 7.1143,
@@ -115,39 +115,39 @@
    "first_seen": "2026-12-30T09:58:07.767666+00:00"
   },
   {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.",
-   "link": "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709",
-   "guid": "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709",
-   "published": "2026-12-29T22:27:11+01:00",
-   "currency": "EUR",
-   "price": 28490.0,
+   "source": "HotUKDeals 热门",
+   "region": "UK",
+   "title": "MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7\" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished",
+   "link": "https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550",
+   "guid": "https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550",
+   "published": "2026-12-30T11:11:11+00:00",
+   "currency": "GBP",
+   "price": 299.99,
    "original": null,
-   "heat": 211,
-   "merchant": "",
-   "category": "Auto & Motorrad",
-   "summary": "28.490€ Bei der AZF Gruppe bekommt ihr nun den VW T-Roc R-Line in verschiedenen Farben mit bis zu 37% Rabatt als EU Neuwagen ab 28.490€. UVP beträgt hier ca...",
+   "heat": 221,
+   "merchant": "LaptopOutlet",
+   "category": "Gaming",
+   "summary": "£299.99 - LaptopOutlet MSI Claw A1M-016UK Handheld Gaming Console – Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 7” Touchscreen | Windows 11 Take your PC gaming ...",
    "kind": "pepper",
    "next_best": null,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
    "section": "electronics",
-   "score": 199.30182412222223,
+   "score": 217.5644897375,
    "tags": [],
    "discount": null,
    "line": {
-    "title": "VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.",
-    "price": "€28,490（≈¥202,686）",
-    "merchant": "-",
-    "heat": "211°",
-    "where": "DE · Mydealz 热门",
-    "age": "2 小时前",
+    "title": "MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7\" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished",
+    "price": "£299.99（≈¥2,559）",
+    "merchant": "LaptopOutlet",
+    "heat": "221°",
+    "where": "UK · HotUKDeals 热门",
+    "age": "1 小时前",
     "tags": "",
-    "link": "https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709"
+    "link": "https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550"
    },
-   "first_seen": "2026-12-29T23:47:34.763840+00:00"
+   "first_seen": "2026-12-30T11:52:25.085383+00:00"
   },
   {
    "source": "Preisjäger 热门",
@@ -218,6 +218,41 @@
     "link": "https://www.mydealz.de/deals/80-jahre-costa-141-tage-weltreise-kreuzfahrt-abbis-rom-inkl-getrankepaket-30-landausflugen-20000-extra-cclub-punkten-ab-19889eur-pp-2896198"
    },
    "first_seen": "2026-12-30T08:19:41.693615+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
+   "guid": "https://www.fly4free.com/?p=788176",
+   "published": "2026-12-30T11:00:01+00:00",
+   "currency": "EUR",
+   "price": 134.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Historic Bauhaus architecture, beautifully redesigned interiors and the reliable quality of a renowned European hotel brand — an appealing choice for a stylish and comfortable stay in Switzerland's largest city.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -4.366069475,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double",
+    "price": "€134（≈¥953）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/"
+   },
+   "first_seen": "2026-12-30T11:52:25.085383+00:00"
   },
   {
    "source": "Fly4free",
@@ -323,6 +358,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/"
    },
    "first_seen": "2026-12-30T09:58:07.767666+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+   "guid": "https://www.fly4free.com/?p=788220",
+   "published": "2026-12-30T10:00:19+00:00",
+   "currency": "EUR",
+   "price": 360.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Looking for an affordable way to visit one of Asia’s most fascinating capitals? Royal Jordanian is offering return flights from London to Beijing from just £360, with checked baggage included.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.341069494444445,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360",
+    "price": "€360（≈¥2,561）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/"
+   },
+   "first_seen": "2026-12-30T11:52:25.085383+00:00"
   }
  ]
 }
