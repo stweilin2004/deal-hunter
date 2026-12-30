@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 14:09
+# 捡漏雷达（最近 12 小时） · 2026-12-30 15:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 1 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 1. **Microsoft 365 Family | 6 People | 2 TB Cloud Storage / Personal Sub = £59.49 - 1 Year Subscription, Annual auto-renewing Amazon Sub**  
@@ -29,12 +29,18 @@
 1. **Apple 13" iPad Air Gen. 8 Modell 2026 mit M4, Liquid Retina Display, 512 GB**  
    价格：€968.27（≈¥6,889），别家最低 €1,281.36，便宜 24% · 商家：Amazon · 热度：270° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/apple-13-ipad-air-gen-8-modell-2026-mit-m4-liquid-retina-display-512-gb-375073
+1. **Ecran PC 32" Samsung Odyssey G5 (S32CG554EU) - QHD (2560x1440), 165Hz, Dalle VA, Incurvé, HDR10, 1ms , FreeSync**  
+   价格：€129.99（≈¥918），别家最低 €159.99，便宜 19% · 商家：Carrefour · 热度：260° · FR · Dealabs 热门 · 2 小时前   
+   https://www.dealabs.com/bons-plans/ecran-pc-32-samsung-odyssey-g5-s32cg554eu-qhd-2560x1440-165hz-dalle-va-incurve-hdr10-1ms-freesync-3495769
 1. **MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished**  
    价格：£299.99（≈¥2,559） · 商家：LaptopOutlet · 热度：221° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550
 1. **Ninja NC302EU Creami Eismaschine (7-in-1 Funktionen, 800 W) Schwarz**  
    价格：€104.99（≈¥747），别家最低 €144.99，便宜 28% · 商家：SharkNinja · 热度：214° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/ninja-nc302eu-creami-eismaschine-7-in-1-funktionen-800-w-schwarz-2903992
+1. **Disque Dur Externe Portable WD My Passport - WD 6To My Passport**  
+   价格：€194.99（≈¥1,377），别家最低 €244.26，便宜 20% · 商家：Amazon · 热度：216° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767
 1. **UGREEN Dockingstation 3 Monitore für Windows, 2,5 GbE, ohne Netzteil**  
    价格：€83.06（≈¥591），别家最低 €116.16，便宜 28% · 商家：Amazon · 热度：212° · AT · Preisjäger 热门 · 12 小时前   
    https://www.preisjaeger.at/deals/ugreen-dockingstation-3-monitore-fur-windows-25-gbe-ohne-netzteil-375041
@@ -61,6 +67,9 @@
 1. **Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360**  
    价格：€360（≈¥2,561） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/
+1. **🛳️ 8-day cruise from Barcelona to Rome aboard the prestigious Cunard Queen Elizabeth from €500 p.p.**  
+   价格：€500（≈¥3,530） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

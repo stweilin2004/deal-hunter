@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T14:09:59.602577+00:00",
+ "generated_at": "2026-12-30T15:58:49.148437+00:00",
  "window_hours": 12,
  "fx_to_cny": {
-  "EUR": 7.1143,
+  "EUR": 7.0598,
   "CNY": 1.0,
-  "USD": 6.672575501782029,
-  "GBP": 8.528801774261225
+  "USD": 6.662074171935453,
+  "GBP": 8.460118876426037
  },
  "errors": [],
  "deals": [
@@ -220,6 +220,41 @@
    "first_seen": "2026-12-30T14:09:59.602577+00:00"
   },
   {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Ecran PC 32\" Samsung Odyssey G5 (S32CG554EU) - QHD (2560x1440), 165Hz, Dalle VA, Incurvé, HDR10, 1ms , FreeSync",
+   "link": "https://www.dealabs.com/bons-plans/ecran-pc-32-samsung-odyssey-g5-s32cg554eu-qhd-2560x1440-165hz-dalle-va-incurve-hdr10-1ms-freesync-3495769",
+   "guid": "https://www.dealabs.com/bons-plans/ecran-pc-32-samsung-odyssey-g5-s32cg554eu-qhd-2560x1440-165hz-dalle-va-incurve-hdr10-1ms-freesync-3495769",
+   "published": "2026-12-30T15:14:07+01:00",
+   "currency": "EUR",
+   "price": 129.99,
+   "original": 159.99,
+   "heat": 260,
+   "merchant": "Carrefour",
+   "category": "High-Tech",
+   "summary": "129,99€ - Carrefour A partir du 05/01, baisse de prix sur ce 32\" QHD Samsung Description Résolution WQHD Profitez...",
+   "kind": "pepper",
+   "next_best": 159.99,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 251.27558380138888,
+   "tags": [],
+   "discount": 19,
+   "line": {
+    "title": "Ecran PC 32\" Samsung Odyssey G5 (S32CG554EU) - QHD (2560x1440), 165Hz, Dalle VA, Incurvé, HDR10, 1ms , FreeSync",
+    "price": "€129.99（≈¥918），别家最低 €159.99，便宜 19%",
+    "merchant": "Carrefour",
+    "heat": "260°",
+    "where": "FR · Dealabs 热门",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.dealabs.com/bons-plans/ecran-pc-32-samsung-odyssey-g5-s32cg554eu-qhd-2560x1440-165hz-dalle-va-incurve-hdr10-1ms-freesync-3495769"
+   },
+   "first_seen": "2026-12-30T15:58:49.148437+00:00"
+  },
+  {
    "source": "HotUKDeals 热门",
    "region": "UK",
    "title": "MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7\" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished",
@@ -288,6 +323,41 @@
     "link": "https://www.mydealz.de/deals/ninja-nc302eu-creami-eismaschine-7-in-1-funktionen-800-w-schwarz-2903992"
    },
    "first_seen": "2026-12-30T14:09:59.602577+00:00"
+  },
+  {
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Disque Dur Externe Portable WD My Passport - WD 6To My Passport",
+   "link": "https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767",
+   "guid": "https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767",
+   "published": "2026-12-30T15:51:50+01:00",
+   "currency": "EUR",
+   "price": 194.99,
+   "original": 244.26,
+   "heat": 216,
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "summary": "194,99€ - Amazon Disque dur externe WD My Passport 6 To Vendu et expédié par Amazon. Pour comparer : 339,95 € chez LDLC le 30 décembre. Caractéristiques</p...",
+   "kind": "pepper",
+   "next_best": 244.26,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "electronics",
+   "score": 205.41863945833333,
+   "tags": [],
+   "discount": 20,
+   "line": {
+    "title": "Disque Dur Externe Portable WD My Passport - WD 6To My Passport",
+    "price": "€194.99（≈¥1,377），别家最低 €244.26，便宜 20%",
+    "merchant": "Amazon",
+    "heat": "216°",
+    "where": "FR · Dealabs 热门",
+    "age": "1 小时前",
+    "tags": "",
+    "link": "https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767"
+   },
+   "first_seen": "2026-12-30T15:58:49.148437+00:00"
   },
   {
    "source": "Preisjäger 热门",
@@ -605,6 +675,41 @@
     "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/"
    },
    "first_seen": "2026-12-30T11:52:25.085383+00:00"
+  },
+  {
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "🛳️ 8-day cruise from Barcelona to Rome aboard the prestigious Cunard Queen Elizabeth from €500 p.p.",
+   "link": "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/",
+   "guid": "https://www.fly4free.com/?p=788205",
+   "published": "2026-12-30T14:00:08+00:00",
+   "currency": "EUR",
+   "price": 500.0,
+   "original": null,
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Discover the Mediterranean in a rather different style — aboard one of the most elegant ships of the legendary British cruise line Cunard. This 7-night voyage, departing on November 12, 2027, combines the architectural treasures of Spain, the Italian Riviera, Renaissance Tuscany, the rugged beauty of Corsica and the timeless charm of southern France.",
+   "kind": "travel",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "travel",
+   "score": -9.889694391666668,
+   "tags": [],
+   "discount": null,
+   "line": {
+    "title": "🛳️ 8-day cruise from Barcelona to Rome aboard the prestigious Cunard Queen Elizabeth from €500 p.p.",
+    "price": "€500（≈¥3,530）",
+    "merchant": "-",
+    "heat": "-",
+    "where": "EU · Fly4free",
+    "age": "2 小时前",
+    "tags": "",
+    "link": "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/"
+   },
+   "first_seen": "2026-12-30T15:58:49.148437+00:00"
   }
  ]
 }
