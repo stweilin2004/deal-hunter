@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 02:10
+# 捡漏雷达（最近 12 小时） · 2026-12-30 04:05
 
-扫描 10/10 个来源，301 条 → 新的值得看 36 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
+扫描 10/10 个来源，301 条 → 新的值得看 26 条（已剔除过期 0 条）（汇率：1€≈¥7.11，1$≈¥6.67，1£≈¥8.53）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,32 +9,17 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **ACER Acer Aspire 16 AI (A16-11M-X64E) Notebook, 16 Zoll, WUXGA, Snapdragon X X1-26-100 Prozessor, 16 GB, 512 GB**  
-   价格：€499（≈¥3,561），别家最低 €736.03，便宜 32% · 商家：MediaMarkt · 热度：246° · AT · Preisjäger 热门 · 4 小时前   
-   https://www.preisjaeger.at/deals/acer-acer-aspire-16-ai-a16-11m-x64e-notebook-16-zoll-wuxga-snapdragon-x-x1-26-100-prozessor-16-gb-512-gb-375020
-1. **Nintendo switch 2 + Mario Kart World - (93,80€ en bon d’achat) Hyper U La Montagne (44)**  
-   价格：€375.20（≈¥2,677），别家最低 €450，便宜 17% · 商家：Magasins U · 热度：353° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/nintendo-switch-2-mario-kart-world-3494936
 1. **Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD $680 + Free S&H**  
    价格：$680（≈¥4,537） · 商家：- · 热度：255° · US · Slickdeals 首页 · 0 小时前   
    https://slickdeals.net/f/20594115-acer-revo-box-ai-mini-pc-desktop-copilot-pc-amd-ryzen-ai-9-465-2026-16gb-ddr5-memory-512gb-storage-black-679-99
 1. **HP OMEN Transcend 14 Laptop: 14" 120Hz 3K OLED, Ultra 9 285H, RTX 5070, 32GB RAM $1900 (1TB SSD) + Free S&H**  
    价格：$1,900（≈¥12,678） · 商家：- · 热度：249° · US · Slickdeals 首页 · 1 小时前   
    https://slickdeals.net/f/20593611-hp-omen-transcend-14-laptop-14-120hz-3k-oled-ultra-9-285h-rtx-5070-32gb-ram-1900-1tb-ssd-free-s-h
-1. **Oppo Find X10 5G Smartphone 12GB+512GB, Hasselblad Dual-200MP, Mist Grey, 7150mAh Akku & 3 Jahre Herstellergarantie,**  
-   价格：€1,063.43（≈¥7,566），别家最低 €1,268，便宜 16% · 商家：Amazon · 热度：233° · AT · Preisjäger 热门 · 4 小时前   
-   https://www.preisjaeger.at/deals/oppo-find-x10-5g-smartphone-12gb512gb-hasselblad-dual-200mp-mist-grey-7150mah-akku-3-jahre-herstellergarantie-375031
-1. **Carte PSN d'une valeur de 150€ (Dématérialisé)**  
-   价格：€133.40（≈¥949） · 商家：ShopTo · 热度：222° · FR · Dealabs 热门 · 3 小时前   
-   https://www.dealabs.com/bons-plans/carte-psn-valeur-150eur-dematerialise-3494977
 1. **VW Volkswagen T-Roc R-Line DSG|150PS|Automatik|verschiedene Farben|EU Neuwagen|Rückfahrkamera|Sitzheizung|Privacy uvm.**  
    价格：€28,490（≈¥202,686） · 商家：- · 热度：211° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/vw-volkswagen-t-roc-r-line-dsg150psautomatikverschiedene-farbeneu-neuwagenruckfahrkamerasitzheizungprivacy-uvm-2903709
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Vol A/R Paris (CDG) ⇄ Tokyo Narita (NRT), Japon | Du 3 au 18 juin 2027 via Xiamen | Bagage cabine et soute de 23 kg inclus**  
-   价格：€573（≈¥4,076） · 商家：Skyscanner · 热度：494° · FR · Dealabs 热门 · 2 小时前   
-   https://www.dealabs.com/bons-plans/vol-ar-paris-cdg-tokyo-narita-nrt-japon-du-3-au-18-juin-2027-via-xiamen-bagage-cabine-et-soute-de-23-kg-inclus-3495067
 1. **Flüge nach New York City / USA - inkl. Rückflug von Frankfurt nonstop 337€, Prag 288€, München (Feb / Condor)**  
    价格：€288（≈¥2,049） · 商家：SkyExplorer · 热度：420° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/fluge-nach-new-york-city-usa-inkl-ruckflug-von-munchen-feb-condor-2890389
@@ -44,9 +29,6 @@
 1. **KLM Royal Dutch: San Francisco – Kigali, Rwanda. $938. Roundtrip, including all Taxes**  
    价格：$938（≈¥6,259） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/klm-royal-dutch-san-francisco-kigali-rwanda-938-roundtrip-including-all-taxes/
-1. **PRICE DROP 💥 Cheap flights from Europe to New York 🏙️ & Toronto 🍁 from €284**  
-   价格：€284（≈¥2,026） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
 1. **Korean Air: Dallas – Da Nang, Vietnam, Vietnam. $837. Roundtrip, including all Taxes**  
    价格：$837（≈¥5,585） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/29/korean-air-dallas-da-nang-vietnam-vietnam-837-roundtrip-including-all-taxes/
@@ -80,18 +62,12 @@
 1. **Cheap full-service flights from many European cities to South Korea from €449**  
    价格：€449（≈¥3,194） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-korea-e449/
-1. **B&B stay at well-rated 4* hotel in exotic Gili Islands, Indonesia 🌴 🥥 for €47/double**  
-   价格：€47（≈¥334） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-air-e47-3/
 1. **Scandinavian Airlines: Washington D.C. – Mumbai, India.  $721 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$721（≈¥4,811） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/scandinavian-airlines-washington-d-c-mumbai-india-721-basic-economy-821-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – Montego Bay, Jamaica. $281 (Basic Economy) / $331 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$281（≈¥1,875） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/29/jetblue-new-york-montego-bay-jamaica-281-basic-economy-331-regular-economy-roundtrip-including-all-taxes/
-1. **Sale to South East Asia 😎 🌴Cheap full-service flights from Budapest to many destinations from €475**  
-   价格：€475（≈¥3,389） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/
 1. **Cheap! High-season full-service flights from Italy to Zanzibar 🌴 🥥  from €414**  
    价格：€414（≈¥2,945） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-to-zanzibar-5/
@@ -113,12 +89,6 @@
 1. **Top-rated 4🌟 Carlton Hotel Buda Castle in Budapest for €50/double**  
    价格：€50（≈¥356） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-budapest-e50-3/
-1. **PRICE DROP 💥 Cheap flights from many European cities to New York 🏙️ & Toronto 🍁 from €284**  
-   价格：€284（≈¥2,020） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e284/
-1. **Venice escape! 💕 🥂 Well-rated and central Hotel Tiziano for €70/double**  
-   价格：€70（≈¥499） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
