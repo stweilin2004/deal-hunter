@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 15:58
+# 捡漏雷达（最近 12 小时） · 2026-12-30 17:53
 
-扫描 10/10 个来源，301 条 → 新的值得看 20 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 31 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 1. **Microsoft 365 Family | 6 People | 2 TB Cloud Storage / Personal Sub = £59.49 - 1 Year Subscription, Annual auto-renewing Amazon Sub**  
@@ -23,6 +23,12 @@
 1. **Logitech MX Brio 4K-Webcam + K120 Tastatur + M196 Maus**  
    价格：€115.47（≈¥821），别家最低 €193.77，便宜 40% · 商家：Logitech · 热度：201° · AT · Preisjäger 热门 · 15 小时前   
    https://www.preisjaeger.at/deals/logitech-mx-brio-4k-webcam-k120-tastatur-m196-maus-375046
+1. **HP ProDesk 405 G6 Mini PC - AMD Ryzen 3 4300GE, 8GB RAM aufrüstbar, 256GB NVMe SSD, 2x DP + HDMI, Win 11 Pro - refurbished Office-PC**  
+   价格：€170.95（≈¥1,207） · 商家：eBay · 热度：303° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/hp-prodesk-405-g6-mini-pc-amd-ryzen-3-4300ge-8gb-ram-aufrustbar-256gb-nvme-ssd-2x-dp-hdmi-win-11-pro-refurbished-office-pc-2904161
+1. **PC 14" Dell Pro 14 Essential - FHD+ IPS 16:10, AMD Ryzen 7 250, Radeon 780M, 16 Go DDR5, SSD 512 Go, Windows 11 Pro (avec chargeur)**  
+   价格：€629.99（≈¥4,448），别家最低 €850，便宜 26% · 商家：Darty · 热度：298° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/pc-portable-14-dell-pro-14-essential-fhd-ips-1610-amd-ryzen-7-250-radeon-780m-16-go-ddr5-ssd-512-go-windows-11-pro-avec-chargeur-3495866
 1. **[Amazon] Microsoft Xbox Elite Wireless Controller Series 2 Schwarz – ASIN B07SR4R8K1 für 129,99 € Versand ab März)**  
    价格：€129.99（≈¥925），别家最低 €179.99，便宜 28% · 商家：Amazon · 热度：288° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/mediamarkt-microsoft-xbox-elite-wireless-controller-series-2-schwarz-inkl-zubehor-core-edition-weiss-fur-je-12999-eur-versandkostenfrei-2904003
@@ -35,6 +41,9 @@
 1. **MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished**  
    价格：£299.99（≈¥2,559） · 商家：LaptopOutlet · 热度：221° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550
+1. **Microsoft Xbox Elite Wireless Controller Series 2 für Xbox SX/Xbox One/PC**  
+   价格：€133.49（≈¥942），别家最低 €186.56，便宜 28% · 商家：Amazon · 热度：238° · AT · Preisjäger 热门 · 5 小时前   
+   https://www.preisjaeger.at/deals/microsoft-xbox-elite-wireless-controller-series-2-fur-xbox-sxxbox-onepc-375079
 1. **Ninja NC302EU Creami Eismaschine (7-in-1 Funktionen, 800 W) Schwarz**  
    价格：€104.99（≈¥747），别家最低 €144.99，便宜 28% · 商家：SharkNinja · 热度：214° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/ninja-nc302eu-creami-eismaschine-7-in-1-funktionen-800-w-schwarz-2903992
@@ -49,12 +58,33 @@
 1. **80 Jahre Costa: 141 Tage Weltreise Kreuzfahrt ab/bis Rom inkl. Getränkepaket, 30 Landausflügen & 20.000 Extra-C|Club-Punkten ab 19.889€ p.P.**  
    价格：€39,778（≈¥282,993） · 商家：E-Hoi · 热度：444° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/80-jahre-costa-141-tage-weltreise-kreuzfahrt-abbis-rom-inkl-getrankepaket-30-landausflugen-20000-extra-cclub-punkten-ab-19889eur-pp-2896198
+1. **The Shorthaul – American: Dallas – San Diego (and vice versa). $177 (Basic Economy) / $287 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$177（≈¥1,179） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/30/the-shorthaul-american-dallas-san-diego-and-vice-versa-177-basic-economy-287-regular-economy-roundtrip-including-all-taxes/
+1. **United: Chicago – San Diego (and vice versa). $133 (Basic Economy) / $253 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$133（≈¥886） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-chicago-san-diego-and-vice-versa-133-basic-economy-253-regular-economy-roundtrip-including-all-taxes/
+1. **Delta: Miami – New Delhi, India. $864 (Basic Economy) / $1,014 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$864（≈¥5,756） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/30/delta-miami-new-delhi-india-864-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/
+1. **Alaska Air: Newark – Portland, Oregon (and vice versa). $213 (Basic Economy) / $323 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$213（≈¥1,419） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/alaska-air-newark-portland-oregon-and-vice-versa-213-basic-economy-323-regular-economy-roundtrip-including-all-taxes/
+1. **Iberia: Boston – Madrid, Spain. $479 (Basic Economy) / $719 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$479（≈¥3,191） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/iberia-boston-madrid-spain-479-basic-economy-719-regular-economy-roundtrip-including-all-taxes/
 1. **Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double**  
    价格：€134（≈¥953） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/
+1. **Fantastic Business Class bargain! 🔥 Gulf Air flights from Athens to Manila, the Philippines, with fully flat beds from €1,199 return**  
+   价格：€1,199（≈¥8,465） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/
 1. **HIGH SEASON 🌴 🥥 Cheap non-stop flights from Dusseldorf to Curaçao for €497**  
    价格：€497（≈¥3,536） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/
+1. **United: Washington D.C. – San Diego (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$260（≈¥1,732） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/30/united-washington-d-c-san-diego-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/
 1. **Bargain fares! 😎  Cheap non-stop flights from Paris to Montreal, Canada for €343**  
    价格：€343（≈¥2,440） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/
@@ -70,6 +100,9 @@
 1. **🛳️ 8-day cruise from Barcelona to Rome aboard the prestigious Cunard Queen Elizabeth from €500 p.p.**  
    价格：€500（≈¥3,530） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona-2/
+1. **💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €427**  
+   价格：€427（≈¥3,015） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427-2/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
