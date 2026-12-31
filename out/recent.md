@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 17:54
+# 捡漏雷达（最近 12 小时） · 2026-12-31 19:53
 
-扫描 10/10 个来源，301 条 → 新的值得看 35 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 1. **MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD**  
@@ -8,9 +8,7 @@
    https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **The North Face Men's TKA Glacier 100 Fleece 1/4-Zip Jacket (Various Colors) $34.95 + Free S&H**  
-   价格：$34.95（≈¥233） · 商家：fashion-up via eBay [ebay.com] · 热度：72° · US · Slickdeals 首页 · 1 小时前 The North Face 羽绒  
-   https://slickdeals.net/f/20610150-the-north-face-men-s-tka-glacier-100-fleece-1-4-zip-jacket-various-colors-34-96-free-shipping
+今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
 1. **iPhone 16 Pro Titan Natur, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie | Titan Wüstensand - 621,30€**  
@@ -66,18 +64,33 @@
 1. **American: Dallas – San Diego (and vice versa). $133 (Basic Economy) / $243 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$133（≈¥887） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/31/american-dallas-san-diego-and-vice-versa-133-basic-economy-243-regular-economy-roundtrip-including-all-taxes/
+1. **United: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $414 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$284（≈¥1,893） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/31/united-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-414-regular-economy-roundtrip-including-all-taxes/
 1. **Delta: Chicago – Dubai, United Arab Emirates. $771. Roundtrip, including all Taxes**  
    价格：$771（≈¥5,140） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2026/12/31/delta-chicago-dubai-united-arab-emirates-771-roundtrip-including-all-taxes/
+1. **Delta: Los Angeles – New York (and vice versa). $237 (Basic Economy) / $347 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$237（≈¥1,580） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2026/12/31/delta-los-angeles-new-york-and-vice-versa-237-basic-economy-347-regular-economy-roundtrip-including-all-taxes/
+1. **American: Portland – Orlando, Florida (and vice versa). $158 (Basic Economy) / $288 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$158（≈¥1,053） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/31/american-portland-orlando-florida-and-vice-versa-158-basic-economy-288-regular-economy-roundtrip-including-all-taxes-3/
 1. **Icelandair: Miami – Brussels, Belgium. $536 (Basic Economy) / $696 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$536（≈¥3,573） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/31/icelandair-miami-brussels-belgium-536-basic-economy-696-regular-economy-roundtrip-including-all-taxes/
+1. **American: Phoenix – St. Thomas, US Virgin Islands. $450 (Basic Economy) / $600 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$450（≈¥3,000） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/31/american-phoenix-st-thomas-us-virgin-islands-450-basic-economy-600-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: Boston – San Diego (and vice versa). $133 (Basic Economy) / $248 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$133（≈¥887） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/31/jetblue-boston-san-diego-and-vice-versa-133-basic-economy-248-regular-economy-roundtrip-including-all-taxes/
 1. **SUMMER ☀️ 🏄  Cheap flights from Germany to California from €376**  
    价格：€376（≈¥2,654） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/
+1. **PEAK SEASON ☀️ 🏝️ Full-service flights from London to the Vietnamese island of Phu Quoc for £477**  
+   价格：€477（≈¥3,366） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/
 1. **Amsterdam city break 🌷 Well-rated 4✨ Mercure Amsterdam Sloterdijk Station for €69/double**  
    价格：€69（≈¥487） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e69-2/
@@ -87,6 +100,9 @@
 1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
    价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
+1. **American: New York – San Francisco (and vice versa). $237 (Basic Economy) / $347 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$237（≈¥1,580） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2026/12/31/american-new-york-san-francisco-and-vice-versa-237-basic-economy-347-regular-economy-roundtrip-including-all-taxes/
 1. **Copa Air: Washington D.C. – Sao Paulo, Brazil. $556 (Basic Economy / $774 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$556（≈¥3,707） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/31/copa-washington-d-c-sao-paulo-brazil-556-basic-economy-774-regular-economy-roundtrip-including-all-taxes/
@@ -96,9 +112,18 @@
 1. **PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520**  
    价格：€520（≈¥3,671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/
+1. **Qatar Airways: Philadelphia – Bangkok, Thailand. $985. Roundtrip, including all Taxes**  
+   价格：$985（≈¥6,567） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/31/qatar-airways-philadelphia-bangkok-thailand-985-roundtrip-including-all-taxes/
+1. **American: Seattle – New Orleans, Louisiana (and vice versa). $190 (Basic Economy) / $320 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$190（≈¥1,267） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2026/12/31/american-seattle-new-orleans-louisiana-and-vice-versa-190-basic-economy-320-regular-economy-roundtrip-including-all-taxes/
 1. **BEST SEASON ☀️ 🌴 Etihad Airways flights from many European cities to the Seychelles from €510**  
    价格：€510（≈¥3,600） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e510/
+1. **Excellent High Season deal ☀️ 🌴 Direct flights from Milan to the island of Cozumel, Mexico for €549**  
+   价格：€549（≈¥3,874） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/direct-flights-from-milan-to-the-island-of-cozumel-e549/
 1. **PEAK SUMMER ☀️ 😎  Cheap direct flights from London to Los Angeles for £448**  
    价格：€448（≈¥3,161） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-los-angeles-p448/
