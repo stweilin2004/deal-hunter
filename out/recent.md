@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 19:53
+# 捡漏雷达（最近 12 小时） · 2026-12-31 21:49
 
-扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 2 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 1. **MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD**  
@@ -17,6 +17,9 @@
 1. **Apple iPhone 15 Pro Titan Weiß • 128 GB • eSim • Zustand: Hervorragend + 12 Monate Garantie**  
    价格：€519.17（≈¥3,664） · 商家：Back Market · 热度：1155° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/apple-iphone-15-pro-titan-schwarz-128-gb-esim-zustand-hervorragend-12-monate-garantie-2853797
+1. **Flensburg: Kurzurlaub im top 5* Hotel | mit Frühstück, Rooftop-Pool, Wellness & mehr | ab 296€ pro Nacht**  
+   价格：€296（≈¥2,089），别家最低 €453，便宜 35% · 商家：Urlaubspiraten · 热度：287° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/flensburg-kurzurlaub-im-top-5-hotel-mit-fruhstuck-rooftop-pool-wellness-mehr-ab-315eur-pro-nacht-2897365
 1. **Ryzen 9 9950X3D AMD CPU New Gaming CPU Processor 16-Core 32-Thread AM5 w/code [possible £8 off w/PP] @ CAMHTOO LTD Store [UK stock]**  
    价格：£397.34（≈¥3,366） · 商家：AliExpress · 热度：412° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/ryzen-9-9950x3d-amd-cpu-new-gaming-cpu-processor-16-core-32-thread-am5-wcode-possible-ps8-off-wpp-at-camhtoo-ltd-store-uk-stock-5077646
@@ -109,9 +112,6 @@
 1. **Cheap holiday in Madeira from €338 p.p. ☀️ 🌊 Direct flights from several German cities +  7-night B&B stay at 4* hotel**  
    价格：€338（≈¥2,386） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-madeira-from-germany-e338/
-1. **PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520**  
-   价格：€520（≈¥3,671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/
 1. **Qatar Airways: Philadelphia – Bangkok, Thailand. $985. Roundtrip, including all Taxes**  
    价格：$985（≈¥6,567） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/31/qatar-airways-philadelphia-bangkok-thailand-985-roundtrip-including-all-taxes/
