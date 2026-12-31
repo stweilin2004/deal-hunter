@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 11:53
+# 捡漏雷达（最近 12 小时） · 2026-12-31 14:09
 
-扫描 10/10 个来源，301 条 → 新的值得看 11 条（已剔除过期 2 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 2 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -14,6 +14,12 @@
    https://slickdeals.net/f/20610150-the-north-face-men-s-tka-glacier-100-fleece-1-4-zip-jacket-various-colors-34-96-free-shipping
 
 ## 💻 高价值电子产品（社区高热度）
+1. **Xiaomi G34WQi Curved Gaming Monitor 34 Zoll (UWQHD, 180 Hz, VA, 1 ms, FreeSync Premium, höhenverstellbar)**  
+   价格：€204.07（≈¥1,441），别家最低 €250.66，便宜 19% · 商家：Amazon · 热度：241° · AT · Preisjäger 热门 · 3 小时前   
+   https://www.preisjaeger.at/deals/xiaomi-g34wqi-curved-gaming-monitor-34-zoll-uwqhd-180-hz-va-1-ms-freesync-premium-hohenverstellbar-375119
+1. **Apple iPhone 18 Pro Max 2TB - alle Farben (A20 Pro, variable Blende, 30 Monate Garantie)**  
+   价格：€2,269（≈¥16,019），别家最低 €2,835.01，便宜 20% · 商家：asgoodasnew · 热度：202° · AT · Preisjäger 热门 · 2 小时前   
+   https://www.preisjaeger.at/deals/apple-iphone-18-pro-max-2tb-alle-farben-a20-pro-variable-blende-30-monate-garantie-375122
 1. **65T8D 65 Zoll QLED TV mit QD Mini LED Dimming, 4K HDR Neuerscheinung 2026 Joybuy**  
    价格：€649（≈¥4,582），别家最低 €899，便宜 28% · 商家：Joybuy · 热度：211° · DE · Mydealz 热门 · 3 小时前   
    https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279
@@ -22,12 +28,21 @@
 1. **Flüge nach Kapstadt / Südafrika nonstop von Frankfurt | Berlin, Hamburg, München, Zürich, Prag, Wien mit Stop inkl. Rückflug (Ap-Ju, Condor)**  
    价格：€406（≈¥2,866） · 商家：Condor · 热度：845° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/fluge-nach-kapstadt-sudafrika-nonstop-von-frankfurt-berlin-hamburg-munchen-zurich-prag-wien-mit-stop-inkl-ruckflug-ok-de-condor-2855760
+1. **8 Tage (7 ÜN) Türkei - Side inkl. Flüge, Transfer, 5* Hotel + All Inclusive ab 516€ p.P. (Ende April / Anfang Mai)**  
+   价格：€904（≈¥6,382） · 商家：sonnenklar.TV · 热度：430° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/8-tage-7-un-turkei-side-inkl-fluge-transfer-5-hotel-all-inclusive-ab-516eur-pp-ende-april-anfang-mai-2901281
+1. **Cheap full-service flights from Madrid to many destinations in to South East Asia 🌴 from €478**  
+   价格：€478（≈¥3,375） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-south-east-asia-e478/
 1. **SUMMER ☀️ 🏄  Cheap flights from Germany to California from €376**  
    价格：€376（≈¥2,654） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/
 1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
    价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
+1. **Cheap holiday in Madeira from €338 p.p. ☀️ 🌊 Direct flights from several German cities +  7-night B&B stay at 4* hotel**  
+   价格：€338（≈¥2,386） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/holiday-in-madeira-from-germany-e338/
 1. **PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520**  
    价格：€520（≈¥3,671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/
@@ -37,6 +52,9 @@
 1. **Australian Summer 😎 🏄  Cheap full-service flights from Luxembourg to Sydney for €683**  
    价格：€683（≈¥4,822） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/
+1. **Well-rated 4* ABC Hotel – Boavista in Porto 🍷 for €60/double**  
+   价格：€60（≈¥424） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e60-2/
 1. **🇧🇴 GREAT TRIP across Bolivia and Peru for €1007 for the whole itinerary from Berlin!**  
    价格：€1,007（≈¥7,109） · 商家：- · 热度：- · EU · Fly4free · 63 小时前   
    https://www.fly4free.com/flight-deals/europe/trip-through-bolivia-and-peru-e1007/
