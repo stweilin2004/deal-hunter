@@ -1,28 +1,30 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 14:09
+# 捡漏雷达（最近 12 小时） · 2026-12-31 15:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 17 条（已剔除过期 2 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 19 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
-今天没有新的值得推的。
+1. **MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD**  
+   价格：€2,862.85（≈¥20,202），别家最低 €4,435.97，便宜 35% · 商家：Amazon · 热度：125° · AT · Preisjäger 热门 · 3 小时前 疑似价格错误  
+   https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-1. **[About You] Happy New Deals - New Balance 740 • The North Face Range Jacket • Converse Chuck Taylor All Star • auch Levi's, Nike, Adidas um.**  
-   价格：€37.96（≈¥268），别家最低 €68.50，便宜 45% · 商家：ABOUT YOU · 热度：57° · DE · Mydealz 最新 · 2 小时前 The North Face 羽绒  
-   https://www.mydealz.de/deals/about-you-happy-new-deals-new-balance-740-the-north-face-range-jacket-converse-chuck-taylor-all-star-auch-levis-nike-adidas-um-2904361
 1. **The North Face Men's TKA Glacier 100 Fleece 1/4-Zip Jacket (Various Colors) $34.95 + Free S&H**  
    价格：$34.95（≈¥233） · 商家：fashion-up via eBay [ebay.com] · 热度：72° · US · Slickdeals 首页 · 1 小时前 The North Face 羽绒  
    https://slickdeals.net/f/20610150-the-north-face-men-s-tka-glacier-100-fleece-1-4-zip-jacket-various-colors-34-96-free-shipping
 
 ## 💻 高价值电子产品（社区高热度）
+1. **iPhone 16 Pro Titan Natur, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie | Titan Wüstensand - 621,30€**  
+   价格：€614.65（≈¥4,337） · 商家：Back Market · 热度：2173° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047
+1. **Apple iPhone 15 Pro Titan Weiß • 128 GB • eSim • Zustand: Hervorragend + 12 Monate Garantie**  
+   价格：€519.17（≈¥3,664） · 商家：Back Market · 热度：1155° · DE · Mydealz 热门 · 0 小时前   
+   https://www.mydealz.de/deals/apple-iphone-15-pro-titan-schwarz-128-gb-esim-zustand-hervorragend-12-monate-garantie-2853797
 1. **Xiaomi G34WQi Curved Gaming Monitor 34 Zoll (UWQHD, 180 Hz, VA, 1 ms, FreeSync Premium, höhenverstellbar)**  
    价格：€204.07（≈¥1,441），别家最低 €250.66，便宜 19% · 商家：Amazon · 热度：241° · AT · Preisjäger 热门 · 3 小时前   
    https://www.preisjaeger.at/deals/xiaomi-g34wqi-curved-gaming-monitor-34-zoll-uwqhd-180-hz-va-1-ms-freesync-premium-hohenverstellbar-375119
 1. **Apple iPhone 18 Pro Max 2TB - alle Farben (A20 Pro, variable Blende, 30 Monate Garantie)**  
    价格：€2,269（≈¥16,019），别家最低 €2,835.01，便宜 20% · 商家：asgoodasnew · 热度：202° · AT · Preisjäger 热门 · 2 小时前   
    https://www.preisjaeger.at/deals/apple-iphone-18-pro-max-2tb-alle-farben-a20-pro-variable-blende-30-monate-garantie-375122
-1. **65T8D 65 Zoll QLED TV mit QD Mini LED Dimming, 4K HDR Neuerscheinung 2026 Joybuy**  
-   价格：€649（≈¥4,582），别家最低 €899，便宜 28% · 商家：Joybuy · 热度：211° · DE · Mydealz 热门 · 3 小时前   
-   https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Flüge nach Kapstadt / Südafrika nonstop von Frankfurt | Berlin, Hamburg, München, Zürich, Prag, Wien mit Stop inkl. Rückflug (Ap-Ju, Condor)**  
@@ -37,6 +39,9 @@
 1. **SUMMER ☀️ 🏄  Cheap flights from Germany to California from €376**  
    价格：€376（≈¥2,654） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-california-e376/
+1. **BEST SEASON 😎 🏝️ B&B stay at beachfront 4* hotel on the Indonesian island of Lombok  for €37/double**  
+   价格：€37（≈¥261） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-indonesia-e37-3/
 1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
    价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
