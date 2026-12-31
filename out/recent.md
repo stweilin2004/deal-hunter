@@ -1,11 +1,9 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 08:18
+# 捡漏雷达（最近 12 小时） · 2026-12-31 09:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 9 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
-1. **SUNLU AMS Heater for Bambu Lab AMS Gen 1 Upgrade, 4-Spool Print & Dry Simultaneously - With Applied Code (Possible Bundle Deal Available)**  
-   价格：£52.69（≈¥446） · 商家：Amazon · 热度：17° · UK · HotUKDeals 最新 · 0 小时前 疑似价格错误  
-   https://www.hotukdeals.com/deals/glitch-sunlu-ams-filament-dryer-and-10kg-of-matte-pla-offer-mixup-5078050
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 1. **[About You] Happy New Deals - New Balance 740 • The North Face Range Jacket • Converse Chuck Taylor All Star • auch Levi's, Nike, Adidas um.**  
@@ -27,15 +25,18 @@
    https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Cheap 💫 Historic hotel in the heart of Genoa from €51/double ☀️**  
-   价格：€51（≈¥360） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/
+1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
+   价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
 1. **PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520**  
    价格：€520（≈¥3,671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/
-1. **🌏🌺 From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508**  
-   价格：€1,508（≈¥10,646） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/
+1. **Australian Summer 😎 🏄  Cheap full-service flights from Luxembourg to Sydney for €683**  
+   价格：€683（≈¥4,822） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/
+1. **🇧🇴 GREAT TRIP across Bolivia and Peru for €1007 for the whole itinerary from Berlin!**  
+   价格：€1,007（≈¥7,109） · 商家：- · 热度：- · EU · Fly4free · 63 小时前   
+   https://www.fly4free.com/flight-deals/europe/trip-through-bolivia-and-peru-e1007/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

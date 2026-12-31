@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2026-12-31 08:18
+# 捡漏雷达 · 2026-12-31 09:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 3 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,9 +12,15 @@
 今天没有新的值得推的。
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520**  
-   价格：€520（≈¥3,671） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/
+1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
+   价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
+1. **Australian Summer 😎 🏄  Cheap full-service flights from Luxembourg to Sydney for €683**  
+   价格：€683（≈¥4,822） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/
+1. **🇧🇴 GREAT TRIP across Bolivia and Peru for €1007 for the whole itinerary from Berlin!**  
+   价格：€1,007（≈¥7,109） · 商家：- · 热度：- · EU · Fly4free · 63 小时前   
+   https://www.fly4free.com/flight-deals/europe/trip-through-bolivia-and-peru-e1007/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
