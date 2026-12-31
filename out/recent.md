@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-30 23:47
+# 捡漏雷达（最近 12 小时） · 2026-12-31 02:09
 
-扫描 10/10 个来源，301 条 → 新的值得看 39 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
+扫描 10/10 个来源，301 条 → 新的值得看 38 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.66，1£≈¥8.46）
 
 ## 🐞 Bug价 / 价格错误
 1. **SUNLU AMS Heater for Bambu Lab AMS Gen 1 Upgrade, 4-Spool Print & Dry Simultaneously - With Applied Code (Possible Bundle Deal Available)**  
@@ -11,7 +11,9 @@
    https://www.hotukdeals.com/deals/microsoft-365-family-6-people-2-tb-cloud-storage-personal-sub-ps5949-1-year-subscription-annual-auto-renewing-amazon-sub-5077685
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-今天没有新的值得推的。
+1. **[About You] Happy New Deals - New Balance 740 • The North Face Range Jacket • Converse Chuck Taylor All Star • auch Levi's, Nike, Adidas um.**  
+   价格：€37.96（≈¥268），别家最低 €68.50，便宜 45% · 商家：ABOUT YOU · 热度：57° · DE · Mydealz 最新 · 2 小时前 The North Face 羽绒  
+   https://www.mydealz.de/deals/about-you-happy-new-deals-new-balance-740-the-north-face-range-jacket-converse-chuck-taylor-all-star-auch-levis-nike-adidas-um-2904361
 
 ## 💻 高价值电子产品（社区高热度）
 1. **[1.993,17€ eff.] AMD Ryzen Threadripper PRO 7985WX Boxed (64C/128T, 3.20-5.30 GHz, sTR5, 8x Channel DDR5, 128x PCIe5 Lanes) + 6% Cashback**  
@@ -41,9 +43,6 @@
 1. **Corsair Vengeance RGB PRO SL 16GB Kit DDR4-3200 CL16 Arbeitsspeicher für 136,89 € inkl. Versand (idealo ab 186,83 €) – alza**  
    价格：€136.89（≈¥966），别家最低 €186.83，便宜 27% · 商家：Alza · 热度：229° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/corsair-vengeance-rgb-pro-sl-16gb-kit-ddr4-3200-cl16-arbeitsspeicher-fur-13689-eur-inkl-versand-idealo-ab-18683-eur-alza-2904184
-1. **MSI Claw A1M-016UK Intel Core Ultra 7 155H 16GB Memory 1TB SSD 7" Touchscreen Windows 11 Home Handheld Gaming Console - Refurbished**  
-   价格：£299.99（≈¥2,559） · 商家：LaptopOutlet · 热度：221° · UK · HotUKDeals 热门 · 1 小时前   
-   https://www.hotukdeals.com/deals/refurbished-msi-claw-a1m-016uk-intel-core-ultra-7-155h-16gb-memory-1tb-ssd-7-touchscreen-windows-11-home-handheld-gaming-console-5077550
 1. **Microsoft Xbox Elite Wireless Controller Series 2 für Xbox SX/Xbox One/PC**  
    价格：€133.49（≈¥942），别家最低 €186.56，便宜 28% · 商家：Amazon · 热度：238° · AT · Preisjäger 热门 · 5 小时前   
    https://www.preisjaeger.at/deals/microsoft-xbox-elite-wireless-controller-series-2-fur-xbox-sxxbox-onepc-375079
@@ -53,6 +52,9 @@
 1. **Disque Dur Externe Portable WD My Passport - WD 6To My Passport**  
    价格：€194.99（≈¥1,377），别家最低 €244.26，便宜 20% · 商家：Amazon · 热度：216° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767
+1. **65T8D 65 Zoll QLED TV mit QD Mini LED Dimming, 4K HDR Neuerscheinung 2026 Joybuy**  
+   价格：€649（≈¥4,582），别家最低 €899，便宜 28% · 商家：Joybuy · 热度：211° · DE · Mydealz 热门 · 3 小时前   
+   https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **United: San Francisco – Orlando, Florida (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes**  
@@ -85,9 +87,6 @@
 1. **Cheap 💫 Historic hotel in the heart of Genoa from €51/double ☀️**  
    价格：€51（≈¥360） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/
-1. **Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double**  
-   价格：€134（≈¥953） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/
 1. **Fantastic Business Class bargain! 🔥 Gulf Air flights from Athens to Manila, the Philippines, with fully flat beds from €1,199 return**  
    价格：€1,199（≈¥8,465） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/business-class-flights-from-athens-to-manila/
@@ -112,9 +111,6 @@
 1. **🌏🌺 From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508**  
    价格：€1,508（≈¥10,646） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/
-1. **Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360**  
-   价格：€360（≈¥2,561） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/
 1. **American: Seattle – Charleston, South Carolina (and vice versa). $178 (Basic Economy) / $308 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$178（≈¥1,186） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2026/12/30/american-seattle-charleston-south-carolina-and-vice-versa-178-basic-economy-308-regular-economy-roundtrip-including-all-taxes/
