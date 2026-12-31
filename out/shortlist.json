@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:02:17.113411+00:00",
+ "generated_at": "2026-12-31T08:18:57.029242+00:00",
  "fx_to_cny": {
   "EUR": 7.0598,
   "CNY": 1.0,
@@ -9,29 +9,27 @@
  "errors": [],
  "deals": [
   {
-   "source": "Slickdeals 首页",
-   "region": "US",
-   "title": "The North Face Men's TKA Glacier 100 Fleece 1/4-Zip Jacket (Various Colors) $34.95 + Free S&H",
-   "link": "https://slickdeals.net/f/20610150-the-north-face-men-s-tka-glacier-100-fleece-1-4-zip-jacket-various-colors-34-96-free-shipping",
-   "guid": "thread-20610150",
-   "published": "2026-12-31T05:31:57+00:00",
-   "currency": "USD",
-   "price": 34.95,
+   "source": "Fly4free",
+   "region": "EU",
+   "title": "PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/",
+   "guid": "https://www.fly4free.com/?p=788300",
+   "published": "2026-12-31T07:00:04+00:00",
+   "currency": "EUR",
+   "price": 520.0,
    "original": null,
-   "heat": 72,
-   "merchant": "fashion-up via eBay [ebay.com]",
-   "category": "Frontpage Deals",
-   "summary": "fashion-up via eBay [ebay.com] has *The North Face Men's TKA Glacier 100 Fleece 1/4-Zip Jacket (Various Colors) *on sale for *$34.96. Shipping is free.* *Note*: 30-day returns; buyer pays return...",
-   "kind": "slickdeals",
+   "heat": null,
+   "merchant": "",
+   "category": "Europe",
+   "summary": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted Corendon flights to Curaçao from €520 return, this is an easy way to turn winter into a proper tropical break.",
+   "kind": "travel",
    "next_best": null,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
-   "section": "watch",
-   "score": 69.47209279861111,
-   "tags": [
-    "The North Face 羽绒"
-   ],
+   "section": "travel",
+   "score": -6.573630034722222,
+   "tags": [],
    "discount": null
   }
  ]
