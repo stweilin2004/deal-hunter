@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:09:28.932702+00:00",
+ "generated_at": "2026-12-31T04:03:25.714061+00:00",
  "fx_to_cny": {
   "EUR": 7.0598,
   "CNY": 1.0,
@@ -7,56 +7,5 @@
   "GBP": 8.460118876426037
  },
  "errors": [],
- "deals": [
-  {
-   "source": "Mydealz 最新",
-   "region": "DE",
-   "title": "[About You] Happy New Deals - New Balance 740 • The North Face Range Jacket • Converse Chuck Taylor All Star • auch Levi's, Nike, Adidas um.",
-   "link": "https://www.mydealz.de/deals/about-you-happy-new-deals-new-balance-740-the-north-face-range-jacket-converse-chuck-taylor-all-star-auch-levis-nike-adidas-um-2904361",
-   "guid": "https://www.mydealz.de/deals/about-you-happy-new-deals-new-balance-740-the-north-face-range-jacket-converse-chuck-taylor-all-star-auch-levis-nike-adidas-um-2904361",
-   "published": "2026-12-31T01:08:56+01:00",
-   "currency": "EUR",
-   "price": 37.96,
-   "original": 68.5,
-   "heat": 57,
-   "merchant": "ABOUT YOU",
-   "category": "Fashion & Accessoires",
-   "summary": "37,96€ - ABOUT YOU Servus, bei About You laufen die Happy New Deals mit bis zu 60% Rabatt. Wie immer gibt es Deals bei Damen, Herren und Kindern. Versandkosten fallen ab 34,90€ nicht mehr an. Darunter liegen sie bei 4,90€. Hier mal ein paar Beispiele, die ich für euch rausgesucht hab. Ebenso die Angabe der Größen, da andere Größen teuerer sind. Leider bei About You meist so. New Balance 740 • 37,9",
-   "kind": "pepper",
-   "next_best": 68.5,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "watch",
-   "score": 439.9551750277778,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": 45
-  },
-  {
-   "source": "Mydealz 热门",
-   "region": "DE",
-   "title": "65T8D 65 Zoll QLED TV mit QD Mini LED Dimming, 4K HDR Neuerscheinung 2026 Joybuy",
-   "link": "https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279",
-   "guid": "https://www.mydealz.de/deals/65t8d-65-zoll-qled-tv-mit-qd-mini-led-dimming-4k-hdr-neuerscheinung-2026-joybuy-2904279",
-   "published": "2026-12-30T23:50:42+01:00",
-   "currency": "EUR",
-   "price": 649.0,
-   "original": 899.0,
-   "heat": 211,
-   "merchant": "Joybuy",
-   "category": "Elektronik",
-   "summary": "649€ - Joybuy • Willkommensangebor nur in der App Google TV • Dolby Vision • HDR10+ • VRR • FreeSync Premium • Onkyo-2.1-Sound • Dolby Atmo...",
-   "kind": "pepper",
-   "next_best": 899.0,
-   "ref_price": null,
-   "expired": false,
-   "maybe_expired": false,
-   "section": "electronics",
-   "score": 194.43573141666667,
-   "tags": [],
-   "discount": 28
-  }
- ]
+ "deals": []
 }
