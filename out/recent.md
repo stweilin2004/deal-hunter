@@ -1,8 +1,11 @@
-# 捡漏雷达（最近 12 小时） · 2026-12-31 21:49
+# 捡漏雷达（最近 12 小时） · 2026-12-31 23:45
 
-扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 2 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 41 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
+1. **[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD**  
+   价格：€58.62（≈¥414），别家最低 €284.94，便宜 79% · 商家：voelkner · 热度：622° · DE · Mydealz 最新 · 0 小时前 疑似价格错误 -79%  
+   https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752
 1. **MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD**  
    价格：€2,862.85（≈¥20,202），别家最低 €4,435.97，便宜 35% · 商家：Amazon · 热度：125° · AT · Preisjäger 热门 · 3 小时前 疑似价格错误  
    https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124
@@ -100,9 +103,6 @@
 1. **BEST SEASON 😎 🏝️ B&B stay at beachfront 4* hotel on the Indonesian island of Lombok  for €37/double**  
    价格：€37（≈¥261） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-indonesia-e37-3/
-1. **HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583**  
-   价格：€583（≈¥4,116） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/
 1. **American: New York – San Francisco (and vice versa). $237 (Basic Economy) / $347 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$237（≈¥1,580） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/31/american-new-york-san-francisco-and-vice-versa-237-basic-economy-347-regular-economy-roundtrip-including-all-taxes/
@@ -127,15 +127,9 @@
 1. **PEAK SUMMER ☀️ 😎  Cheap direct flights from London to Los Angeles for £448**  
    价格：€448（≈¥3,161） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-los-angeles-p448/
-1. **Australian Summer 😎 🏄  Cheap full-service flights from Luxembourg to Sydney for €683**  
-   价格：€683（≈¥4,822） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/
 1. **Well-rated 4* ABC Hotel – Boavista in Porto 🍷 for €60/double**  
    价格：€60（≈¥424） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-e60-2/
-1. **🇧🇴 GREAT TRIP across Bolivia and Peru for €1007 for the whole itinerary from Berlin!**  
-   价格：€1,007（≈¥7,109） · 商家：- · 热度：- · EU · Fly4free · 63 小时前   
-   https://www.fly4free.com/flight-deals/europe/trip-through-bolivia-and-peru-e1007/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

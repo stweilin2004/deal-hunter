@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:49:08.105545+00:00",
+ "generated_at": "2026-12-31T23:45:56.931557+00:00",
  "fx_to_cny": {
   "EUR": 7.0565,
   "CNY": 1.0,
@@ -9,28 +9,31 @@
  "errors": [],
  "deals": [
   {
-   "source": "Mydealz 热门",
+   "source": "Mydealz 最新",
    "region": "DE",
-   "title": "Flensburg: Kurzurlaub im top 5* Hotel | mit Frühstück, Rooftop-Pool, Wellness & mehr | ab 296€ pro Nacht",
-   "link": "https://www.mydealz.de/deals/flensburg-kurzurlaub-im-top-5-hotel-mit-fruhstuck-rooftop-pool-wellness-mehr-ab-315eur-pro-nacht-2897365",
-   "guid": "https://www.mydealz.de/deals/flensburg-kurzurlaub-im-top-5-hotel-mit-fruhstuck-rooftop-pool-wellness-mehr-ab-315eur-pro-nacht-2897365",
-   "published": "2026-12-31T22:05:05+01:00",
+   "title": "[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD",
+   "link": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
+   "guid": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
+   "published": "2027-01-01T00:29:40+01:00",
    "currency": "EUR",
-   "price": 296.0,
-   "original": 453.0,
-   "heat": 287,
-   "merchant": "Urlaubspiraten",
-   "category": "Urlaub & Reisen",
-   "summary": "296€ - Urlaubspiraten Starker Preis für ein extrem gut bewertetes 5-Sterne Hotel in Deutschland. Bei den Piraten gibt es aktuell das James in Flensburg für 315€ 296€ di...",
+   "price": 58.62,
+   "original": 284.94,
+   "heat": 622,
+   "merchant": "voelkner",
+   "category": "Elektronik",
+   "summary": "58,62€ - voelkner [Preisfehler]Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD Aktuell bekommt ihr den Lenco LPJ-960SI Beamer für 58,62 € PVG: 284,94 € Verkauf & Versand: nox_divendo EAN:8711902093763 Überblick • Full HD-Auflösung mit 1080p • WLAN-Verbindung : 2.4 & 5 GHZ • 180° drehbarer Ständer • 300 ANSI Lumen • Autofokus • Automatische Trapezkorrektur • Netflix (zertifiziert), Pr",
    "kind": "pepper",
-   "next_best": 453.0,
+   "next_best": 284.94,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
-   "section": "electronics",
-   "score": 627.3302494138889,
-   "tags": [],
-   "discount": 35
+   "section": "error",
+   "score": 2486.803445572222,
+   "tags": [
+    "疑似价格错误",
+    "-79%"
+   ],
+   "discount": 79
   }
  ]
 }
