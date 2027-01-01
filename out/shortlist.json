@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:06:52.040490+00:00",
+ "generated_at": "2027-01-01T08:18:49.448646+00:00",
  "fx_to_cny": {
   "EUR": 7.0565,
   "CNY": 1.0,
@@ -9,30 +9,28 @@
  "errors": [],
  "deals": [
   {
-   "source": "Slickdeals 首页",
-   "region": "US",
-   "title": "The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors) $52.50 + Free S&H",
-   "link": "https://slickdeals.net/f/20610132-the-north-face-men-s-tka-glacier-100-full-zip-fleece-jacket-various-colors-52-50-free-shipping",
-   "guid": "thread-20610132",
-   "published": "2027-01-01T05:37:41+00:00",
-   "currency": "USD",
-   "price": 52.5,
-   "original": null,
-   "heat": 60,
-   "merchant": "fashion-up via eBay [ebay.com]",
-   "category": "Frontpage Deals",
-   "summary": "fashion-up via eBay [ebay.com] has *The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors)* on sale for *$52.50. Shipping is free.* *Note*: 30-day returns; buyer pays return...",
-   "kind": "slickdeals",
-   "next_best": null,
+   "source": "Dealabs 热门",
+   "region": "FR",
+   "title": "Smartphone 6,9\" Samsung Galaxy S26 Ultra - RAM 12 Go, 256 Go, Noir (779€ en Blanc ou Bleu Ciel)",
+   "link": "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s26-ultra-256-go-noir-3496764",
+   "guid": "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s26-ultra-256-go-noir-3496764",
+   "published": "2027-01-01T01:52:30+01:00",
+   "currency": "EUR",
+   "price": 719.0,
+   "original": 896.97,
+   "heat": 1149,
+   "merchant": "PcComponentes",
+   "category": "High-Tech",
+   "summary": "719€ - PcComponentes Bon prix pour ce Smartphone Samsung Galaxy S26 Ultra - 256 Go, Noir. (y) Caractéristiques Samsung Galaxy S26 Ultra 5G 12GB ...",
+   "kind": "pepper",
+   "next_best": 896.97,
    "ref_price": null,
    "expired": false,
    "maybe_expired": false,
-   "section": "watch",
-   "score": 57.56812823333333,
-   "tags": [
-    "The North Face 羽绒"
-   ],
-   "discount": null
+   "section": "electronics",
+   "score": 1102.8071658597223,
+   "tags": [],
+   "discount": 20
   }
  ]
 }
