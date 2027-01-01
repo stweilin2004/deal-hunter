@@ -1,20 +1,33 @@
-# 捡漏雷达 · 2027-01-01 08:18
+# 捡漏雷达 · 2027-01-01 09:58
 
-扫描 10/10 个来源，301 条 → 新的值得看 1 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 6 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
-今天没有新的值得推的。
+1. **John Lewis The North Face Men's Quest Mono Hooded Windbreaker Jacket Caraway Seed Sizes S to XL**  
+   价格：£57（≈¥483） · 商家：John Lewis &amp; Partners · 热度：129° · UK · HotUKDeals 热门 · 0 小时前 The North Face 羽绒  
+   https://www.hotukdeals.com/deals/john-lewis-the-north-face-mens-quest-mono-hooded-windbreaker-jacket-caraway-seed-sizes-s-to-xl-5078632
 
 ## 💻 高价值电子产品（社区高热度）
-1. **Smartphone 6,9" Samsung Galaxy S26 Ultra - RAM 12 Go, 256 Go, Noir (779€ en Blanc ou Bleu Ciel)**  
-   价格：€719（≈¥5,074），别家最低 €896.97，便宜 20% · 商家：PcComponentes · 热度：1149° · FR · Dealabs 热门 · 7 小时前   
-   https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s26-ultra-256-go-noir-3496764
+1. **[1.295,02€ eff.] LG 65" G5 OLED TV inkl. Wandhalterung + 10fach Payback**  
+   价格：€1,363.12（≈¥9,619），别家最低 €1,648.99，便宜 17% · 商家：LG · 热度：532° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/lg-65-g5-oled-tv-inkl-wandhalterung-10fach-payback-2902731
+1. **Epson EcoTank ET-2955 Multifunktionsdrucker (Tintentank, Duplex, WLAN, Farbdisplay, AirPrint)**  
+   价格：€203.68（≈¥1,437），别家最低 €319.52，便宜 36% · 商家：Amazon · 热度：223° · AT · Preisjäger 热门 · 20 小时前   
+   https://www.preisjaeger.at/deals/epson-ecotank-et-2955-multifunktionsdrucker-tintentank-duplex-wlan-farbdisplay-airprint-375126
+1. **Mémoire PC RAM 64 Go (4x16Go) Kingston Fury Beast - 3200Mhz, DDR4, CL16, DIMM (Vendeur Tiers)**  
+   价格：€333.99（≈¥2,357） · 商家：Pixmania · 热度：245° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/memoire-kingston-fury-beast-64gb-3200mts-ddr4-cl16-dimm-kits-de-4-vendeur-tiers-3496876
+1. **Hidden Audio: 20% Rabatt auf fast das gesamte Sortiment zum Neujahrsstart | z.B. Fosi Audio ZH3 -DAC Kopfhörer Verstärker für 148€**  
+   价格：€148（≈¥1,044），别家最低 €197.51，便宜 25% · 商家：Hidden Audio · 热度：221° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/hidden-audio-20-rabatt-auf-fast-das-gesamte-sortiment-zum-neujahrsstart-zb-fosi-audio-zh3-dac-kopfhorer-verstarker-fur-148eur-2900065
 
 ## ✈️ 机票 / 酒店 / 出行
-今天没有新的值得推的。
+1. **Finnair flights from many European cities to Hong Kong from €496**  
+   价格：€496（≈¥3,500） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
