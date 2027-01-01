@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:06:09.907518+00:00",
+ "generated_at": "2027-01-01T06:06:52.040490+00:00",
  "fx_to_cny": {
   "EUR": 7.0565,
   "CNY": 1.0,
@@ -7,5 +7,32 @@
   "GBP": 8.471188475390155
  },
  "errors": [],
- "deals": []
+ "deals": [
+  {
+   "source": "Slickdeals 首页",
+   "region": "US",
+   "title": "The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors) $52.50 + Free S&H",
+   "link": "https://slickdeals.net/f/20610132-the-north-face-men-s-tka-glacier-100-full-zip-fleece-jacket-various-colors-52-50-free-shipping",
+   "guid": "thread-20610132",
+   "published": "2027-01-01T05:37:41+00:00",
+   "currency": "USD",
+   "price": 52.5,
+   "original": null,
+   "heat": 60,
+   "merchant": "fashion-up via eBay [ebay.com]",
+   "category": "Frontpage Deals",
+   "summary": "fashion-up via eBay [ebay.com] has *The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors)* on sale for *$52.50. Shipping is free.* *Note*: 30-day returns; buyer pays return...",
+   "kind": "slickdeals",
+   "next_best": null,
+   "ref_price": null,
+   "expired": false,
+   "maybe_expired": false,
+   "section": "watch",
+   "score": 57.56812823333333,
+   "tags": [
+    "The North Face 羽绒"
+   ],
+   "discount": null
+  }
+ ]
 }
