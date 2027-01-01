@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-01 14:05
+# 捡漏雷达（最近 12 小时） · 2027-01-01 15:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 24 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 25 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 1. **(Sammel-Deal) Grafikkarten stark reduziert bei Syswork AT über den Mediamarkt-Marketplace (Nvidia RTX und AMD RX) (Preisfehler?)**  
@@ -28,18 +28,12 @@
 1. **[MY MM/Saturn] Logitech MX Master 4 Wireless Mouse, 8 Tasten, 8000 dpi, kabellos Grafit für 84,03€**  
    价格：€84.03（≈¥593），别家最低 €98.42，便宜 15% · 商家：MediaMarkt · 热度：758° · DE · Mydealz 热门 · 0 小时前   
    https://www.mydealz.de/deals/my-mmsaturn-logitech-mx-master-4-grafit-fur-8899eur-1111-punkte-2868461
-1. **[iBOOD] Garmin fēnix 8 51 mm MicroLED Saphir/Titan (010-03380-05) für 704,95€ inkl. Versand**  
-   价格：€704.95（≈¥4,974），别家最低 €1,313.69，便宜 46% · 商家：iBOOD · 热度：228° · DE · Mydealz 热门 · 4 小时前   
-   https://www.mydealz.de/deals/ibood-garmin-fenix-8-51-mm-microled-saphirtitan-010-03380-05-fur-70495eur-inkl-versand-2904723
 1. **[1.295,02€ eff.] LG 65" G5 OLED TV inkl. Wandhalterung + 10fach Payback**  
    价格：€1,363.12（≈¥9,619），别家最低 €1,648.99，便宜 17% · 商家：LG · 热度：532° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/lg-65-g5-oled-tv-inkl-wandhalterung-10fach-payback-2902731
 1. **Epson EcoTank ET-2955 Multifunktionsdrucker (Tintentank, Duplex, WLAN, Farbdisplay, AirPrint)**  
    价格：€203.68（≈¥1,437），别家最低 €319.52，便宜 36% · 商家：Amazon · 热度：223° · AT · Preisjäger 热门 · 20 小时前   
    https://www.preisjaeger.at/deals/epson-ecotank-et-2955-multifunktionsdrucker-tintentank-duplex-wlan-farbdisplay-airprint-375126
-1. **Smartphone Samsung Galaxy S26 Ultra - 256 Go, Noir (779€ en Blanc ou Bleu Ciel)**  
-   价格：€719（≈¥5,074），别家最低 €1,003.64，便宜 28% · 商家：PcComponentes · 热度：471° · FR · Dealabs 热门 · 1 小时前   
-   https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-s26-ultra-256-go-noir-3496764
 1. **AMD Ryzen 7 7800X3D 8-Kern 16-Thread CPU bei Aliexpress**  
    价格：€223.28（≈¥1,576），别家最低 €280，便宜 20% · 商家：AliExpress · 热度：299° · AT · Preisjäger 热门 · 1 小时前   
    https://www.preisjaeger.at/deals/amd-ryzen-7-7800x3d-8-kern-16-thread-cpu-bei-aliexpress-374135
@@ -52,6 +46,9 @@
 1. **Mémoire PC RAM 64 Go (4x16Go) Kingston Fury Beast - 3200Mhz, DDR4, CL16, DIMM (Vendeur Tiers)**  
    价格：€333.99（≈¥2,357） · 商家：Pixmania · 热度：245° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/memoire-kingston-fury-beast-64gb-3200mts-ddr4-cl16-dimm-kits-de-4-vendeur-tiers-3496876
+1. **[MM MwSt Aktion] Sony Alpha 6700 Kit mit 16-50mm**  
+   价格：€1,167.23（≈¥8,237），别家最低 €1,368.99，便宜 15% · 商家：MediaMarkt · 热度：220° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/sony-alpha-6700-kit-mit-16-50mm-2905111
 1. **Hidden Audio: 20% Rabatt auf fast das gesamte Sortiment zum Neujahrsstart | z.B. Fosi Audio ZH3 -DAC Kopfhörer Verstärker für 148€**  
    价格：€148（≈¥1,044），别家最低 €197.51，便宜 25% · 商家：Hidden Audio · 热度：221° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/hidden-audio-20-rabatt-auf-fast-das-gesamte-sortiment-zum-neujahrsstart-zb-fosi-audio-zh3-dac-kopfhorer-verstarker-fur-148eur-2900065
@@ -63,12 +60,15 @@
    https://www.preisjaeger.at/deals/gigabyte-geforce-rtx-5070-eagle-oc-12gb-nvidia-gaming-grafikkarte-bei-mediamarkt-marketplace-375147
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Single bus fare to be capped at £2 (England)**  
-   价格：£2（≈¥17） · 商家：GOV.UK · 热度：4837° · UK · HotUKDeals 热门 · 2 小时前   
-   https://www.hotukdeals.com/deals/single-bus-fare-to-be-capped-at-ps2-from-1-of-jan-4940790
 1. **Misdroy (Ostsee Polen): 3*-Baltic View Resort & Spa | inkl. Spa | Wellness | 38,50€ p.P. / Nacht | direkt am Meer, Meerblick**  
    价格：€77（≈¥543） · 商家：Urlaubspiraten · 热度：381° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/misdroy-ostsee-polen-3-baltic-view-resort-spa-inkl-spa-wellness-3850eur-pp-nacht-direkt-am-meer-meerblick-2866870
+1. **Rwanda cuts gorilla trekking permit prices by 30%. Where is the best place to see mountain gorillas in Africa?**  
+   价格：€450（≈¥3,175） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/news/rwanda-cuts-gorilla-trekking-permit-prices-by-30-where-is-the-best-place-to-see-mountain-gorillas-in-africa/
+1. **💺🌴 Etihad Business Class from Copenhagen to Phuket, Thailand for €1777 with fully flat beds on all flights**  
+   价格：€1,777（≈¥12,539） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-copenhagen-to-phuket-business-class/
 1. **🌴 🚢 From the Caribbean to Europe! 14-day transatlantic cruise aboard the spectacular MSC World Europa for just €654 p.p**  
    价格：€654（≈¥4,615） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/
@@ -81,6 +81,9 @@
 1. **Cheap holiday in Phuket, Thailand for €603 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel**  
    价格：€603（≈¥4,255） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/
+1. **5-star stay in charming Wroclaw ⭐ Radisson Blu Hotel from €69/double**  
+   价格：€69（≈¥487） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/radisson-wroclaw-e69/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。

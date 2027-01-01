@@ -1,6 +1,6 @@
-# 捡漏雷达 · 2027-01-01 14:05
+# 捡漏雷达 · 2027-01-01 15:57
 
-扫描 10/10 个来源，301 条 → 新的值得看 8 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 4 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -9,32 +9,20 @@
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **[184,91€ eff.] HECO Victa Prime 702 Standlautsprecher [Schwarz, Stück] (170-300 Watt, 25Hz-40kHz, 20.5kg) + 2%&5€ Cashback**  
-   价格：€193.15（≈¥1,363），别家最低 €286.99，便宜 33% · 商家：MediaMarkt · 热度：465° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/221eur-eff-heco-victa-prime-702-standlautsprecher-schwarz-stuck-25mm170mm2x170mm-170-300-watt-25hz-40khz-205kg-25eur-cashback-2902168
-1. **AMD Ryzen 7 7800X3D 8-Kern 16-Thread CPU bei Aliexpress**  
-   价格：€223.28（≈¥1,576），别家最低 €280，便宜 20% · 商家：AliExpress · 热度：299° · AT · Preisjäger 热门 · 1 小时前   
-   https://www.preisjaeger.at/deals/amd-ryzen-7-7800x3d-8-kern-16-thread-cpu-bei-aliexpress-374135
-1. **Hyundai IONIQ 5 84kWh Busn.|228PS|EU Bestell|570 km WLTP|Kamera|Navi|Winterpaket|19"Räder uvm|auch Blackline, N-Line oder m. 325PS|EU TZ.**  
-   价格：€36,680（≈¥258,832） · 商家：Rahmen Automobile GbR · 热度：297° · DE · Mydealz 热门 · 2 小时前   
-   https://www.mydealz.de/deals/hyundai-ioniq-5-84kwh-busn228pseu-bestell570-km-wltpkameranaviwinterpaket19rader-uvmauch-blackline-n-line-oder-m-325pseu-tz-2905004
-1. **MSI Vector 16 HX AI Gaming Laptop 16" 16:10 QHD+ 240Hz 500 nits Panel, Intel Core Ultra 7 255HX, NVIDIA GeForce RTX 5070 Ti, 16GB RAM 512GB**  
-   价格：£1,333.32（≈¥11,295） · 商家：Amazon · 热度：257° · UK · HotUKDeals 热门 · 1 小时前   
-   https://www.hotukdeals.com/deals/msi-vector-16-hx-ai-gaming-laptop-16-1610-qhd-240hz-500-nits-panel-intel-core-ultra-7-255hx-nvidia-geforce-rtx-5070-ti-16gb-ram-512gb-5079381
-1. **50" Vizio Quantum 4K QLED HDR Smart TV $187 + Free S&H**  
-   价格：$187（≈¥1,247） · 商家：Walmart [walmart.com] · 热度：216° · US · Slickdeals 首页 · 3 小时前   
-   https://slickdeals.net/f/20605008-50-vizio-quantum-4k-qled-smart-tv-187-free-shipping
-1. **GIGABYTE GEFORCE RTX 5070 EAGLE OC 12GB (NVIDIA, Gaming Grafikkarte) bei Mediamarkt-Marketplace**  
-   价格：€709.95（≈¥5,010），别家最低 €949，便宜 25% · 商家：MediaMarkt · 热度：201° · AT · Preisjäger 热门 · 4 小时前   
-   https://www.preisjaeger.at/deals/gigabyte-geforce-rtx-5070-eagle-oc-12gb-nvidia-gaming-grafikkarte-bei-mediamarkt-marketplace-375147
+1. **[MM MwSt Aktion] Sony Alpha 6700 Kit mit 16-50mm**  
+   价格：€1,167.23（≈¥8,237），别家最低 €1,368.99，便宜 15% · 商家：MediaMarkt · 热度：220° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/sony-alpha-6700-kit-mit-16-50mm-2905111
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Misdroy (Ostsee Polen): 3*-Baltic View Resort & Spa | inkl. Spa | Wellness | 38,50€ p.P. / Nacht | direkt am Meer, Meerblick**  
-   价格：€77（≈¥543） · 商家：Urlaubspiraten · 热度：381° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/misdroy-ostsee-polen-3-baltic-view-resort-spa-inkl-spa-wellness-3850eur-pp-nacht-direkt-am-meer-meerblick-2866870
-1. **🌴 Cheap flights from Athens to the exotic island of Goa, India from €407**  
-   价格：€407（≈¥2,872） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/
+1. **Rwanda cuts gorilla trekking permit prices by 30%. Where is the best place to see mountain gorillas in Africa?**  
+   价格：€450（≈¥3,175） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/news/rwanda-cuts-gorilla-trekking-permit-prices-by-30-where-is-the-best-place-to-see-mountain-gorillas-in-africa/
+1. **💺🌴 Etihad Business Class from Copenhagen to Phuket, Thailand for €1777 with fully flat beds on all flights**  
+   价格：€1,777（≈¥12,539） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-copenhagen-to-phuket-business-class/
+1. **5-star stay in charming Wroclaw ⭐ Radisson Blu Hotel from €69/double**  
+   价格：€69（≈¥487） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/radisson-wroclaw-e69/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
