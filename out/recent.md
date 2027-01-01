@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-01 17:45
+# 捡漏雷达（最近 12 小时） · 2027-01-01 19:53
 
-扫描 10/10 个来源，301 条 → 新的值得看 34 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 43 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 1. **(Sammel-Deal) Grafikkarten stark reduziert bei Syswork AT über den Mediamarkt-Marketplace (Nvidia RTX und AMD RX) (Preisfehler?)**  
@@ -11,9 +11,6 @@
 1. **John Lewis The North Face Men's Quest Mono Hooded Windbreaker Jacket Caraway Seed Sizes S to XL**  
    价格：£57（≈¥483） · 商家：John Lewis &amp; Partners · 热度：129° · UK · HotUKDeals 热门 · 0 小时前 The North Face 羽绒  
    https://www.hotukdeals.com/deals/john-lewis-the-north-face-mens-quest-mono-hooded-windbreaker-jacket-caraway-seed-sizes-s-to-xl-5078632
-1. **The North Face Men's TKA Glacier 100 Full-Zip Fleece Jacket (Various Colors) $52.50 + Free S&H**  
-   价格：$52.50（≈¥350） · 商家：fashion-up via eBay [ebay.com] · 热度：60° · US · Slickdeals 首页 · 0 小时前 The North Face 羽绒  
-   https://slickdeals.net/f/20610132-the-north-face-men-s-tka-glacier-100-full-zip-fleece-jacket-various-colors-52-50-free-shipping
 
 ## 💻 高价值电子产品（社区高热度）
 1. **[MY MM/Saturn] SONY WH-1000XM4C (2026) mit Apache 207 EQ, Over-ear Kopfhörer Bluetooth in 3 Farben für je 167,23€**  
@@ -40,6 +37,9 @@
 1. **Hyundai IONIQ 5 84kWh Busn.|228PS|EU Bestell|570 km WLTP|Kamera|Navi|Winterpaket|19"Räder uvm|auch Blackline, N-Line oder m. 325PS|EU TZ.**  
    价格：€36,680（≈¥258,832） · 商家：Rahmen Automobile GbR · 热度：297° · DE · Mydealz 热门 · 2 小时前   
    https://www.mydealz.de/deals/hyundai-ioniq-5-84kwh-busn228pseu-bestell570-km-wltpkameranaviwinterpaket19rader-uvmauch-blackline-n-line-oder-m-325pseu-tz-2905004
+1. **Disque dur externe Verbatim Store 'n' Go 3.0 - 4 TO**  
+   价格：€139.90（≈¥987），别家最低 €169.90，便宜 18% · 商家：Auchan · 热度：266° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/disque-dur-externe-verbatim-store-n-go-30-4-to-3497295
 1. **MSI Vector 16 HX AI Gaming Laptop 16" 16:10 QHD+ 240Hz 500 nits Panel, Intel Core Ultra 7 255HX, NVIDIA GeForce RTX 5070 Ti, 16GB RAM 512GB**  
    价格：£1,333.32（≈¥11,295） · 商家：Amazon · 热度：257° · UK · HotUKDeals 热门 · 1 小时前   
    https://www.hotukdeals.com/deals/msi-vector-16-hx-ai-gaming-laptop-16-1610-qhd-240hz-500-nits-panel-intel-core-ultra-7-255hx-nvidia-geforce-rtx-5070-ti-16gb-ram-512gb-5079381
@@ -78,12 +78,21 @@
 1. **American: Miami – San Diego (and vice versa). $207 (Basic Economy) / $337 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$207（≈¥1,380） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2027/01/01/american-miami-san-diego-and-vice-versa-207-basic-economy-337-regular-economy-roundtrip-including-all-taxes/
+1. **Cathay Pacific: Los Angeles – Hong Kong. $756. Roundtrip, including all Taxes**  
+   价格：$756（≈¥5,040） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2027/01/01/cathay-pacific-los-angeles-hong-kong-756-roundtrip-including-all-taxes/
 1. **💺🌴 Etihad Business Class from Copenhagen to Phuket, Thailand for €1777 with fully flat beds on all flights**  
    价格：€1,777（≈¥12,539） · 商家：- · 热度：- · EU · Fly4free · 0 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-copenhagen-to-phuket-business-class/
+1. **Delta: Portland – Porto, Portugal. $736 (Basic Economy) / $996 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$736（≈¥4,907） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2027/01/01/delta-portland-porto-portugal-736-basic-economy-996-regular-economy-roundtrip-including-all-taxes/
 1. **jetBlue: New York – San Juan, Puerto Rico. $188 (Basic Economy) / $228 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$188（≈¥1,253） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/jetblue-new-york-san-juan-puerto-rico-188-basic-economy-228-regular-economy-roundtrip-including-all-taxes/
+1. **United: Phoenix – Taipei, Taiwan. $841 (Basic Economy) / $1,051 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$841（≈¥5,607） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2027/01/01/united-phoenix-taipei-taiwan-841-basic-economy-1051-regular-economy-roundtrip-including-all-taxes/
 1. **Scandinavian Airlines: Boston – Copenhagen, Denmark. $476 (Basic Economy) / $576 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$476（≈¥3,173） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/scandinavian-airlines-boston-copenhagen-denmark-476-basic-economy-576-regular-economy-roundtrip-including-all-taxes/
@@ -99,15 +108,33 @@
 1. **Finnair flights from many European cities to Hong Kong from €496**  
    价格：€496（≈¥3,500） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/
+1. **Cathay Pacific: New York – Phuket, Thailand. $844. Roundtrip, including all Taxes**  
+   价格：$844（≈¥5,627） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2027/01/01/cathay-pacific-new-york-phuket-thailand-844-roundtrip-including-all-taxes/
+1. **🇻🇳 Vietnam with one of the world’s best airlines! Qatar Airways flights from Prague to Hanoi from €638**  
+   价格：€638（≈¥4,502） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/qatar-flights-prague-to-hanoi/
+1. **Cathay Pacific: San Francisco – Koh Samui, Thailand. $784. Roundtrip, including all Taxes**  
+   价格：$784（≈¥5,227） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
+   https://www.theflightdeal.com/2027/01/01/cathay-pacific-san-francisco-koh-samui-thailand-784-roundtrip-including-all-taxes/
 1. **🌴 Cheap flights from Athens to the exotic island of Goa, India from €407**  
    价格：€407（≈¥2,872） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/
+1. **Qatar Airways: Philadelphia – Abu Dhabi, United Arab Emirates. $889. Roundtrip, including all Taxes**  
+   价格：$889（≈¥5,927） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2027/01/01/qatar-airways-philadelphia-abu-dhabi-united-arab-emirates-889-roundtrip-including-all-taxes/
+1. **Cathay Pacific: Seattle – Guangzhou, China. $734. Roundtrip, including all Taxes**  
+   价格：$734（≈¥4,893） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2027/01/01/cathay-pacific-seattle-guangzhou-china-734-roundtrip-including-all-taxes/
 1. **Cheap holiday in Phuket, Thailand for €603 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel**  
    价格：€603（≈¥4,255） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/
 1. **5-star stay in charming Wroclaw ⭐ Radisson Blu Hotel from €69/double**  
    价格：€69（≈¥487） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/radisson-wroclaw-e69/
+1. **Cathay Pacific: Los Angeles – Manila, Philippines. $703. Roundtrip, including all Taxes**  
+   价格：$703（≈¥4,687） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
+   https://www.theflightdeal.com/2027/01/01/cathay-pacific-los-angeles-manila-philippines-703-roundtrip-including-all-taxes/
 1. **🌴 Cheap flights from Athens to exotic Goa, India from €407**  
    价格：€407（≈¥2,872） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
    https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/
