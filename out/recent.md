@@ -1,25 +1,16 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-01 02:16
+# 捡漏雷达（最近 12 小时） · 2027-01-01 04:06
 
-扫描 10/10 个来源，301 条 → 新的值得看 34 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 30 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 1. **[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD**  
    价格：€58.62（≈¥414），别家最低 €284.94，便宜 79% · 商家：voelkner · 热度：622° · DE · Mydealz 最新 · 0 小时前 疑似价格错误 -79%  
    https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752
-1. **MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD**  
-   价格：€2,862.85（≈¥20,202），别家最低 €4,435.97，便宜 35% · 商家：Amazon · 热度：125° · AT · Preisjäger 热门 · 3 小时前 疑似价格错误  
-   https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **iPhone 16 Pro Titan Natur, 128 GB, eSim - Zustand: Hervorragend + 12 Monate Garantie | Titan Wüstensand - 621,30€**  
-   价格：€614.65（≈¥4,337） · 商家：Back Market · 热度：2173° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/iphone-16-pro-titan-natur-128-gb-esim-zustand-hervorragend-12-monate-garantie-2887047
-1. **Apple iPhone 15 Pro Titan Weiß • 128 GB • eSim • Zustand: Hervorragend + 12 Monate Garantie**  
-   价格：€519.17（≈¥3,664） · 商家：Back Market · 热度：1155° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/apple-iphone-15-pro-titan-schwarz-128-gb-esim-zustand-hervorragend-12-monate-garantie-2853797
 1. **[iBOOD] Garmin fēnix 8 51 mm MicroLED Saphir/Titan (010-03380-05) für 704,95€ inkl. Versand**  
    价格：€704.95（≈¥4,974），别家最低 €1,313.69，便宜 46% · 商家：iBOOD · 热度：228° · DE · Mydealz 热门 · 4 小时前   
    https://www.mydealz.de/deals/ibood-garmin-fenix-8-51-mm-microled-saphirtitan-010-03380-05-fur-70495eur-inkl-versand-2904723
@@ -91,9 +82,6 @@
 1. **Amsterdam city break 🌷 Well-rated 4✨ Mercure Amsterdam Sloterdijk Station for €69/double**  
    价格：€69（≈¥487） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e69-2/
-1. **BEST SEASON 😎 🏝️ B&B stay at beachfront 4* hotel on the Indonesian island of Lombok  for €37/double**  
-   价格：€37（≈¥261） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-indonesia-e37-3/
 1. **American: New York – San Francisco (and vice versa). $237 (Basic Economy) / $347 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$237（≈¥1,580） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2026/12/31/american-new-york-san-francisco-and-vice-versa-237-basic-economy-347-regular-economy-roundtrip-including-all-taxes/
