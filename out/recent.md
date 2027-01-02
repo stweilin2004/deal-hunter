@@ -1,25 +1,17 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-01 23:44
+# 捡漏雷达（最近 12 小时） · 2027-01-02 02:03
 
-扫描 10/10 个来源，301 条 → 新的值得看 47 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 42 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
-1. **(Sammel-Deal) Grafikkarten stark reduziert bei Syswork AT über den Mediamarkt-Marketplace (Nvidia RTX und AMD RX) (Preisfehler?)**  
-   价格：€780.80（≈¥5,510），别家最低 €1,069，便宜 27% · 商家：MediaMarkt · 热度：202° · AT · Preisjäger 热门 · 2 小时前 疑似价格错误  
-   https://www.preisjaeger.at/deals/sammel-deal-grafikkarten-stark-reduziert-bei-syswork-at-uber-den-mediamarkt-marketplace-nvidia-rtx-und-amd-rx-375149
+今天没有新的值得推的。
 
 ## ⭐ 长期关注（始祖鸟 / TNF）
 今天没有新的值得推的。
 
 ## 💻 高价值电子产品（社区高热度）
-1. **[MY MM/Saturn] SONY WH-1000XM4C (2026) mit Apache 207 EQ, Over-ear Kopfhörer Bluetooth in 3 Farben für je 167,23€**  
-   价格：€167.23（≈¥1,180），别家最低 €199，便宜 16% · 商家：MediaMarkt · 热度：1484° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/my-mmsaturn-mwstaktion-sony-wh-1000xm4c-2026-mit-apache-207-eq-over-ear-kopfhorer-bluetooth-in-3-farben-fur-je-20924eur-2855067
 1. **[184,91€ eff.] HECO Victa Prime 702 Standlautsprecher [Schwarz, Stück] (170-300 Watt, 25Hz-40kHz, 20.5kg) + 2%&5€ Cashback**  
    价格：€193.15（≈¥1,363），别家最低 €286.99，便宜 33% · 商家：MediaMarkt · 热度：465° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/221eur-eff-heco-victa-prime-702-standlautsprecher-schwarz-stuck-25mm170mm2x170mm-170-300-watt-25hz-40khz-205kg-25eur-cashback-2902168
-1. **[MY MM/Saturn] Logitech MX Master 4 Wireless Mouse, 8 Tasten, 8000 dpi, kabellos Grafit für 84,03€**  
-   价格：€84.03（≈¥593），别家最低 €98.42，便宜 15% · 商家：MediaMarkt · 热度：758° · DE · Mydealz 热门 · 0 小时前   
-   https://www.mydealz.de/deals/my-mmsaturn-logitech-mx-master-4-grafit-fur-8899eur-1111-punkte-2868461
 1. **AMD Ryzen 7 7800X3D 8-Kern 16-Thread CPU bei Aliexpress**  
    价格：€223.28（≈¥1,576），别家最低 €280，便宜 20% · 商家：AliExpress · 热度：299° · AT · Preisjäger 热门 · 1 小时前   
    https://www.preisjaeger.at/deals/amd-ryzen-7-7800x3d-8-kern-16-thread-cpu-bei-aliexpress-374135
@@ -109,9 +101,6 @@
 1. **United: Washington D.C. – San Juan, Puerto Rico. $220 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$220（≈¥1,467） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/united-washington-d-c-san-juan-puerto-rico-220-basic-economy-350-regular-economy-roundtrip-including-all-taxes/
-1. **🌴 🚢 From the Caribbean to Europe! 14-day transatlantic cruise aboard the spectacular MSC World Europa for just €654 p.p**  
-   价格：€654（≈¥4,615） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/
 1. **Cathay Pacific: New York – Phuket, Thailand. $844. Roundtrip, including all Taxes**  
    价格：$844（≈¥5,627） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-new-york-phuket-thailand-844-roundtrip-including-all-taxes/
@@ -136,9 +125,6 @@
 1. **Cathay Pacific: Seattle – Guangzhou, China. $734. Roundtrip, including all Taxes**  
    价格：$734（≈¥4,893） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-seattle-guangzhou-china-734-roundtrip-including-all-taxes/
-1. **Cheap holiday in Phuket, Thailand for €603 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel**  
-   价格：€603（≈¥4,255） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
-   https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/
 1. **Cathay Pacific: San Francisco – Cebu, Philippines. $763. Roundtrip, including all Taxes**  
    价格：$763（≈¥5,087） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-san-francisco-cebu-philippines-763-roundtrip-including-all-taxes/
