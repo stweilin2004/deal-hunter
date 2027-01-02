@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-02 03:57
+# 捡漏雷达（最近 12 小时） · 2027-01-02 05:52
 
-扫描 10/10 个来源，301 条 → 新的值得看 30 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 23 条（已剔除过期 1 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -12,9 +12,6 @@
 1. **Disque dur externe Verbatim Store 'n' Go 3.0 - 4 TO**  
    价格：€139.90（≈¥987），别家最低 €169.90，便宜 18% · 商家：Auchan · 热度：266° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/disque-dur-externe-verbatim-store-n-go-30-4-to-3497295
-1. **Costco Members: 65" TCL QM6K Pro QD-Mini LED 4K Google TV w/ 5-Yr Warranty $500 + Free Delivery**  
-   价格：$500（≈¥3,333） · 商家：- · 热度：231° · US · Slickdeals 首页 · 3 小时前   
-   https://slickdeals.net/f/20615562-costco-65-tcl-qm6k-pro-499-99
 1. **Smartphone 6,83" Xiaomi Redmi Note 17 Pro 5G+ - 256 Go (Via Bonus Reprise de 50€ & Via 70€ d'ODR)**  
    价格：€249（≈¥1,757） · 商家：Orange · 热度：217° · FR · Dealabs 热门 · 1 小时前   
    https://www.dealabs.com/bons-plans/xiaomi-redmi-note-17-pro-5g-bleu-256-go-via-50eur-reprise-odr-70eur-3497339
@@ -30,6 +27,12 @@
 1. **MSI 34" Ultra Wide Monitor - MSI MPG 346CQRF X24 - Sold by Tech Supply UK / FBA**  
    价格：£286.95（≈¥2,431） · 商家：Amazon · 热度：200° · UK · HotUKDeals 热门 · 2 小时前   
    https://www.hotukdeals.com/deals/msi-34-ultra-wide-monitor-msi-mpg-346cqrf-x24-5079705
+1. **Costco Members: 85" TCL Q77L Series 4K UHD QLED TV w/ 5-Yr Warranty $500 + Free S&H**  
+   价格：$500（≈¥3,333） · 商家：- · 热度：207° · US · Slickdeals 首页 · 4 小时前   
+   https://slickdeals.net/f/20616930-costco-free-shipping-tcl-85-class-q77l-series-4k-uhd-qled-smart-tv-allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage-499-99
+1. **WD 16TB Elements External Hard Drive, Desktop HDD storage, USB 3.0 compatible, Fast Transfer rates**  
+   价格：£386.99（≈¥3,278） · 商家：Amazon · 热度：201° · UK · HotUKDeals 热门 · 5 小时前   
+   https://www.hotukdeals.com/deals/wd-16tb-elements-external-hard-drive-desktop-hdd-storage-usb-30-compatible-fast-transfer-rates-5079722
 
 ## ✈️ 机票 / 酒店 / 出行
 1. **Rhodos: 7 Tage im 4* Kresten Palace Hotel inkl. Flug & Frühstück | DZ | 279€ p.P. Berlin | Apr**  
@@ -38,39 +41,18 @@
 1. **Glas-Villa mit Vulkan-Aussicht - Übernachtung in Costa Rica inkl. Outdoor-Whirlpool (2 Personen)**  
    价格：€116（≈¥819） · 商家：Urlaubspiraten · 热度：402° · DE · Mydealz 热门 · 1 小时前   
    https://www.mydealz.de/deals/glas-villa-mit-vulkan-aussicht-ubernachtung-in-costa-rica-inkl-outdoor-whirlpool-2-personen-2885068
-1. **Cathay Pacific: Dallas – Shanghai, China. $855. Roundtrip, including all Taxes**  
-   价格：$855（≈¥5,700） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2027/01/01/cathay-pacific-dallas-shanghai-china-855-roundtrip-including-all-taxes/
-1. **Cathay Pacific: Chicago – Singapore. $864. Roundtrip, including all Taxes**  
-   价格：$864（≈¥5,760） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2027/01/01/cathay-pacific-chicago-singapore-864-roundtrip-including-all-taxes/
-1. **American: Miami – San Diego (and vice versa). $207 (Basic Economy) / $337 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$207（≈¥1,380） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
-   https://www.theflightdeal.com/2027/01/01/american-miami-san-diego-and-vice-versa-207-basic-economy-337-regular-economy-roundtrip-including-all-taxes/
 1. **Cathay Pacific: Los Angeles – Hong Kong. $756. Roundtrip, including all Taxes**  
    价格：$756（≈¥5,040） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-los-angeles-hong-kong-756-roundtrip-including-all-taxes/
 1. **Delta: Portland – Porto, Portugal. $736 (Basic Economy) / $996 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$736（≈¥4,907） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
    https://www.theflightdeal.com/2027/01/01/delta-portland-porto-portugal-736-basic-economy-996-regular-economy-roundtrip-including-all-taxes/
-1. **jetBlue: New York – San Juan, Puerto Rico. $188 (Basic Economy) / $228 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$188（≈¥1,253） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2027/01/01/jetblue-new-york-san-juan-puerto-rico-188-basic-economy-228-regular-economy-roundtrip-including-all-taxes/
 1. **United: Phoenix – Taipei, Taiwan. $841 (Basic Economy) / $1,051 (Regular Economy). Roundtrip, including all Taxes**  
    价格：$841（≈¥5,607） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/united-phoenix-taipei-taiwan-841-basic-economy-1051-regular-economy-roundtrip-including-all-taxes/
-1. **Scandinavian Airlines: Boston – Copenhagen, Denmark. $476 (Basic Economy) / $576 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$476（≈¥3,173） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2027/01/01/scandinavian-airlines-boston-copenhagen-denmark-476-basic-economy-576-regular-economy-roundtrip-including-all-taxes/
-1. **🇯🇵 A journey into another world! Full-service flights from Frankfurt to Tokyo from €583 return**  
-   价格：€583（≈¥4,114） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
-   https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-tokyo-e583/
 1. **🇨🇭 Stylish Geneva getaway! Contemporary boutique hotel with sauna & excellent location from €123/double**  
    价格：€123（≈¥868） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/
-1. **United: Washington D.C. – San Juan, Puerto Rico. $220 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes**  
-   价格：$220（≈¥1,467） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
-   https://www.theflightdeal.com/2027/01/01/united-washington-d-c-san-juan-puerto-rico-220-basic-economy-350-regular-economy-roundtrip-including-all-taxes/
 1. **Cathay Pacific: New York – Phuket, Thailand. $844. Roundtrip, including all Taxes**  
    价格：$844（≈¥5,627） · 商家：- · 热度：- · US · The Flight Deal · 1 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-new-york-phuket-thailand-844-roundtrip-including-all-taxes/
@@ -98,9 +80,6 @@
 1. **Cathay Pacific: Los Angeles – Manila, Philippines. $703. Roundtrip, including all Taxes**  
    价格：$703（≈¥4,687） · 商家：- · 热度：- · US · The Flight Deal · 2 小时前   
    https://www.theflightdeal.com/2027/01/01/cathay-pacific-los-angeles-manila-philippines-703-roundtrip-including-all-taxes/
-1. **🌴 Cheap flights from Athens to exotic Goa, India from €407**  
-   价格：€407（≈¥2,872） · 商家：- · 热度：- · EU · Fly4free · 5 小时前   
-   https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/
 
 ## 🍔 餐饮离谱低价
 今天没有新的值得推的。
