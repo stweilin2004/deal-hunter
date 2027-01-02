@@ -1,6 +1,6 @@
-# 捡漏雷达（最近 12 小时） · 2027-01-02 11:43
+# 捡漏雷达（最近 12 小时） · 2027-01-02 13:54
 
-扫描 10/10 个来源，301 条 → 新的值得看 15 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
+扫描 10/10 个来源，301 条 → 新的值得看 16 条（已剔除过期 0 条）（汇率：1€≈¥7.06，1$≈¥6.67，1£≈¥8.47）
 
 ## 🐞 Bug价 / 价格错误
 今天没有新的值得推的。
@@ -11,15 +11,15 @@
    https://www.dealabs.com/bons-plans/veste-dhiver-homme-the-north-face-explore-jacket-dark-chestnut-via-zalando-3497712
 
 ## 💻 高价值电子产品（社区高热度）
+1. **Nischiger Nischendeal: Arcade1Up TIME CRISIS Arcade Game Machine | Prime**  
+   价格：€439.33（≈¥3,100），别家最低 €658.95，便宜 33% · 商家：Amazon · 热度：200° · DE · Mydealz 热门 · 1 小时前   
+   https://www.mydealz.de/deals/nischiger-nischendeal-arcade1up-time-crisis-arcade-game-machine-prime-2905677
+1. **Ecran gaming 25″ TCL 25G54 – Mini-LED , Full HD, 144 Hz, Dalle IPS, 450 nits, HDR 400**  
+   价格：€90.75（≈¥640），别家最低 €114.72，便宜 21% · 商家：Amazon.de · 热度：226° · FR · Dealabs 热门 · 1 小时前   
+   https://www.dealabs.com/bons-plans/ecran-gaming-tcl-25g54-mini-led-25-full-hd-144-hz-dalle-ips-450-nits-hdr-400-3497758
 1. **Costco Members: Apple Mac mini Desktop: M6 12-Core, 16GB RAM, 256GB SSD $700 + Free S&H**  
    价格：$700（≈¥4,667） · 商家：Costco Wholesale · 热度：222° · US · Slickdeals 首页 · 3 小时前   
    https://slickdeals.net/f/20615658-mac-mini-apple-m6-chip-16gb-ram-256gb-ssd-699-00
-1. **CyberPowerPC Gamer Xtreme Gaming Desktop: Intel Ultra 5 250KF Plus, RTX 5060 Ti $1199 + Free S&H**  
-   价格：$1,199（≈¥7,993） · 商家：- · 热度：213° · US · Slickdeals 首页 · 3 小时前   
-   https://slickdeals.net/f/20616153-cyberpowerpc-gamer-xtreme-gaming-desktop-intel-ultra-5-250kf-plus-rtx-5060-ti-8gb-16gb-ddr5-1tb-ssd-1199
-1. **MSI 34" Ultra Wide Monitor - MSI MPG 346CQRF X24 - Sold by Tech Supply UK / FBA**  
-   价格：£286.95（≈¥2,431） · 商家：Amazon · 热度：200° · UK · HotUKDeals 热门 · 2 小时前   
-   https://www.hotukdeals.com/deals/msi-34-ultra-wide-monitor-msi-mpg-346cqrf-x24-5079705
 1. **Samsung P9 microSD Express 512 GB Speicherkarte für Nintendo Switch 2 | 800 MB/s Lesen, 310 MB/s Schreiben | MediaMarkt / Saturn**  
    价格：€109.24（≈¥771），别家最低 €129.99，便宜 16% · 商家：MediaMarkt · 热度：215° · DE · Mydealz 热门 · 5 小时前   
    https://www.mydealz.de/deals/samsung-p9-microsd-express-512-gb-speicherkarte-fur-nintendo-switch-2-800-mbs-lesen-310-mbs-schreiben-mediamarkt-saturn-2905461
@@ -37,21 +37,24 @@
    https://www.preisjaeger.at/deals/honor-600-pro-5g-51212gb-mit-snapdragon-8-elite-in-drei-verschiedenen-farben-375157
 
 ## ✈️ 机票 / 酒店 / 出行
-1. **Rhodos: 7 Tage im 4* Kresten Palace Hotel inkl. Flug & Frühstück | DZ | 279€ p.P. Berlin | Apr**  
-   价格：€558（≈¥3,938） · 商家：weloveholidays · 热度：788° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/rhodos-7-tage-im-4-kresten-palace-hotel-inkl-flug-fruhstuck-dz-319eur-pp-berlin-apr-2876478
-1. **Glas-Villa mit Vulkan-Aussicht - Übernachtung in Costa Rica inkl. Outdoor-Whirlpool (2 Personen)**  
-   价格：€116（≈¥819） · 商家：Urlaubspiraten · 热度：402° · DE · Mydealz 热门 · 1 小时前   
-   https://www.mydealz.de/deals/glas-villa-mit-vulkan-aussicht-ubernachtung-in-costa-rica-inkl-outdoor-whirlpool-2-personen-2885068
+1. **United: Washington D.C. – Liberia, Costa Rica. $328 (Basic Economy) / $458 (Regular Economy). Roundtrip, including all Taxes**  
+   价格：$328（≈¥2,187） · 商家：- · 热度：- · US · The Flight Deal · 0 小时前   
+   https://www.theflightdeal.com/2027/01/02/united-washington-d-c-liberia-costa-rica-328-basic-economy-458-regular-economy-roundtrip-including-all-taxes/
 1. **GREAT SALE 🤩 Cheap flights from Athens to many Asian destinations from €448**  
    价格：€448（≈¥3,161） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/
 1. **BRAZILIAN SUMMER ☀️ 🇧🇷 Air France flights from Italy to Fortaleza from €509**  
    价格：€509（≈¥3,592） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
    https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/
+1. **CHEAP 💥 Flights from Dublin to major US cities from €298**  
+   价格：€298（≈¥2,103） · 商家：- · 热度：- · EU · Fly4free · 1 小时前   
+   https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-usa-e298/
 1. **Cheap full-service flights from Amsterdam to Melbourne & Sydney, Australia 🐨 from €655. Open-jaw for €667**  
    价格：€655（≈¥4,622） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/
+1. **Well-rated 4🌟 Hotel Amano East Side in Berlin for €64/double**  
+   价格：€64（≈¥452） · 商家：- · 热度：- · EU · Fly4free · 2 小时前   
+   https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e64-3/
 1. **PEAK SEASON ☀️ 🏝️ Full-service flights from London to the Vietnamese island of Phu Quoc for £439**  
    价格：€439（≈¥3,098） · 商家：- · 热度：- · EU · Fly4free · 41 小时前   
    https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/
